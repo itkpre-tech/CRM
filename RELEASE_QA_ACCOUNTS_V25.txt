@@ -1,0 +1,63 @@
+KINGS PALACE CRM — REMS ACCOUNTS REPLACEMENT BUILD
+Build: Accounts V25
+
+SOURCE REVIEW
+- Reviewed the supplied REMS 2020 accounts folder (139 files in the folder; active-looking ASPX/ASP page inventory is documented in docs/REMS_ACCOUNTS_SOURCE_INVENTORY_AND_PORT_MAP.md).
+- Reviewed the supplied Kings Palace CRM Laravel source.
+- REMS archive has no usable production SQL Server backup/schema export/stored-procedure package.
+
+IMPLEMENTED IN CRM
+- Accounts Department responsive hub and permission-aware navigation.
+- REMS Deal Register for sales/rental/renewal/other, client/payer/property/employee/department, contract/commission values, proof reference and sharing JSON; edits are allowed before the first approval stage.
+- Separate HOD then Accounts approval stages for REMS deals, with review history and audit records.
+- Multiple deal commission receipts with payment mode/date/proof reference and actual received amount.
+- Commission plans with effective dates, fixed/percentage calculation and configured target-tier rate selection.
+- Employee/other/agency commission allocations, approvals, partial/full payout ledger and payment history.
+- Issued cheque register, printable accounting issue record, cheque status transitions and cheque book range management.
+- Salary components, payroll adjustments, employee loan balances and repayment history.
+- Other service register, edit/resubmit before approval, printable service record, sharing allocations and approval.
+- Business period create/close and existing ledger posting date guard.
+- REMS Accounts report catalogue with date/search filters and CSV export.
+- Accountant role receives new Accounts permissions through additive role migration.
+
+VALIDATION PERFORMED
+- PHP syntax checks passed for 59 application, migration and route files.
+- Laravel route:list registered 30 Accounts/REMS routes.
+- Blade compiler compileString checks passed for all 60 Blade templates.
+
+NOT VERIFIED IN THIS ENVIRONMENT
+- Full database migrations and end-to-end authenticated workflow tests: PHP runtime lacks pdo_sqlite and DOMDocument; production database credentials are not present.
+- Exact historical commission formula and target rules; only explicit CRM-configured rate/fixed/tier behavior is implemented.
+- Bank-specific negotiable cheque stock positioning / MICR output; the current print page is an accounting issue record, not a bank cheque.
+- Full payroll calculation engine integration and exact legacy payslip formatting; salary components, adjustments and loan repayments are managed registers and reports.
+- Legacy SQL Server report equivalence: stored procedures such as spGetDealSummary / spGetDealSummaryOthers and production views were not supplied.
+- SMS/email delivery: provider credentials and endpoint configuration were not supplied.
+- REMS Deal Register receipts are stored as deal-receipt records but do not auto-post an invoice/GL journal until legacy receivable, revenue and tax mapping is approved.
+- Historical data migration and company/role grade mapping: no production database/schema/role matrix was supplied.
+
+DEPLOYMENT
+1. Back up the CRM database, .env and uploaded storage.
+2. Deploy source files without overwriting the production .env or storage uploads.
+3. Run `php artisan migrate` (never migrate:fresh on production).
+4. Assign HOD and Accounts stage permissions to the correct roles.
+5. Test all workflows on a restored staging database and reconcile report totals before production go-live.
+
+
+V26 SOURCE AUDIT AND MEDCO OVERHEAD ADDITION (2026-11-23)
+===========================================================
+- Re-extracted both re-uploaded RAR archives using libarchive; source tree contains 139 files in REMS accounts folder.
+- Identified Medco Overhead source outside accounts/: property_management/AddProjectDetails.aspx(.cs), ViewSummaryDetails.aspx.
+- Added Medco Overhead controller, Accounts workspace card, labour entry, duplicate guard (project/date/staff), source formula BasicPay / 30 / 9 * hours, ProjectMaintenanceParts entry, date-range summary and CSV export.
+- Added original-named compatibility tables MedcoLaborDailyAttendance, ProjectMaintenanceParts and HR_AttendanceAdjustment; added optional attendance adjustment type field and additional Medco project metadata fields.
+- Added source audit document recording table/view names and missing SQL Server schema/view/procedure definitions.
+- Source archive contains no SQL DDL export, database backup, or stored-procedure definitions. Existing `account_*` CRM workflows must not be described as physically identical legacy SQL Server tables.
+- Static checks required before release: php -l all changed PHP files; Blade compile; route:list; inspect migrations on a disposable database. Full authenticated end-to-end tests require a configured test database and seed data.
+
+V27 repair pass (2026-11-24)
+- Corrected the Accounts workspace PHP array syntax error that prevented /accounting/rems from rendering.
+- Corrected adjacent Blade directives in REMS deal detail, deal approvals and legacy Accounts module templates; all 61 Blade templates now compile and parse.
+- Confirmed the REMS deal-register migration exists and is included in the clean package. The user's SQLite error occurs when pending migrations have not been applied to that local database.
+- Added APPLY_REMS_ACCOUNTS_FIX_WINDOWS.bat to clear Laravel caches, apply pending migrations safely, and list REMS deal routes. It does not run migrate:fresh or replace the database.
+- Repacked the source as a single project folder; removed the stale nested duplicate project that could cause users to launch outdated code.
+- Static PHP lint and route registration checks passed. Database migrations could not be executed in this build environment because PHP has no PDO SQLite/MySQL driver; the user's local migration run remains required.
+- Functional parity caveat remains: several non-Medco Accounts modules still use CRM-side account_* tables rather than the original REMS SQL Server table names. This repair does not claim full workflow parity or production data reconciliation.

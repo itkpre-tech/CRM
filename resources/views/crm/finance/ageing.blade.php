@@ -1,0 +1,8 @@
+@extends('crm.layout')
+@section('title',\App\Support\Crm::t('Receivables Ageing','أعمار الذمم المدينة'))
+@section('content')
+@php $t=fn($a,$b)=>\App\Support\Crm::t($a,$b);@endphp
+<div class="page-header"><div><p class="eyebrow">ACCOUNTING / COLLECTIONS</p><h1>{{ $t('Receivables Ageing','أعمار الذمم المدينة') }}</h1><p class="subtext">{{ $t('Unpaid invoice balances by days past due (first 500 open invoices).','الفواتير غير المسددة بحسب أيام التأخر (أول 500 فاتورة مفتوحة).') }}</p></div><a href="{{ route('crm.finance.trial') }}" class="btn">← {{ $t('Trial Balance','ميزان المراجعة') }}</a></div>
+<div class="kpi-grid">@foreach($buckets as $key=>$value)<div class="kpi"><small>{{ str_replace('_',' ',strtoupper($key)) }}</small><strong style="font-size:26px">{{ number_format($value,2) }}</strong><p>AED</p></div>@endforeach</div>
+<div class="card"><div class="table-wrap"><table class="data-table"><thead><tr><th>{{ $t('Invoice','الفاتورة') }}</th><th>{{ $t('Client','العميل') }}</th><th>{{ $t('Due Date','الاستحقاق') }}</th><th>{{ $t('Total','الإجمالي') }}</th><th>{{ $t('Paid','المدفوع') }}</th><th>{{ $t('Outstanding','المتبقي') }}</th></tr></thead><tbody>@forelse($rows as $invoice)<tr><td><a href="{{ route('crm.resource.show',['invoices',$invoice->id]) }}">{{ $invoice->invoice_no }}</a></td><td>{{ $invoice->client_name }}</td><td>{{ \App\Support\Crm::date($invoice->due_date) }}</td><td>{{ number_format($invoice->total_amount,2) }}</td><td>{{ number_format($invoice->paid_amount,2) }}</td><td><b>{{ number_format($invoice->total_amount-$invoice->paid_amount,2) }}</b></td></tr>@empty<tr><td colspan="6" class="empty">{{ $t('No open balances','لا توجد مستحقات مفتوحة') }}</td></tr>@endforelse</tbody></table></div></div>
+@endsection

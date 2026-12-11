@@ -1,0 +1,170 @@
+.employee-listing .employee-listing-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+}
+
+.employee-listing-table col {
+    width: var(--listing-column-width);
+}
+
+.employee-listing .employee-listing-table :is(th, td) {
+    padding-inline: clamp(4px, .6vw, 10px);
+    overflow-wrap: anywhere;
+    white-space: normal;
+    vertical-align: top;
+}
+
+.employee-listing .employee-listing-table :is(th, td):first-child {
+    padding-inline-start: clamp(4px, .6vw, 10px);
+}
+
+.employee-listing .employee-listing-table .employee-code {
+    white-space: normal;
+}
+
+.employee-listing .employee-listing-table thead th:nth-child(n) {
+    width: auto;
+}
+
+.employee-listing .employee-listing-table .employee-sort {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 10px;
+    width: 100%;
+    gap: 3px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-weight: inherit;
+    text-align: start;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.employee-listing-table .employee-sort .kp-ui-icon {
+    width: 10px;
+    min-width: 10px;
+}
+
+.employee-listing-table :is(.employee-department-badge, .employee-status) {
+    max-width: 100%;
+    white-space: normal;
+    gap: 4px;
+    padding-inline: 4px;
+}
+
+.employee-listing-values {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.45;
+}
+
+.employee-listing-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.employee-listing-contact .kp-ui-icon {
+    color: var(--employee-wine);
+    width: 15px;
+    min-width: 15px;
+    height: 15px;
+}
+
+.employee-listing-print-only {
+    display: none;
+}
+
+@media screen and (max-width: 960px) {
+    .employee-listing-table,
+    .employee-listing-table :is(thead, tbody:not([hidden]), .employee-group-heading, .employee-group-heading th) { display: block; }
+    .employee-listing-table colgroup { display: none; }
+    .employee-listing-table thead tr { display: flex; flex-wrap: wrap; }
+    .employee-listing-table thead th { flex: 0 0 auto; }
+    .employee-listing-table .employee-row:not([hidden]) {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .employee-listing-table .employee-row td { min-width: 0; }
+    .employee-listing-table .employee-row td::before {
+        content: attr(data-column-label);
+        display: block;
+        color: var(--employee-wine);
+        font-weight: 700;
+        margin-bottom: 2px;
+    }
+}
+
+@page { size: A4 landscape; margin: 9mm; }
+
+@media print {
+    .employee-listing {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .employee-listing .no-print { display: none !important; }
+    .employee-listing-print-only { display: revert; }
+    .employee-listing-print-heading { font-size: 10px; break-after: avoid-page; }
+
+    .employee-listing .employee-table-card {
+        overflow: visible;
+        border: 0;
+        border-radius: 0;
+    }
+
+    .employee-listing .employee-listing-table { font-size: 9px; }
+    .employee-listing-table col { width: var(--listing-print-column-width); }
+    .employee-listing-table thead {
+        display: table-header-group;
+        break-inside: avoid;
+    }
+
+    .employee-listing-table tr { break-inside: avoid-page; }
+
+    /* Print every employee selected for the report, including groups hidden on screen. */
+    .employee-listing-table .employee-group[hidden] { display: table-row-group !important; }
+    .employee-listing-table .employee-group .employee-row[hidden] { display: table-row !important; }
+
+    .employees-ui .employee-listing .employee-listing-table :is(thead th, .employee-row td) {
+        padding: 4px 3px;
+        border: 1px solid #ead1dc;
+        white-space: normal;
+    }
+
+    .employee-listing-table .employee-group-chevron { display: none; }
+    .employee-listing-table .employee-group-heading th { font-size: 10px; }
+    .employee-listing-table .employee-group-toggle { padding: 4px 6px; }
+    .employee-listing-table .employee-group-heading .kp-ui-icon {
+        width: 11px;
+        min-width: 11px;
+        height: 11px;
+        margin-inline-end: 5px;
+    }
+
+    .employee-listing-table .employee-listing-contact { gap: 3px; }
+    .employee-listing-table :is(.employee-listing-contact, .employee-department-badge) .kp-ui-icon {
+        width: 9px;
+        min-width: 9px;
+        height: 9px;
+    }
+
+    .employees-ui .employee-listing-table :is(.employee-department-badge, .employee-status) {
+        gap: 3px;
+        padding: 2px 3px;
+        font-size: inherit;
+    }
+
+    .employee-listing-table .employee-status i {
+        flex: 0 0 4px;
+        height: 4px;
+    }
+
+    .employee-listing .employee-table-footer {
+        padding: 6px;
+        font-size: 10px;
+        break-before: avoid-page;
+    }
+}

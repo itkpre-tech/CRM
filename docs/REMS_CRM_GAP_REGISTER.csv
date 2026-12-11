@@ -1,0 +1,87 @@
+﻿department,workflow,status,REMS_source_evidence,CRM_current_implementation,remaining_work,priority
+Admin,Company configuration and registration,Partial,super/Compsignup.asp; admin/settings-company.aspx,users; roles; no company register,Map company hierarchy and scope,P1
+Admin,Users and permissions,Partial,admin/AddUser.asp; modulecategoryMngt.asp; App_Code/Utilities/Permissions.cs,AdminController; RoleController; AccessCatalog,Map form rights and role defaults; verify scope,P1
+Admin,Definition masters and property classifications,Missing,admin/GenDefinitionForm.asp; GenDefinitionPropertyFacility.asp,resources/crm-definitions.json (static),Design master data and admin screens,P1
+Admin,Security settings and password maintenance,Partial,admin/SecuritySetting.aspx; password-maintenance.aspx,AuthController; AdminController,Compare legacy security settings; do not copy insecure mechanisms,P1
+Admin,Logs and alerts,Partial,admin/settings-logs.aspx; alerts.asp,audit_logs; AttentionAlerts,Legacy event categories and alert subscriptions,P2
+Admin,Templates and correspondence settings,Missing,admin/template_main.asp; correspondence-sender.asp; settings-email.aspx; settings-sms.aspx,No dedicated module,Template versions and provider configuration,P2
+Admin,Management reports catalog,Partial,admin/reports-management.aspx; RptDailySummary.aspx,DashboardController; HrReportsController; RemsAccountsReportsController,Report access and definitions,P2
+Call Center,Inquiry intake and department dispatch,Present,call_center/SubmitInquiry.aspx; DeptInquiries.aspx; EmployeeInquiries.aspx,InquiryController; crm_inquiries,Compare validation and assignments,P1
+Call Center,Contact and inquiry criteria,Partial,call_center/AddInquiry.aspx; FollowupCall.aspx,InquiryController; contacts; leads,"Map property class, availability, source, phone lines",P1
+Call Center,Employee follow-up,Partial,call_center/FollowupCall.aspx,InquiryController::followUp; crm_inquiry_activities,Match outcome codes and due dates,P1
+Call Center,Separate manager review and ratings,Missing,call_center/MgrViewInquiry.aspx; MGRFollowup.aspx,No dedicated review/rating,Add workflow and scoring master,P2
+Call Center,CRM follow-up and related inquiries,Partial,call_center/CRMFollowup.aspx; ShowRelated.aspx,InquiryController; QuickSearchController,Add explicit CRM queue and related results,P2
+Call Center,"Call and inquiry reports, SMS tracking",Missing,call_center/report-CallDetails.aspx; report-CallSMSDetails.aspx; report-CallsBySource.aspx; report-FollowUpDetails.aspx,calls resource; dashboard,Implement grouped reports and delivery logs,P2
+Sales and search,Client registration and multiple contacts,Partial,property_sales/SubmitC.aspx; EditC.aspx,contacts,Add normalized phone/address/contact person records,P1
+Sales and search,Property listing and classifications,Partial,property_sales/SubmitP.aspx; EditP.aspx,properties; buildings; units,"Map GenPropertyMaster, facilities, facing and attributes",P1
+Sales and search,Property image and price history,Missing,property_sales/ImagesView.aspx; SubmitP.aspx,documents; asking_price,Add media/price history,P1
+Sales and search,Consultant property and client lists,Partial,property_sales/MyProperties.aspx; MyClients.aspx,leads; properties; contacts,Define ownership and transfer rules,P1
+Sales and search,Search and matching,Partial,search/PropertySearchAdvance.aspx; PropertySearchResult.aspx; SearchByNo.aspx,QuickSearchController; ResourceFilters,Add source-compatible advanced filters,P2
+Sales and search,"Property printing, RSS and reports",Partial,property_sales/PropertyPrint.aspx; Rss.aspx; report-DeptProperties.aspx,generic resource/export,Implement templates and authorized feeds,P2
+Sales and search,"Sales, offers and deals",Present,accounts/deal-add.aspx; property_sales/PropertyList.aspx,sales; offers; RemsDealController,Validate property/offer/deal linkage,P1
+Property Management,Landlord and property onboarding,Partial,property_management/SubmitC.aspx; SubmitP.aspx,PropertyDeskController,Expand contacts and property model,P1
+Property Management,Management contracts and bank details,Missing,property_management/AddManagementContract.aspx; ManagementContract.aspx,No dedicated management contract,"Contract schema, bank links, permissions",P1
+Property Management,Management contract schedule,Missing,property_management/InstallmentSchedule.aspx,installments only relate to leases/sales,Add landlord/management schedule,P1
+Property Management,Property booking lifecycle,Missing,property_management/PropertyBooking.aspx,units.availability; offers,"Explicit booking state, expiry and release",P1
+Property Management,Tenancy issuance and printing,Partial,property_management/AddTenancyContract.aspx; PrintTenancyContract.aspx,leases; PropertyDeskController,"Contract clauses/charges, versioned print",P1
+Property Management,Installment receipts and modes,Partial,property_management/UpdateInstalments.aspx; InstalmentDetails.aspx,installments; payments; PdcController,Map receipt records and payment states,P1
+Property Management,Replace installments and edit receipts workflow,Missing,property_management/RepalceInstalments.aspx; EditReceivedInstalments.aspx,generic resource edit,Implement adjustment/reversal history,P1
+Property Management,Tenancy renewal and termination,Missing,property_management/RenewTenancyContract.aspx; TerminateTenancyContract.aspx,leases status only,Versioned renewal/termination and deduction records,P1
+Property Management,Management contract termination,Missing,property_management/TerminateManagementContract.aspx,No dedicated module,Validate active tenancy/service dependencies,P1
+Property Management,Landlord settlement,Missing,property_management/Settlement.aspx,expenses; payments; journal_entries,Settlement allocation and reconciliation,P1
+Property Management,Property expenses,Partial,property_management/AddExpense.aspx; ExpensesDetails.aspx,expenses,Match categories and settlement linkage,P1
+Property Management,Complaint intake and work assignment,Partial,property_management/AddComplaints.aspx; CloseComplaints.aspx,complaints; work_orders,Explicit complaint status/assignment audit,P1
+Property Management,Complaint before/after evidence and SMS,Missing,property_management/ComplaintPicturesBefore.aspx; ComplaintPicturesAfter.aspx; Complaint_SMS_Sending.aspx,documents; no dedicated workflow,Evidence stages and notification log,P2
+Property Management,Complaint invoicing,Partial,property_management/ComplaintsInvoicing.aspx; ComplaintInvoice.aspx,invoices; work_orders,"Connect cost, complaint and invoice records",P1
+Property Management,Property legal cases and follow-up,Missing,property_management/AddCase.aspx; CaseFollowUp.aspx,No case register,"Case, installment links, follow-ups and access",P1
+Property Management,Service contracts,Missing,property_management/ServiceContract.aspx,No dedicated module,Contract schema and lifecycle,P2
+Property Management,Security deposit and installment reports,Partial,property_management/report-SecurityDeposit.aspx; report-ReceivedInstalments.aspx,leases; installments; reports,Reconcile deposit movement and report formulas,P1
+Property Management,Monthly landlord report documents,Missing,property_management/MonthlyLandlordReportDocs.aspx,documents,Generate scoped monthly statements,P2
+Property Management,PM reports,Partial,property_management/report-PeriodSummary.aspx; report-ManagementContracts.aspx; report-PropertyCases.aspx,dashboard; generic exports,Domain-specific grouped reports,P2
+Accounts,"Deal register, buyers and documents",Partial,accounts/deal-add.aspx; deal-edit.aspx,RemsDealController; account_rems_deals,Normalize buyer/document/sharing records,P1
+Accounts,HOD and Accounts approval stages,Present,accounts/deal-approval-hod.aspx; deal-approval-accounts.aspx,RemsDealController::review; account_rems_deal_stage_reviews,Verify approval transitions and separation,P1
+Accounts,Deal payments and receipts,Partial,accounts/deal-main.aspx; deal-add.aspx,account_rems_deal_receipts; payments,Reconcile contract/actual received amounts and details,P1
+Accounts,Commission structure and assignment,Partial,accounts/commission-assignment.aspx,account_commission_plans; account_commission_allocations,"Validate eligibility, thresholds, recipient/period rules",P1
+Accounts,Commission payouts,Partial,accounts/deal-commission-payment.aspx,AccountsWorkflowController; account_commission_payments,"Validate split, payroll inclusion and balances",P1
+Accounts,Business periods,Present,accounts/report-business-period.aspx,account_business_periods,Verify close controls and period coverage,P1
+Accounts,Incoming PDC,Present,accounts/PDC.aspx,PdcController; pdc_cheques; pdc_cheque_events,Validate lifecycle and bounced/replacement handling,P1
+Accounts,Issued cheques and printing,Present,accounts/ChequePrinting.asp; cheqEntery.asp; print_cheq.asp,account_issued_cheques; account_cheque_books,Validate printing alignment and concurrent numbering,P1
+Accounts,Services and approval,Partial,accounts/service-add.aspx; service-approval.aspx; services-print-staff.aspx,account_other_services; LegacyAccountsController,Match sharing and approval variants,P1
+Accounts,Salary components and adjustments,Partial,accounts/SalarySettings.asp; payroll-deduct-add.aspx,account_salary_components; account_payroll_adjustments,Match pay components and effective dates,P1
+Accounts,Loans and repayment,Partial,accounts/report-loans.aspx; hr/application-loans.aspx,account_employee_loans; account_employee_loan_repayments,Link HR approvals/payment plans to payroll,P1
+Accounts,Financial and commission reports,Partial,accounts/report-comp-earning.aspx; report-commissionslip.aspx; report-deal-receivables.aspx,RemsAccountsReportsController,Replace generic extracts with verified joins/aggregates,P1
+Accounts,Deal and service printing,Partial,accounts/deal-print.aspx; deal-print-hod.aspx; services-print-hod.aspx,rems-deals views; service-print,Match approved templates,P2
+Accounts,Exact SQL Server report rules,Unknown,accounts/report-sales-summary.aspx; report-payroll-summary.aspx,CRM substitutes,Obtain stored procedure/view definitions and expected totals,P1
+HR,Employee profile and identity documents,Partial,hr/personnelinfo.asp; personnelEID.asp; personnelpassport.asp; personnelvisa.asp,employees; employee_files,Map remaining personnel fields and expiry events,P1
+HR,"Education, family, employment history, languages and driving license",Missing,hr/personneleducationalbackground.asp; personnelfamilybackground.asp; personnelemploymenthistory.asp; personnellanguages.asp; personneldrivinglicense.asp,No dedicated relational profile sections,Add protected profile subrecords,P2
+HR,Employment settings and timing,Partial,hr/personnelemploymentsettings.asp; employee-timing.asp,employees.attendance_shift; HrAttendancePolicy,"Shift master, per-employee effective schedules",P1
+HR,Attendance upload and monthly/bulk views,Present,hr/attendance-upload.asp; attendance-summary.asp,AttendanceImportController; AttendanceMonthlyController; AttendanceBulkController; BiometricSyncController,Validate devices and duplicate rules,P1
+HR,Attendance correction and approval,Partial,hr/attendance-adjustment-request.asp; attendance-adjustment.asp,bulk changes; Medco HR adjustment,Add formal request/decision/audit lifecycle,P1
+HR,Overtime tracking and approval,Missing,hr/overtime.aspx; overtimemain.aspx; overtimereport.aspx,No dedicated overtime module,"Policy, approval and payroll link",P1
+HR,Leave applications and history,Partial,hr/application-leave.aspx; application-approvals.aspx; leavehistory.asp,leave_requests; HrReportsController,"Balance accrual, decisions and history",P1
+HR,HR loan application/approval/payment plan,Partial,hr/application-loans.aspx; application-loans-paymentplan.aspx; loanapproval.asp,Accounts loan register,Add application stages and repayment schedules,P1
+HR,Project application,Missing,hr/application-project.aspx,No dedicated HR application,Add workflow after source rules recovered,P2
+HR,Payroll and employee expiry/alerts,Partial,hr/ExpiryReport.aspx; report-employee-hralerts.aspx; accounts/report-payroll-summary.aspx,payroll; HrReportsController,"Verify payroll period, alerts, source deductions",P1
+HR,HR reports and print,Partial,hr/report-employee-attendance-bycolors.aspx; report-labor-contract.aspx; jobprofile-print.asp,HrReportsController,Add missing report formats/filters,P2
+Marketing,Marketing client/property lists,Partial,marketing/SubmitC.aspx; SubmitP.aspx; MyClients.aspx; MyProperties.aspx,contacts; properties; leads; campaigns,Add assignment and specific reports,P2
+Marketing,"Developer contracts, payment plans and witnesses",Missing,marketing/AddDeveloperContract.aspx; EditDeveloperContract.aspx,No dedicated module,Contract/plan/witness models and approval,P2
+Marketing,Partnership contracts,Missing,marketing/AddPartnerShipContract.aspx; EditPartnerShipContract.aspx,No dedicated module,Contract model and print,P2
+Marketing,Contract print and marketing reports,Missing,marketing/PrintContract.aspx; report-MarketingContracts.aspx,campaigns; marketing_activities,Add verified templates and grouped reports,P2
+Medco,Project/quotation master,Partial,CreateProject.aspx; property_management/AddProject.aspx,medco_projects; medco_tasks,"Verify project metadata, pictures and costing",P1
+Medco,Project labour attendance and cost,Present,property_management/AddProjectDetails.aspx,MedcoOverheadController; MedcoLaborDailyAttendance,Verify pay-view substitute and duplicate/adjustment rules,P1
+Medco,Project materials/parts,Present,property_management/AddProjectDetails.aspx,ProjectMaintenanceParts,Validate quantity and price calculation,P1
+Medco,Project summary and attendance adjustment,Partial,property_management/ViewSummaryDetails.aspx,MedcoOverheadController; HR_AttendanceSummary; HR_AttendanceAdjustment,Reconcile aggregate and HR impact,P1
+Client portal,Landlord account and property/tenancy views,Missing,clients/landlord.aspx; landlord-properties.aspx; landlord-tenancy-contracts.aspx,Internal data only,"Separate client identity, authorization and views",P2
+Client portal,Tenant payment and bounced cheque views,Missing,clients/payement-details.aspx; BouncedChequesLogs.aspx; report-Instalments.aspx,Internal PDC/leases/payments,Scope and redact financial views,P2
+Client portal,"Client complaint, case and invoice views",Missing,clients/Complaints.aspx; ComplaintInvoice.aspx; LPCases.aspx,Internal complaints/invoices; no case module,Client-scoped views after PM port,P2
+Client portal,Client feedback and password management,Missing,clients/FeedBack.aspx; ChangePassword.aspx,Internal AuthController,Client-specific auth and feedback,P2
+Office tools,"Tasks, planner, reminders and calendar",Partial,tools/Planers.aspx; Reminders.aspx; report-CompanyCalendar.aspx,tasks; AttentionAlerts,"Planner calendar, reminders delivery",P2
+Office tools,Daily activity/reporting,Missing,tools/daily-activity-main.asp; Dailyreport.aspx,tasks; audit_logs,Activity/report submission and review,P2
+Office tools,"Internal memo, messages and meeting minutes",Missing,tools/internal-memo-approval.aspx; internal-messages-approval.asp; minutes-approval.asp,No dedicated module,"Approvals, recipients, history",P2
+Office tools,Document management,Partial,tools/AddDocument.aspx; Documents.aspx; my-documents.asp,documents; AdminController,"Map categories, entity scope, permissions",P2
+Office tools,SMS and correspondence,Missing,tools/SMS_Sending.aspx; sms-main.asp; report-correspondence.aspx,No dedicated gateway workflow,"Provider adapter, logs, templates",P2
+Office tools,"Property, client and inquiry transfers",Partial,tools/TransferProperty.aspx; TransferClients.aspx; TransferCalls.aspx,InquiryController::assign,Formal ownership transfer and audit,P2
+Reporting and integrations,Management reports and export,Partial,reports/reports-main.aspx; MgtReports/Default.aspx,DashboardController; report controllers,"Report catalog, filters, aggregation, templates",P2
+Reporting and integrations,Crystal Report and SQL logic,Unknown,MgtReports/CrystalReport.rpt; accounts/ComplainInvoice.rpt,CRM generic views,Obtain report datasets and expected output,P1
+Reporting and integrations,"RSS, Word, WebMail and external service",Missing,App_Code/ToWord.cs; WebServices/RemsService.asmx; ServePages/WebMail.aspx,No equivalent integration identified,"Confirm present business need, design secure replacements",P3
+Reporting and integrations,Development/test pages and historical variants,Unknown,ExtDev/; *_Orignal* pages,Not functional requirements by default,"Confirm actual live modules, exclude obsolete copies",P3

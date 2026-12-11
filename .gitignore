@@ -1,0 +1,14 @@
+/vendor
+/node_modules
+/.env
+/database/database.sqlite
+/public/storage
+/storage/logs/*.log
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/.phpunit.result.cache
+/database/*.sqlite*
+/storage/app/crm-backups/
+/storage/app/private/
+/storage/app/backups/

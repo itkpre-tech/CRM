@@ -1,0 +1,14 @@
+KINGS PALACE CRM — RELEASE QA / 2026-10-25
+
+PASS: 12 departments, 29 relational resources, 2 admin-special resources
+PASS: Foreign-key dependency order checked
+PASS: Department navigation checked
+PASS: 29 PHP files linted
+PASS: Blade compiled and PHP syntax validated
+PASS: 29 Laravel routes registered
+PASS: Bundled Laravel dependencies, Kings Palace branding and setup scripts checked
+PASS: No production secrets or customer data in starter database
+
+KNOWN ENVIRONMENT LIMITATION: PHP CLI here lacks pdo_sqlite and mbstring, so database migrations, authentication and workflow browser tests could not be executed in this container. Manual setup verification is required on PHP 8.2+ with those extensions.
+
+Production readiness: operational foundation / developer-review build; external integrations and formal financial/regulatory tests remain out of scope.

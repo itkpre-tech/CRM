@@ -1,0 +1,60 @@
+PASS: 68 application Blade views compiled and linted
+PASS: Admin aliases (controller, layout and relevant fixtures)
+PASS: Admin master (controller, layout and relevant fixtures)
+PASS: Admin developers (controller, layout and relevant fixtures)
+PASS: Admin projects (controller, layout and relevant fixtures)
+PASS: Admin policies (controller, layout and relevant fixtures)
+PASS: Admin manual (controller, layout and relevant fixtures)
+PASS: Admin errors (controller, layout and relevant fixtures)
+PASS: Admin rss-settings (controller, layout and relevant fixtures)
+PASS: Admin rss-properties (controller, layout and relevant fixtures)
+PASS: Admin reports (controller, layout and relevant fixtures)
+PASS: report user-activities (empty and populated)
+PASS: report admin-activities (empty and populated)
+PASS: report inquiries (empty and populated)
+PASS: report leads (empty and populated)
+PASS: report attendance (empty and populated)
+PASS: report payroll (empty and populated)
+PASS: report employees (empty and populated)
+PASS: report clients (empty and populated)
+PASS: report campaigns (empty and populated)
+PASS: report properties (empty and populated)
+PASS: report leasing (empty and populated)
+PASS: report selling (empty and populated)
+PASS: report maintenance (empty and populated)
+PASS: report expenses (empty and populated)
+PASS: report payments (empty and populated)
+Offline checks passed. No live MySQL operations were performed.
+PASS: HR short-visits/short (controller, empty, populated and edit/review fixtures)
+PASS: HR overtime/short (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/short (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/leave (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/loan (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/payment-plan (controller, empty, populated and edit/review fixtures)
+PASS: monthly attendance and daily detail color/approval fixture
+PASS: attendance import page
+PASS: HR report center
+PASS: attendance source normalization, duplicate punches, partial punch and invalid date
+PASS: 7 HR mutation route matches
+HR offline checks passed. Live MySQL CRUD, ODBC and device testing still required.
+PASS: new HR migration compiles to MySQL DDL (not executed)
+PASS: Call Centre consultants (controller, empty/populated view)
+PASS: Call Centre departments (controller, empty/populated view)
+PASS: Call Centre followups (controller, empty/populated view)
+PASS: Call Centre transfers (controller, empty/populated view)
+PASS: Call Centre extensions (controller, empty/populated view)
+PASS: Call Centre reports (controller, empty/populated view)
+PASS: Call Centre report summary
+PASS: Call Centre report details
+PASS: Call Centre report source
+PASS: Call Centre report followups
+PASS: Call Centre report full
+PASS: Call Centre report custom
+PASS: Call Centre report sms
+PASS: Call Centre report extensions
+PASS: Call Centre report pbx
+PASS: Call Centre report transfers
+PASS: intake index/create and populated inquiry detail/edit/review/message views
+PASS: PBX parser, invalid data, repeat fingerprints, CSV injection guard and review dates
+PASS: legacy viewer permissions, private consultant scope, stage authorization, 7 route matches and MySQL DDL compilation
+Call Centre offline regression checks passed. Actual CRUD, SMTP/SMS and PBX data still need local integration testing.

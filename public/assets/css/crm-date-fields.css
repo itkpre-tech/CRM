@@ -1,0 +1,53 @@
+.crm-date-field {
+    position: relative;
+    display: inline-grid;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.crm-date-field > input:first-child {
+    width: 100%;
+    min-width: 0;
+}
+
+.crm-date-field:has(.crm-date-picker:not([hidden])) > input:first-child {
+    padding-inline: 9px 34px;
+}
+
+.crm-date-field > .crm-date-native {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.crm-date-picker {
+    position: absolute;
+    inset-inline-end: 4px;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    padding: 3px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: var(--wine, #681333);
+    cursor: pointer;
+}
+
+.crm-date-picker[hidden] {
+    display: none;
+}
+
+.crm-date-picker svg {
+    width: 16px;
+    height: 16px;
+}
+
+.crm-date-picker:is(:hover, :focus-visible) {
+    background: #f5e7ee;
+}

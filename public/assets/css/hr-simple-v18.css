@@ -1,0 +1,74 @@
+/* Kings Palace CRM V18 — accessible, compact HR presentation. Scope all styles to HR only. */
+.kp18-result-bar{align-items:flex-end;flex-wrap:wrap}
+.kp18-result-bar>div:first-child{display:flex;flex-direction:column;gap:5px}
+.kp18-result-bar>div:first-child span{font-size:12px;color:#85727b}
+.kp18-dir-actions{display:flex;flex-wrap:wrap;gap:7px}
+.kp18-dept-chips{display:flex;align-items:center;gap:8px;overflow-x:auto;max-width:100%;padding:2px 1px 13px;scrollbar-width:thin}
+.kp18-dept-chips a{white-space:nowrap;border:1px solid #eadce1;border-radius:50px;padding:8px 13px;font-size:12px;text-decoration:none;color:#5f3145;background:#fff;transition:background .12s,border-color .12s}
+.kp18-dept-chips a:hover,.kp18-dept-chips a:focus-visible{background:#f9edf2;border-color:#bba0a9;outline-offset:2px}
+.kp18-dept-chips b{color:#674b15;font-size:11px;margin-inline-start:4px;padding:1px 6px;background:#f8edd5;border-radius:15px}
+.kp18-department{scroll-margin-top:145px}
+.kp18-department>summary{list-style:none;cursor:pointer;user-select:none}
+.kp18-department>summary::-webkit-details-marker{display:none}
+.kp18-department>summary:focus-visible{outline:3px solid #c39f60;outline-offset:-3px}
+.kp18-dept-right{display:flex;gap:16px;align-items:center}
+.kp18-dept-chevron,.kp18-profile-chevron{display:inline-flex;font-size:21px;font-weight:800;transition:transform .16s;line-height:1;color:#edcf94}
+.kp18-department:not([open]) .kp18-dept-chevron,.kp18-profile-group:not([open]) .kp18-profile-chevron{transform:rotate(-90deg)}
+.kp18-department:not([open]){margin-bottom:9px}
+.kp18-department:not([open]) .kp17-dept-head{border-radius:12px}
+.kp18-department .table-wrap{border:0}
+.kp18-department .kp17-people-table tbody tr:hover{background:#fdf6f8}
+.kp18-department .kp17-people-table th:first-child,.kp18-department .kp17-people-table td:first-child{min-width:180px}
+.kp18-profile-banner .kp17-profile-avatar{overflow:hidden;flex-shrink:0}
+.kp18-profile-banner .kp17-profile-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.kp18-profile-intro{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;border-radius:12px;background:#f8f4f2;border:1px solid #e9dde0;margin-bottom:12px}
+.kp18-profile-intro>div{display:flex;flex-direction:column;gap:4px}.kp18-profile-intro strong{font-size:15px;color:#581b35}.kp18-profile-intro small{font-size:12px;color:#75646d;line-height:1.5}
+.kp18-profile-jumps{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:18px}
+.kp18-profile-jumps a{padding:9px 12px;border-radius:9px;border:1px solid #e5d7dc;text-decoration:none;color:#5d2c42;background:#fff;font-size:12px;font-weight:700}
+.kp18-profile-jumps a:hover,.kp18-profile-jumps a:focus-visible{border-color:#a87b8f;background:#faf1f4;outline-offset:2px}
+.kp18-profile-group{scroll-margin-top:145px;overflow:hidden;margin-bottom:11px}
+.kp18-profile-group>summary{display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;gap:12px;border-radius:0;min-height:56px}
+.kp18-profile-group>summary::-webkit-details-marker{display:none}
+.kp18-profile-group>summary:focus-visible{outline:3px solid #c39f60;outline-offset:-3px}
+.kp18-profile-group .kp18-profile-chevron{color:#8b5d71}
+.kp18-profile-group[open]>summary{border-bottom:1px solid #efe5e7}
+.kp18-profile-group .card-body{padding:21px}
+.kp18-profile-group .kp17-profile-field{padding:10px 12px 14px;background:#fff;border:1px solid #efe5e8;border-radius:9px;min-height:76px}
+.kp18-profile-group .kp17-profile-field strong{font-size:13px}
+.kp18-documents-card{scroll-margin-top:145px}
+.kp18-daily-summary{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0}
+.kp18-daily-stat{border:1px solid #e8dce1;background:#fff;border-radius:11px;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;gap:7px}
+.kp18-daily-stat span{font-size:12px;font-weight:650;color:#624858}.kp18-daily-stat strong{font-size:24px;font-variant-numeric:tabular-nums;color:#54213a}
+.kp18-stat-field_work{border-color:#b7dfc3;background:#ecfaef}.kp18-stat-field_work strong{color:#176d32}
+.kp18-stat-late{border-color:#f3d2ad;background:#fff8f1}.kp18-stat-late strong{color:#9d521d}
+.kp18-stat-missing{border-color:#ded9dd;background:#f9f7f8}
+.kp18-day-nav{display:flex;align-items:center;gap:8px;margin:9px 0 14px;flex-wrap:wrap}
+.kp18-daily-department{margin:17px 0 23px;break-inside:avoid-page}
+.kp18-daily-dept-heading{display:flex;justify-content:space-between;align-items:center;margin:0;border-radius:10px 10px 0 0;background:linear-gradient(110deg,#54162f,#77374c);color:#fff;padding:13px 16px;font-size:14px;gap:10px}
+.kp18-daily-dept-heading span{font-size:12px;color:#f2dbb5;font-weight:500}
+.kp18-daily-department .hr16-table-scroll{border-radius:0 0 10px 10px;margin-bottom:0}
+.kp18-daily-table tbody .kp18-attendance-field_work{background:#e5f9eb!important}
+.kp18-daily-table tbody .kp18-attendance-field_work td{border-bottom-color:#bfebc9}
+.kp18-daily-table tbody .kp18-attendance-late{background:#fff8f0!important}
+.kp18-daily-table tbody .kp18-attendance-absent{background:#fff3f3!important}
+.kp18-daily-table tbody .kp18-attendance-missing{color:#877982}
+.kp18-attendance-empty{padding:20px;text-align:center}
+.kp18-bulk-simple-hint{display:flex;align-items:center;flex-wrap:wrap;gap:8px 11px;border:1px solid #e7dae0;background:#fff;border-radius:11px;padding:12px 16px;margin:8px 0 16px;color:#604455;font-size:12px}
+.kp18-bulk-simple-hint strong{color:#551b37}.kp18-bulk-simple-hint a{color:#652141;text-decoration:underline;text-underline-offset:3px;margin-inline-start:auto;font-weight:700}
+.kp18-hint-dot{width:9px;height:9px;border-radius:50%;background:#b79862}
+/* Employee creation: make existing sections easier to scan, without introducing new fields. */
+.kp17-employee-form .kp17-section-title{margin-top:24px;margin-bottom:7px;background:#f8eef1;border-inline-start-color:#a77b3d}
+.kp17-employee-form .form-field>label{line-height:1.4}
+.kp17-employee-form .form-field input:focus,.kp17-employee-form .form-field select:focus,.kp17-employee-form .form-field textarea:focus{outline:2px solid #bda064;outline-offset:1px}
+@media(max-width:1050px){.kp18-daily-summary{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.kp18-daily-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.kp18-profile-intro{align-items:flex-start;flex-direction:column}.kp18-profile-jumps{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}.kp18-profile-jumps a{white-space:nowrap}.kp18-dept-right{gap:9px}.kp18-daily-stat{padding:10px 11px}}
+@media print{
+ .kp18-dir-actions,.kp18-dept-chips,.kp18-profile-intro,.kp18-profile-jumps,.kp18-day-nav,.kp18-bulk-simple-hint{display:none!important}
+ .kp18-profile-group{break-inside:avoid-page}
+ .kp18-profile-group>summary{border-bottom:1px solid #ccc}
+ .kp18-profile-group .card-body{display:block!important}
+ .kp18-daily-summary{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+ .kp18-daily-stat{padding:7px;border-radius:0}.kp18-daily-stat span{font-size:9px}.kp18-daily-stat strong{font-size:14px}
+ .kp18-daily-department{break-inside:auto;margin:10px 0}.kp18-daily-dept-heading{print-color-adjust:exact;-webkit-print-color-adjust:exact;padding:7px 10px}
+ .kp18-daily-table tbody .kp18-attendance-field_work,.kp18-daily-table tbody .kp18-attendance-late{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}

@@ -1,0 +1,19 @@
+@extends('crm.layout')
+@section('title',\App\Support\Crm::t('PDC Cheque Register','سجل الشيكات المؤجلة'))
+@section('content')
+@php $T=fn($e,$a)=>\App\Support\Crm::t($e,$a);$me=auth()->user(); @endphp
+<div class="page-header"><div><p class="eyebrow">ACCOUNTING / PDC</p><h1>{{ $T('Post-Dated Cheques','الشيكات المؤجلة PDC') }}</h1><p class="subtext">{{ $T('Track cheques from receipt to clearance, without automatically posting a payment.','تتبع الشيكات من الاستلام حتى التحصيل دون ترحيل إيصال مالي تلقائيًا.') }}</p></div><div class="kp-fin-actions"><a class="btn" href="{{ route('crm.accounting.workspace') }}">{{ $T('Accounting','المحاسبة') }}</a>@if($me->canPermission('accounting.pdc_export'))<a class="btn" href="{{ route('crm.pdc.export',request()->only('q','status')) }}">CSV</a>@endif @if($me->canPermission('accounting.pdc_create'))<a class="btn primary" href="{{ route('crm.pdc.create') }}">＋ {{ $T('Add cheque','إضافة شيك') }}</a>@endif</div></div>
+<div class="fin-kpis">
+ <div class="fin-kpi"><small>{{ $T('Received','مستلم') }}</small><strong>{{ $stats['received'] }}</strong></div>
+ <div class="fin-kpi"><small>{{ $T('Deposited','مودع') }}</small><strong>{{ $stats['deposited'] }}</strong></div>
+ <div class="fin-kpi"><small>{{ $T('Due within 7 days','مستحق خلال 7 أيام') }}</small><strong>{{ $stats['due_soon'] }}</strong></div>
+ <div class="fin-kpi"><small>{{ $T('Returned / bounced','مرتجع') }}</small><strong>{{ $stats['bounced'] }}</strong></div>
+ <div class="fin-kpi"><small>{{ $T('Cheques not yet cleared (AED)','شيكات لم تُحصّل بعد (درهم)') }}</small><strong>{{ number_format($stats['outstanding'],2) }}</strong></div>
+</div>
+<div class="card fin-v19-card"><form class="fin-filters" method="get"><label>{{ $T('Search','بحث') }}<input name="q" value="{{ request('q') }}" placeholder="{{ $T('Cheque / Bank / Tenant','الشيك / البنك / المستأجر') }}" maxlength="80"></label><label>{{ $T('Status','الحالة') }}<select name="status"><option value="">{{ $T('All','الكل') }}</option>@foreach(['received','deposited','cleared','bounced','returned','cancelled'] as $status)<option value="{{ $status }}" @selected(request('status')===$status)>{{ $status }}</option>@endforeach</select></label><button class="btn primary">{{ $T('Filter','تصفية') }}</button><a class="btn" href="{{ route('crm.pdc.index') }}">{{ $T('Reset','إعادة') }}</a></form></div>
+<div class="card"><div class="table-wrap"><table class="data-table"><thead><tr><th>{{ $T('Cheque / Bank','الشيك / البنك') }}</th><th>{{ $T('Payer','الدافع') }}</th><th>{{ $T('Lease / Property','العقد / العقار') }}</th><th>{{ $T('Cheque date','تاريخ الشيك') }}</th><th>{{ $T('Amount AED','المبلغ درهم') }}</th><th>{{ $T('Status','الحالة') }}</th><th>{{ $T('View','فتح') }}</th></tr></thead><tbody>
+@forelse($records as $row)<tr><td><b>{{ $row->cheque_no }}</b><small class="fin-subline">{{ $row->bank_name }} · {{ $row->cheque_type }}</small></td><td>{{ $row->contact_name }}</td><td>{{ $row->contract_no??'—' }}<small class="fin-subline">{{ $row->property_name??'' }} {{ $row->unit_number??'' }}</small></td><td>{{ \App\Support\Crm::date($row->cheque_date) }}</td><td class="fin-money">{{ number_format($row->amount,2) }}</td><td><span class="fin-status fin-status-{{ $row->status }}">{{ $row->status }}</span></td><td><a class="btn tiny" href="{{ route('crm.pdc.show',$row->id) }}">{{ $T('Details','التفاصيل') }}</a></td></tr>
+@empty<tr><td colspan="7" class="empty">{{ $T('No cheques found','لا توجد شيكات') }}</td></tr>@endforelse
+</tbody></table></div><div class="card-body">{{ $records->links() }}</div></div>
+<div class="notice">{{ $T('Important: Marking a cheque as cleared is a tracking event only. Record the bank receipt in Payments, and reconcile it separately.','مهم: تغيير حالة الشيك إلى محصّل لا يسجل دفعة محاسبية. سجل التحصيل في المدفوعات ثم قم بالتسوية بشكل منفصل.') }}</div>
+@endsection

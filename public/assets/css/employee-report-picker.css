@@ -1,0 +1,302 @@
+dialog.employee-report-picker {
+    --attendance-ink: #690523;
+    --picker-border: #e3c7d2;
+    width: min(1160px, calc(100% - 24px));
+    padding: 0;
+    font-family: inherit;
+}
+
+.employee-report-picker-header,
+.employee-report-picker-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+}
+
+.employee-report-picker-header {
+    justify-content: space-between;
+    background: var(--crm-nav-main);
+}
+
+.employee-report-picker .employee-report-picker-header h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    color: #fff;
+    font-family: inherit;
+}
+
+dialog.employee-listing-picker {
+    width: min(1440px, calc(100% - 24px));
+}
+
+.employee-listing-picker .employee-report-picker-columns {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1.2fr);
+}
+
+.employee-listing-picker .employee-report-picker-controls {
+    align-content: start;
+}
+
+.employee-listing-picker .employee-report-picker-count {
+    min-height: 40px;
+}
+
+.employee-listing-picker .employee-report-option:has(input:checked) {
+    background: var(--crm-nav-main);
+    border-color: var(--crm-nav-main);
+    color: #fff;
+}
+
+.employee-listing-picker [data-report-option] .employee-report-option {
+    height: auto;
+    min-height: 36px;
+}
+
+.employee-listing-picker [data-report-option] input {
+    accent-color: var(--crm-nav-sub);
+}
+
+.employee-report-picker-header .btn {
+    min-height: 32px;
+    padding: 4px 10px;
+}
+
+.employee-report-picker-header .btn span {
+    font-size: 17px;
+    line-height: 1;
+}
+
+.employee-report-picker-columns {
+    --picker-row-height: 56px;
+    --picker-row-gap: 6px;
+    --picker-list-height: calc(var(--department-list-rows) * (var(--picker-row-height) + var(--picker-row-gap)) - var(--picker-row-gap));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1.25fr);
+    grid-template-rows: auto auto auto;
+    row-gap: 8px;
+    padding-block: 12px;
+}
+
+.employee-report-picker-columns section {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    min-width: 0;
+    padding-inline: 12px;
+}
+
+.employee-report-picker-columns section + section {
+    border-inline-start: 1px solid var(--picker-border);
+}
+
+.employee-report-picker-columns h3,
+.employee-report-picker-count {
+    margin: 0;
+    padding: 6px 9px;
+    border-radius: 6px;
+    background: #f5e8ed;
+    color: var(--attendance-ink);
+}
+
+.employee-report-picker-count {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    align-self: end;
+    font-weight: 700;
+}
+
+.employee-report-picker-count .btn {
+    min-height: 28px;
+    padding: 4px 7px;
+}
+
+.employee-report-picker-controls {
+    display: grid;
+    align-content: end;
+    gap: 6px;
+}
+
+.employee-report-departments .employee-report-picker-controls {
+    align-content: start;
+}
+
+.employee-report-picker-filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.employee-report-picker-search {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.employee-listing-search-row {
+    grid-template-columns: minmax(0, 1fr) minmax(84px, .5fr);
+}
+
+.employee-report-picker-filters :is(input, select) {
+    width: 100%;
+    min-height: 36px;
+    padding: 5px 8px;
+    border: 1px solid var(--picker-border);
+    border-radius: 6px;
+    background: #fff;
+    color: inherit;
+}
+
+.employee-report-options {
+    display: grid;
+    align-content: start;
+    gap: var(--picker-row-gap);
+    block-size: var(--picker-list-height);
+    margin: 0;
+    padding-inline: 0 3px;
+    list-style: none;
+}
+
+.employee-report-scroll {
+    contain: size;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.employee-report-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    height: var(--picker-row-height);
+    padding: 4px 8px;
+    border: 1px solid var(--picker-border);
+    border-radius: 6px;
+    background: #fff;
+    color: inherit;
+    text-align: start;
+    line-height: 1.15;
+    cursor: pointer;
+}
+
+.employee-report-option > .employee-report-avatar {
+    position: relative;
+    display: grid;
+    flex: 0 0 36px;
+    height: 36px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f4e2e9;
+    color: var(--attendance-ink);
+    font-weight: 800;
+}
+
+.employee-report-avatar img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.employee-report-person > strong {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.employee-report-option > span {
+    min-width: 0;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+
+.employee-report-option small {
+    display: block;
+    color: #6f6570;
+}
+
+.employee-report-option .kp-ui-icon {
+    color: var(--attendance-ink);
+}
+
+.employee-report-department-count,
+.employee-report-remove {
+    flex: none;
+    margin-inline-start: auto;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: #f5e8ed;
+    color: var(--attendance-ink);
+    font-weight: 700;
+}
+
+.employee-report-option:hover {
+    background: #fff4f8;
+    border-color: var(--attendance-ink);
+}
+
+.employee-report-option[aria-pressed="true"] {
+    background: var(--crm-nav-main);
+    border-color: var(--crm-nav-main);
+    color: #fff;
+}
+
+.employee-report-option[aria-pressed="true"] :is(.kp-ui-icon, small) {
+    color: inherit;
+}
+
+.employee-report-option[aria-pressed="true"] .employee-report-department-count {
+    background: #ffffff26;
+}
+
+.employee-report-picker-footer {
+    justify-content: flex-end;
+    border-top: 1px solid var(--picker-border);
+}
+
+.employee-report-picker-footer [data-picker-submit] {
+    background: var(--crm-nav-main);
+    border-color: var(--crm-nav-main);
+    color: #fff;
+}
+
+.employee-report-picker-footer [data-picker-submit]:hover:not(:disabled) {
+    background: var(--crm-nav-sub);
+    border-color: var(--crm-nav-sub);
+}
+
+@media (max-width: 1050px) {
+    .employee-listing-picker .employee-report-picker-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+    }
+    .employee-listing-picker .employee-report-picker-columns section {
+        grid-row: auto;
+        grid-template-rows: auto;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 720px) {
+    .employee-report-picker-columns,
+    .employee-listing-picker .employee-report-picker-columns {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+    }
+    .employee-report-picker-columns section {
+        grid-row: auto;
+        grid-template-rows: auto;
+        gap: 6px;
+    }
+    .employee-report-options { block-size: auto; }
+    .employee-report-scroll { contain: none; max-block-size: var(--picker-list-height); }
+    .employee-report-picker-columns section + section {
+        border-inline-start: 0;
+        border-top: 1px solid var(--picker-border);
+        padding-top: 8px;
+    }
+}

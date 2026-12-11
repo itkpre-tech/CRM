@@ -1,0 +1,45 @@
+.hr-alerts-filters select {
+    min-height: 44px;
+}
+
+.hr-alerts-filters .employee-filter-actions {
+    max-width: 100%;
+}
+
+.employees-ui .hr-alerts-table thead th:nth-child(n) {
+    width: auto;
+}
+
+.hr-alerts-table time {
+    white-space: nowrap;
+}
+
+.employees-ui .hr-alerts-table .hr-alert-status-expired { background: #fbe6e8; color: #a62438; }
+.employees-ui .hr-alerts-table .hr-alert-status-urgent { background: #fff2d8; color: #946000; }
+.employees-ui .hr-alerts-table .hr-alert-status-upcoming { background: #e3f7e5; color: #137421; }
+
+.hr-alerts-print-heading {
+    display: none;
+}
+
+.hr-alerts-print-scope {
+    margin: 0 0 12px;
+    font-weight: 700;
+}
+
+@page { size: A4 landscape; margin: 9mm; }
+
+@media print {
+    .hr-alerts-print-heading { display: block; break-after: avoid; }
+    .hr-alerts .employee-table-card { overflow: visible; }
+    .employees-ui .hr-alerts-table { font-size: 9pt; }
+    .employees-ui .hr-alerts-table :is(thead th, tbody td) { padding: 4px 6px; }
+    .employees-ui .hr-alerts-table thead th { white-space: normal; }
+    .employees-ui .hr-alerts-table :is(.employee-sort svg, .employee-group-chevron) { display: none; }
+    .employees-ui .hr-alerts-table .employee-group .employee-row[hidden] { display: table-row !important; }
+    .employees-ui .hr-alerts-table .employee-person { min-width: 0; gap: 6px; }
+    .employees-ui .hr-alerts-table .employee-avatar { width: 26px; height: 26px; flex-basis: 26px; font-size: 12px; }
+    .employees-ui .hr-alerts-table .employee-person small { font-size: 9pt; }
+    .employees-ui .hr-alerts-table :is(.employee-department-badge, .employee-status) { padding: 3px 5px; font-size: 9pt; }
+    .hr-alerts .hr16-signature { break-inside: avoid; }
+}

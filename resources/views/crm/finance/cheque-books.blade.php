@@ -1,0 +1,10 @@
+@extends('crm.layout')
+@section('title','Cheque Books')
+@section('content')
+<div class="page-header"><div><p class="eyebrow">KINGS PALACE / ACCOUNTS / BANKING</p><h1>Cheque Books & Bank Ranges</h1><p class="subtext">Register cheque books and control their cheque number ranges.</p></div><a class="btn" href="{{ route('crm.accounts.legacy.workspace') }}">← Accounts workspace</a></div>
+@if(session('success'))<div class="notice">{{ session('success') }}</div>@endif
+@if(auth()->user()->canPermission('accounting.cheque_books_manage'))
+<form method="post" action="{{ route('crm.accounts.legacy.cheque-books.store') }}" class="card" style="padding:18px;margin-bottom:18px">@csrf<h3 style="margin:0 0 14px">Register a cheque book</h3><div class="form-grid">
+<label>Bank name<input name="bank_name" required maxlength="120"></label><label>Account name<input name="account_name" maxlength="160"></label><label>Masked account number<input name="account_number_masked" maxlength="80" placeholder="****1234"></label><label>Book reference<input name="book_reference" required maxlength="80"></label><label>First cheque number<input name="first_cheque_no" type="number" min="1" required></label><label>Last cheque number<input name="last_cheque_no" type="number" min="2" required></label><label style="grid-column:1/-1">Notes<textarea name="notes" rows="2"></textarea></label></div><button class="btn btn-primary" style="margin-top:14px">Save cheque book</button></form>@endif
+<div class="table-wrap"><table class="table"><thead><tr><th>Bank</th><th>Account</th><th>Book reference</th><th>Cheque range</th><th>Next cheque</th><th>Status</th></tr></thead><tbody>@forelse($books as $book)<tr><td>{{ $book->bank_name }}</td><td>{{ $book->account_name??'—' }}<br><small>{{ $book->account_number_masked }}</small></td><td>{{ $book->book_reference }}</td><td>{{ $book->first_cheque_no }} – {{ $book->last_cheque_no }}</td><td>{{ $book->next_cheque_no }}</td><td>{{ $book->active?'Active':'Inactive' }}</td></tr>@empty<tr><td colspan="6">No cheque books registered.</td></tr>@endforelse</tbody></table></div>{{ $books->links() }}
+@endsection

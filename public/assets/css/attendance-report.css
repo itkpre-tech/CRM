@@ -1,0 +1,87 @@
+.employees-ui .attendance-report-filters {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-block: 14px;
+    padding: 12px 16px;
+    border: 1px solid #e9dfe3;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.attendance-report-filters label {
+    display: grid;
+    gap: 5px;
+    flex: 1 1 140px;
+    min-width: 0;
+    color: var(--employee-wine);
+    font-weight: 750;
+}
+
+.attendance-report-filters label:has(select[name="employee_id"]) { flex-basis: 210px; }
+
+.attendance-report-dates {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    flex: 1.5 1 250px;
+    min-width: 0;
+}
+
+.attendance-report-dates label + label { margin-inline-start: -1px; }
+.attendance-report-dates label:first-child input { border-start-end-radius: 0; border-end-end-radius: 0; }
+.attendance-report-dates label:last-child input { border-start-start-radius: 0; border-end-start-radius: 0; }
+.attendance-report-dates label:focus-within { position: relative; z-index: 1; }
+
+.employees-ui .attendance-report-filters .employee-filter-actions {
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.employees-ui .attendance-report-filters .employee-action { min-height: 42px; }
+.employees-ui .attendance-report .attendance-report-table { min-width: 1040px; }
+.employees-ui .attendance-report-table thead th:nth-child(n) { width: auto; }
+.attendance-report-table :is(time, .employee-sort) { white-space: nowrap; }
+
+.employees-ui .attendance-report-table :is(.attendance-report-status-present, .attendance-report-status-field_work) { background: #e5f9eb; color: #176d32; }
+.employees-ui .attendance-report-table :is(.attendance-report-status-late, .attendance-report-status-half_day, .attendance-report-status-overtime) { background: #fff1da; color: #814b0a; }
+.employees-ui .attendance-report-table :is(.attendance-report-status-leave, .attendance-report-status-remote, .attendance-report-status-sick) { background: #e7f1fc; color: #185581; }
+.employees-ui .attendance-report-table .attendance-report-status-absent { background: #fce8e8; color: #a32239; }
+.employees-ui .attendance-report-table .attendance-report-status-holiday { background: #ece5fa; color: #633b93; }
+.employees-ui .attendance-report-table .attendance-report-status-ignore_late { background: #e6f4df; color: #215b30; }
+.employees-ui .attendance-report-table .attendance-report-status-time_in_not_required { background: #f8e1ec; color: #713453; }
+
+.attendance-report-punch-warning {
+    display: inline-block;
+    padding: 3px 5px;
+    border-radius: 4px;
+    background: #dc243b;
+    color: #fff;
+    font-variant-numeric: tabular-nums;
+}
+
+.attendance-report-adjustment {
+    display: block;
+    margin-block-start: 3px;
+    color: #1e40af;
+}
+
+.attendance-report-pagination {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-block-start: 12px;
+}
+
+@media print {
+    body:has(.attendance-report) .page-context-strip { display: none !important; }
+    body:has(.attendance-report) .content.hr-content-spacing { padding: 0; }
+    .attendance-report { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .employees-ui .attendance-report .employee-table-card { overflow: visible; }
+    .employees-ui .attendance-report .attendance-report-table { min-width: 0; font-size: 9pt; }
+    .attendance-report-table thead { display: table-header-group; }
+    .attendance-report-table :is(.employee-sort svg, .employee-group-chevron) { display: none; }
+    .employees-ui .attendance-report-table .employee-person { min-width: 0; gap: 6px; }
+    .employees-ui .attendance-report-table .employee-avatar { width: 26px; height: 26px; flex-basis: 26px; font-size: 12px; }
+    .attendance-report-table .employee-group .employee-row[hidden] { display: table-row !important; }
+}

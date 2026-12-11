@@ -1,0 +1,13 @@
+/* Kings Palace CRM V16: HR third navigation level and separated reporting center. */
+.department-panel:has(.kp-hr-shell){align-items:flex-start;min-height:0;padding-top:10px;padding-bottom:10px}
+.department-panel-links:has(.kp-hr-shell){padding:0;overflow:visible;display:block}
+.kp-hr-shell{min-width:0;width:100%;display:flex;flex-direction:column;gap:9px}
+.kp-hr-groups,.kp-hr-group-links{display:flex;align-items:center;flex-wrap:nowrap;gap:8px;min-width:0;overflow-x:auto;scrollbar-width:thin}
+.kp-hr-groups{border-bottom:1px solid #eddee5;padding:2px 2px 8px}
+.kp-hr-groups button{border:1px solid #e4d8dd;border-radius:8px;background:#f9f5f6;color:#694757;font-size:12px;white-space:nowrap;padding:10px 16px;font-weight:800;cursor:pointer;flex:0 0 auto}
+.kp-hr-groups button:hover{background:#f3e6ec;color:#4e1330}
+.kp-hr-groups button[aria-selected="true"]{background:#591731;border-color:#591731;color:#fff;box-shadow:0 2px 8px #5917311c}
+.kp-hr-groups button:focus-visible{outline:2px solid #b18b4f;outline-offset:2px}
+.kp-hr-group-links{padding:1px 2px 4px;min-height:43px}
+.kp-hr-group-links[hidden]{display:none!important}
+.kp-hr-group-links .department-panel-link{font-size:11px;min-height:36px;border-color:#e6d8df}

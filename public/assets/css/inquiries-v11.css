@@ -1,0 +1,18 @@
+/* Kings Palace CRM V11: private Call Center / Leasing / Local Sales work queue. */
+.inq-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:20px 0}
+.inq-stat{display:flex;justify-content:center;flex-direction:column;min-height:106px;padding:18px 22px;background:var(--card,#fff);border:1px solid var(--line,#e9dfe2);border-radius:15px;text-decoration:none;color:inherit;box-shadow:0 6px 24px #4311260b}
+.inq-stat span{font-size:13px;color:var(--muted,#706973)}.inq-stat strong{font-size:29px;line-height:1.5;color:var(--wine,#702544)}
+.inq-box{margin-bottom:18px;overflow:hidden}.inq-filters{display:grid;grid-template-columns:minmax(175px,2fr) repeat(3,minmax(130px,1fr)) auto;align-items:end;gap:12px}
+.inq-filter-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.inq-subtext{display:block;margin-top:4px;font-size:12px;color:var(--muted,#6d6b6f)}
+.inq-pill,.inq-priority{display:inline-block;padding:5px 10px;border:1px solid #dfd2d6;border-radius:30px;font-size:11px;font-weight:700;margin:2px;color:var(--wine,#702544);background:#f8f4f5;white-space:nowrap}
+.inq-priority.inq-high{background:#fff2d9;border-color:#efd49f;color:#856017}.inq-priority.inq-urgent{background:#fff0f0;border-color:#eec1c1;color:#a31a30}
+.inq-pagination{padding:15px}.inq-step{font-size:12px;border-radius:50%;display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;background:#702544;color:#fff}
+.inq-form{max-width:1120px}.inq-form .card{margin-bottom:18px}.inq-form .form-field small{display:block;margin-top:7px}
+.inq-detail-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,340px);gap:20px;align-items:start}.inq-detail-grid>div,.inq-detail-grid>aside{min-width:0}
+.inq-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.inq-profile-grid>div{padding:12px 14px;border:1px solid var(--line,#eee4e6);border-radius:10px;min-width:0}
+.inq-profile-grid small,.inq-requirements small{display:block;color:var(--muted,#777);margin-bottom:5px}.inq-profile-grid strong{overflow-wrap:anywhere}.inq-requirements{padding:14px 16px;margin-top:17px;border-radius:10px;background:var(--surface,#f9f6f6);white-space:pre-wrap;overflow-wrap:anywhere}.inq-requirements p{margin:4px 0}
+.inq-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.inq-event{display:flex;gap:13px;position:relative;padding:4px 0 24px}.inq-event:not(:last-child):before{content:"";position:absolute;top:15px;bottom:-2px;width:2px;background:#e9dfe2;inset-inline-start:6px}.inq-event-dot{height:14px;min-width:14px;border-radius:50%;border:3px solid #c29d5b;background:#fff;z-index:1}
+.inq-event small{display:block;margin-top:5px;color:#81777b}.inq-event p{margin-top:8px;white-space:pre-wrap;overflow-wrap:anywhere}.inq-detail-grid aside .form-field{margin-bottom:15px}.inq-wide{width:100%;justify-content:center;margin-bottom:10px}.inq-process div{border-bottom:1px solid #eee5e7;padding:12px 0}.inq-process div:last-child{border:0}
+@media(max-width:1100px){.inq-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.inq-filter-actions{grid-column:1/-1}}
+@media(max-width:840px){.inq-detail-grid{grid-template-columns:minmax(0,1fr)}.inq-profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.inq-filters,.inq-profile-grid{grid-template-columns:minmax(0,1fr)}.inq-profile-grid strong{font-size:13px}}

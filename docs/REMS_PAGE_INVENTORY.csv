@@ -1,0 +1,719 @@
+﻿source_area,source_path,code_behind,classification,candidate_sql_object_references
+root,AddProjectDetails.aspx,AddProjectDetails.aspx.cs,candidate / deployment unconfirmed,PMInvoiceDtls; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+root,CaseDetails.aspx,CaseDetails.aspx.cs,candidate / deployment unconfirmed,
+root,CreateProject.asp,,candidate / deployment unconfirmed,
+root,CreateProject.aspx,CreateProject.aspx.cs,candidate / deployment unconfirmed,
+root,CreateProject_Orignal as Ronald 20-09-2016.aspx,,variant / deployment unconfirmed,
+root,CreateProjectxxx.asp,,candidate / deployment unconfirmed,
+root,Createproject1.asp,,candidate / deployment unconfirmed,
+root,Default.aspx,Default.aspx.cs,candidate / deployment unconfirmed,
+root,ErrorPage.aspx,ErrorPage.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/Default.aspx,ExtDev/Default.aspx.cs,candidate / deployment unconfirmed,GenLocation
+ExtDev,ExtDev/Default2.aspx,ExtDev/Default2.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/Dropdown.htm,,candidate / deployment unconfirmed,
+ExtDev,ExtDev/JSon-Test.aspx,ExtDev/JSon-Test.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/LINQ.aspx,ExtDev/LINQ.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/AllPropertiesList.rpt,,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/ComplainInvoice.rpt,,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/CrystalReport.rpt,,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/CrystalReport2.rpt,,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/CrystalReporting.aspx,ExtDev/RomanTests/CrystalReporting.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/Default.aspx,ExtDev/RomanTests/Default.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/PlayingWithGrid.aspx,ExtDev/RomanTests/PlayingWithGrid.aspx.cs,candidate / deployment unconfirmed,AccountsPDC
+ExtDev,ExtDev/RomanTests/QueryTest.aspx,ExtDev/RomanTests/QueryTest.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/SearchControlTest.aspx,ExtDev/RomanTests/SearchControlTest.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/SiteMapFromDataSet.aspx,ExtDev/RomanTests/SiteMapFromDataSet.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/Telerik.aspx,ExtDev/RomanTests/Telerik.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/RomanTests/crystalmsdn.aspx,ExtDev/RomanTests/crystalmsdn.aspx.cs,candidate / deployment unconfirmed,vwPmPropertyComplaints
+ExtDev,ExtDev/RomanTests/sitemap.aspx,ExtDev/RomanTests/sitemap.aspx.cs,candidate / deployment unconfirmed,
+ExtDev,ExtDev/auction/AucProperties.aspx,ExtDev/auction/AucProperties.aspx.cs,candidate / deployment unconfirmed,GenAuctionPriceOffers; GenPropertyMaster; GenAuctionProperties; GenCompanyDetails
+ExtDev,ExtDev/auction/AuctionBidder.aspx,ExtDev/auction/AuctionBidder.aspx.cs,candidate / deployment unconfirmed,GenAuctionPriceOffers; GenPropertyMaster
+ExtDev,ExtDev/auction/AuctionBidders.aspx,ExtDev/auction/AuctionBidders.aspx.cs,candidate / deployment unconfirmed,GenAuctionPriceOffers; GenPropertyMaster
+ExtDev,ExtDev/auction/AuctionPropertyAdd.aspx,ExtDev/auction/AuctionPropertyAdd.aspx.cs,candidate / deployment unconfirmed,GenPropertyPrice; GenPriceType; GenPriceCategory; GenAuctionProperties
+ExtDev,ExtDev/auction/AuctioneerLogin.aspx,ExtDev/auction/AuctioneerLogin.aspx.cs,candidate / deployment unconfirmed,GenCountry; GenAuctioneer
+ExtDev,ExtDev/auction/BidProperty.aspx,ExtDev/auction/BidProperty.aspx.cs,candidate / deployment unconfirmed,GenAuctioneer; GenAuctionPriceOffers; GenAuctionProperties; GenLocation; GenPropertyCategory; GenPropertyStatus; GenPropertyMaster; GenAreaType; GenPropertyAvailabilityType; GenPropertyType; GenPropertyClass; GenCity; GenState; GenCountry; GenDeveloper; GenProjects
+ExtDev,ExtDev/auction/Default.aspx,ExtDev/auction/Default.aspx.cs,candidate / deployment unconfirmed,GenAuctionPriceOffers; GenPropertyMaster; GenAuctionProperties
+ExtDev,ExtDev/auction/ImagesView.aspx,ExtDev/auction/ImagesView.aspx.cs,candidate / deployment unconfirmed,GenImageDtl; GenImageTypes; GenPropertyMaster
+ExtDev,ExtDev/ttt.aspx,,candidate / deployment unconfirmed,
+MgtReports,MgtReports/Copy of Call_By_City.rpt,,variant / deployment unconfirmed,
+MgtReports,MgtReports/CrystalReport.rpt,,candidate / deployment unconfirmed,
+MgtReports,MgtReports/Default.aspx,MgtReports/Default.aspx.cs,candidate / deployment unconfirmed,
+root,NewProject.aspx,,candidate / deployment unconfirmed,
+root,Property.aspx,Property.aspx.cs,candidate / deployment unconfirmed,GenCompanyDetails; GenPriceCategory; GenPriceType; GenPropertyMaster; GenCountry; GenPropertyAttributesDtl; GenClassAttributes; GenImageDtl; GenImageTypes; GenProjectImages; GenPropertyClass; GenLocation; GenDeveloper; GenProjects; GenCompany; GenCity; GenAddressType; GenPhoneType; GenEmailRequest
+root,PropertyRequest.aspx,PropertyRequest.aspx.cs,candidate / deployment unconfirmed,
+root,Searchproject.aspx,,candidate / deployment unconfirmed,
+ServePages,ServePages/WebMail.aspx,,candidate / deployment unconfirmed,
+root,SynchSession.asp,,candidate / deployment unconfirmed,
+root,SynchSession.aspx,SynchSession.aspx.cs,candidate / deployment unconfirmed,
+WebServices,WebServices/RemsService.asmx,,candidate / deployment unconfirmed,
+accounts,accounts/1deal-main.aspx,accounts/1deal-main.aspx.cs,variant / deployment unconfirmed,GenModulesDetail; GenUserFormRights; getUserLoginDetails; GenModulesCategory; getDeals
+accounts,accounts/ChequePrinting.asp,,candidate / deployment unconfirmed,AccCheques
+accounts,accounts/ChqSaved.asp,,candidate / deployment unconfirmed,AccCheques
+accounts,accounts/ComplainInvoice.rpt,,candidate / deployment unconfirmed,
+accounts,accounts/ComplainInvoice2.rpt,,candidate / deployment unconfirmed,
+accounts,accounts/DealsPropertySummary.asp,,candidate / deployment unconfirmed,
+accounts,accounts/PDC.aspx,accounts/PDC.aspx.cs,candidate / deployment unconfirmed,AccountsPDC
+accounts,accounts/SalarySettings.asp,,candidate / deployment unconfirmed,
+accounts,accounts/SubmitC.aspx,accounts/SubmitC.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenCountry; GenPhoneType; GenClientType; GenCity; GenUsers; GenClientMaster
+accounts,accounts/cheqCopy.asp,,candidate / deployment unconfirmed,AccCheques; Banks
+accounts,accounts/cheqEntery.asp,,candidate / deployment unconfirmed,AccCheques; Banks
+accounts,accounts/cheqsDetail.asp,,candidate / deployment unconfirmed,AccCheques
+accounts,accounts/client-details-view.aspx,accounts/client-details-view.aspx.cs,candidate / deployment unconfirmed,getClientInformation; GenCompany; getPropertyDetails; getClientPhoneDetail
+accounts,accounts/commission-assignment.aspx,accounts/commission-assignment.aspx.cs,candidate / deployment unconfirmed,DealCommissionTypes; getBusinessPeriod; getEmployees; HR_Department; getCommissionDetails; DealCommissionStructure; DealCommissionMaster; getCommissionMasterSetup; DealCommissionStructureDetail
+accounts,accounts/deal-add.aspx,accounts/deal-add.aspx.cs,candidate / deployment unconfirmed,DealTypes; GenPropertyMaster; GenPropertyClass; getPropertyBuyers; DealCommissionTypes; GenPaymentMode; DealDocumenTypes; GenUsers; getEmployees; GetPropertyDetails; getPropertyBasicDetails; DealPayments; DealSharing; DealMaster; DealDocumentSubmitted; DealBuyers; getDealPropertyAvailability
+accounts,accounts/deal-addt.aspx,accounts/deal-addt.aspx.cs,candidate / deployment unconfirmed,DealTypes; GenPropertyMaster; GenPropertyClass; getPropertyBuyers; DealCommissionTypes; GenPaymentMode; DealDocumenTypes; GenUsers; getEmployees; GetPropertyDetails; getPropertyBasicDetails; DealPayments; DealSharing; DealMaster; DealDocumentSubmitted; DealBuyers; getDealPropertyAvailability
+accounts,accounts/deal-approval-accounts.aspx,accounts/deal-approval-accounts.aspx.cs,candidate / deployment unconfirmed,Deal; getDealPayments; DealDocumenTypes; getDealProperty; GenUsers; DealMaster; DealSharing; getDealDocumentSubmitted; getDealsSharingOthersHOD; getDealsSharingStaffHOD; DealDocumentSubmitted; getDealsConsultants; HR_ContactDetails
+accounts,accounts/deal-approval-hod.aspx,accounts/deal-approval-hod.aspx.cs,candidate / deployment unconfirmed,Deal; getDealPayments; DealRoles; getDealProperty; DealMaster; DealSharing; getDealDocumentSubmitted; getDealsConsultants; getDealsOtherRealEstate; getDealsSharingStaffHOD; getDealsSharingOthersHOD; DealSharingDetails; HR_ContactDetails
+accounts,accounts/deal-commission-payment.aspx,accounts/deal-commission-payment.aspx.cs,candidate / deployment unconfirmed,GenPaymentMode; DealSharingPayments; getDealsSharingStaffHOD; getDealsSharingOthersHOD
+accounts,accounts/deal-edit.aspx,accounts/deal-edit.aspx.cs,candidate / deployment unconfirmed,DealTypes; getPropertyDetails; GenPropertyMaster; GenPropertyClass; getPropertyBuyers; DealCommissionTypes; GenPaymentMode; DealDocumenTypes; GenUsers; getEmployees; DealMaster; DealSharing; getDealProperty; GenPhoneType; getDealPayments; DealPayments; getDealOtherRealEstate; getDealsOtherRealEstate; getDealDocumentSubmitted; DealBuyers; GetPropertyDetails; getPropertyBasicDetails; DealDocumentSubmitted; getDealPropertyAvailability
+accounts,accounts/deal-main.aspx,accounts/deal-main.aspx.cs,candidate / deployment unconfirmed,GenModulesDetail; GenUserFormRights; getUserLoginDetails; GenModulesCategory; getDeals
+accounts,accounts/deal-main_O 90 01-04-2017.aspx,,variant / deployment unconfirmed,GenModulesDetail; GenUserFormRights
+accounts,accounts/deal-main_Orignal as 27-11-2016.aspx,,variant / deployment unconfirmed,GenModulesDetail; GenUserFormRights
+accounts,accounts/deal-print-hod.aspx,accounts/deal-print-hod.aspx.cs,candidate / deployment unconfirmed,getDealPayments; getDealsSharingOthersHOD; DealMaster; DealSharing; getDealProperty; getClientInformation; getClientPhoneDetail; DealBuyers; DealSharingDetails; getDealDocumentSubmitted; getDealsSharingStaffHOD
+accounts,accounts/deal-print-hod_Orignal as 27-11-2016.aspx,,variant / deployment unconfirmed,getDealPayments; getDealsSharingOthersHOD
+accounts,accounts/deal-print.aspx,accounts/deal-print.aspx.cs,candidate / deployment unconfirmed,getDealPayments; getDealsOtherRealEstate; DealMaster; DealSharing; getDealProperty; getClientInformation; getClientPhoneDetail; DealBuyers; getDealPropertySourcedBy; getDealsConsultants; getDealDocumentSubmitted
+accounts,accounts/freehold.html,,variant / deployment unconfirmed,Accounts
+accounts,accounts/lease.html,,candidate / deployment unconfirmed,
+accounts,accounts/newcheqs.asp,,candidate / deployment unconfirmed,
+accounts,accounts/payroll-deduct-add.aspx,accounts/payroll-deduct-add.aspx.cs,candidate / deployment unconfirmed,HR_Department; HR_PayName; getPayrollDeductAdd; getEmployees; HR_PayrollDeductAdd
+accounts,accounts/personnel-pictures.asp,,candidate / deployment unconfirmed,getEmployees
+accounts,accounts/personnelbasicpaydetail.asp,,candidate / deployment unconfirmed,getHREmployee; HR_PayName; HR_BasicPayDetail
+accounts,accounts/personnelbasicpaydetailmaintenance.asp,,candidate / deployment unconfirmed,getHREmployee; HR_PayName; MaintenanceOverhead1
+accounts,accounts/print_cheq.asp,,candidate / deployment unconfirmed,AccCheques
+accounts,accounts/process.aspx,accounts/process.aspx.cs,candidate / deployment unconfirmed,getUserLoginDetails
+accounts,accounts/report-business-period.aspx,accounts/report-business-period.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-client-details.aspx,accounts/report-client-details.aspx.cs,candidate / deployment unconfirmed,getClientInformation; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-client-employees.aspx,accounts/report-client-employees.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; vwPrptyByEmp; getClientInformation; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-commission-payment-others.aspx,accounts/report-commission-payment-others.aspx.cs,candidate / deployment unconfirmed,getDealSharingPaymentsOthers; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-commission-payment-staff.aspx,accounts/report-commission-payment-staff.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-commissionslip.aspx,accounts/report-commissionslip.aspx.cs,candidate / deployment unconfirmed,getdealclosedby; getEmployees; HR_Department; getPayrollPeriod; getCompanyDetails; DealSharingPayments
+accounts,accounts/report-comp-earning.aspx,accounts/report-comp-earning.aspx.cs,candidate / deployment unconfirmed,GenPropertyMaster; getCompanyDetails; getCompanyContactDetails; vwPMPropertyComplaints
+accounts,accounts/report-deal-details.aspx,accounts/report-deal-details.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getDealSharingSummaryOthers; getDealsByConsultants; DealSharingDetails; HR_EmploymentDetail; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-deal-employees.aspx,accounts/report-deal-employees.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; GenPropertyType; getEmployeesForCorrespondence; DealPayments; DealSharingDetails; DealMaster; getDealsByConsultants; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-deal-property-details.aspx,accounts/report-deal-property-details.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-deal-property-summary.aspx,accounts/report-deal-property-summary.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; vwPrptyByEmp; getDealsSummary; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-deal-receivables.aspx,accounts/report-deal-receivables.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-department-properties.aspx,accounts/report-department-properties.aspx.cs,candidate / deployment unconfirmed,HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-dept-deal-property-summary-others.aspx,accounts/report-dept-deal-property-summary-others.aspx.cs,candidate / deployment unconfirmed,HR_Department; getDeptConsultantSharingDtls; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-dept-deal-property-summary.aspx,accounts/report-dept-deal-property-summary.aspx.cs,candidate / deployment unconfirmed,HR_Department; getDeptConsultantSharingDtls; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-dept-deal-property-summary31-08-2015.aspx,,variant / deployment unconfirmed,HR_Department
+accounts,accounts/report-for-pdc.aspx,accounts/report-for-pdc.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-invoice-maintenance-complaints.aspx,accounts/report-invoice-maintenance-complaints.aspx.cs,candidate / deployment unconfirmed,vwPmPropertyComplaints
+accounts,accounts/report-loans.aspx,accounts/report-loans.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-other-services.aspx,accounts/report-other-services.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-payroll-summary.aspx,accounts/report-payroll-summary.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getPayrollPeriod; getCompanyDetails; getCompanyContactDetails; getPayrollAddDeduct; DealSharingPayments; HR_BasicPayDetail; getAttendanceSummary; HR_AttendanceRules
+accounts,accounts/report-payslip.aspx,accounts/report-payslip.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getPayrollPeriod; getCompanyDetails; getPayrollAddDeduct; HR_BasicPayDetail; getAttendanceSummary; HR_AttendanceRules; DealSharingPayments
+accounts,accounts/report-property-employees.aspx,accounts/report-property-employees.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; vwPrptyByEmp; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-property-sales.aspx,accounts/report-property-sales.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-sales-summary-details.aspx,accounts/report-sales-summary-details.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; DealPayments; DealCommissionTypes; rptSalesSummary
+accounts,accounts/report-sales-summary.aspx,accounts/report-sales-summary.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getBusinessPeriod; getEmployeesForCorrespondence; DealSharing; rptSalesSummary; DealPayments; DealCommissionTypes; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/report-setup-comm-list.aspx,accounts/report-setup-comm-list.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+accounts,accounts/sales.html,,candidate / deployment unconfirmed,
+accounts,accounts/send-mail-sms.asp,,candidate / deployment unconfirmed,getClientInformation; getClientPhoneDetail; getDealPayments; getDealProperty; getStaffEmails; getDealsSharingStaffHOD; GenClientMaster; getDealsSharingOthersHOD; getDealMobileStaffOthers
+accounts,accounts/service-add.aspx,accounts/service-add.aspx.cs,candidate / deployment unconfirmed,OtherServicesTypes; getEmployeesForCorrespondence; GenUsers; getEmployees; getOtherServicesClients; OtherServices; OtherServicesSharing
+accounts,accounts/service-approval.aspx,accounts/service-approval.aspx.cs,candidate / deployment unconfirmed,getOtherServicesSharing; GenUsers; OtherServices; OtherServicesSharing
+accounts,accounts/service-edit.aspx,accounts/service-edit.aspx.cs,candidate / deployment unconfirmed,OtherServicesTypes; GenUsers; getEmployees; getEmployeesForCorrespondence; getOtherServicesClients; OtherServices; OtherServicesSharing
+accounts,accounts/services-main.aspx,accounts/services-main.aspx.cs,candidate / deployment unconfirmed,GenModulesDetail; GenUserFormRights; getUserLoginDetails; GenModulesCategory; getOtherServicesMain; getDeals
+accounts,accounts/services-print-hod.aspx,accounts/services-print-hod.aspx.cs,candidate / deployment unconfirmed,getOtherServicesMain; getCompanyDetails; getOtherServicesSharing
+accounts,accounts/services-print-staff.aspx,accounts/services-print-staff.aspx.cs,candidate / deployment unconfirmed,getOtherServicesMain; getCompanyDetails; getOtherServicesSharing
+accounts,accounts/settings-sms.aspx,accounts/settings-sms.aspx.cs,candidate / deployment unconfirmed,GenServerSMS; GenUsers; GenCompany
+accounts,accounts/test.html,,candidate / deployment unconfirmed,
+accounts,accounts/utilities.asp,,candidate / deployment unconfirmed,GenModulesCategory; GenModules; HR_Personnel
+admin,admin/AddUser.asp,,candidate / deployment unconfirmed,HR_Personnel; HR_Department; HR_Nationality; GenCountry; GenSecuUserType; GenUsers; HR_EmploymentDetail
+admin,admin/AddUser1.asp,,candidate / deployment unconfirmed,GenUsers; GenSecuUserType
+admin,admin/AddUserSave.asp,,candidate / deployment unconfirmed,
+admin,admin/AllClients.aspx,admin/AllClients.aspx.cs,candidate / deployment unconfirmed,getclientInformation; getClientInformation; GenUsers
+admin,admin/AllUser_main.asp,,candidate / deployment unconfirmed,vwCompAppUsers
+admin,admin/Copy of adminmain.html,,variant / deployment unconfirmed,
+admin,admin/GenDefinitionClassSpacification.asp,,candidate / deployment unconfirmed,GenClassAttributes; GenPropertyClass
+admin,admin/GenDefinitionClassSpacificationValues.asp,,candidate / deployment unconfirmed,GenClassAttributesValues; GenPropertyClass; GenClassAttributes
+admin,admin/GenDefinitionClassSpacification_old.asp,,variant / deployment unconfirmed,GenClassAttributes; GenPropertyClass
+admin,admin/GenDefinitionForm.asp,,candidate / deployment unconfirmed,
+admin,admin/GenDefinitionFormSaveEdit.asp,,candidate / deployment unconfirmed,
+admin,admin/GenDefinitionModuleContracts.asp,,candidate / deployment unconfirmed,GenContractTypes; GenModules; GenCompanyModule
+admin,admin/GenDefinitionModuleContractsTypes.asp,,candidate / deployment unconfirmed,GenContractDtls; GenModules; GenCompanyModule; GenContractTypes
+admin,admin/GenDefinitionParentChild.asp,,candidate / deployment unconfirmed,GenPropertyRelation; GenPropertyClass
+admin,admin/GenDefinitionPropertyFacility.asp,,candidate / deployment unconfirmed,GenPropertyAttributes; GenPropertyClass
+admin,admin/GenDeveloper-Main.aspx,admin/GenDeveloper-Main.aspx.cs,candidate / deployment unconfirmed,GenCountry; getPropertyDevelopers; GenDeveloper
+admin,admin/GenProjects-Main.aspx,admin/GenProjects-Main.aspx.cs,candidate / deployment unconfirmed,GenDeveloper; GenPropertyStatus; GenCountry; GenState; GenCity; GenLocation; getGenProjects; GenProjectImages; GenProjects
+admin,admin/Lable_Security_Settings.aspx,admin/Lable_Security_Settings.aspx.cs,candidate / deployment unconfirmed,GenModulesDetail; GenModules; GenModulesCategory; getHREmployee; getEmployeesForCorrespondence; getHRActiveEmployee; GenUserFormRights; GenUserModuleDtl; GenUserRightsDtl; getEmployees
+admin,admin/MasterTables.html,,candidate / deployment unconfirmed,
+admin,admin/Policies.html,,candidate / deployment unconfirmed,
+admin,admin/RptDailySummary.aspx,admin/RptDailySummary.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; vwCallDetails; getDepartmentPropertiesDtls; GenPropertyClass; getclientinformation; GenClientType; DealMaster; DealTypes; DealSharingDetails; PM_Property_Complaint; GenComplaintStatus; GenComplainType; PM_InstalmentRecieved; GenInstalmentStatus; PM_TenancyContract; GenPropertyMaster; vwPMComplaintsEmp
+admin,admin/SecuritySetting.aspx,admin/SecuritySetting.aspx.cs,candidate / deployment unconfirmed,vwCompanyModules; getHREmployee; getEmployeesForCorrespondence; vwModules; getHRActiveEmployee; GenUserModuleDtl; GenUserRightsDtl; getEmployees
+admin,admin/UserGrades.aspx,admin/UserGrades.aspx.cs,candidate / deployment unconfirmed,HR_Department; getEmployeesForCorrespondence; GenUserGrades; HR_EmploymentDetail
+admin,admin/UserManual/Call Inquiry/CRM_2ndFollowup/CRM_2ndFollowup.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Call Inquiry/CRM_Followup/CRM_Followup.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Call Inquiry/Call_Inquiry/Call_Inquiry.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Call Inquiry/ConsultantCalls/ConsultantCalls.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Call Inquiry/HOD_Report/HOD_Report.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/ClientDef/ClientDef.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Complaints/Complaints.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/DailyActivity/DailyActivity.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/DealAccAproval/DealAccAproval.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/DealHOD/DealHOD.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/DealSub/DealSub.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/EditLandlord/EditLandlord.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/EditTenancyContract/EditTenancyContract.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Expense/Expense.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Invoicing/Invoicing.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Landlord/Landlord.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/ManagementContract/ManagementContract.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Memos/Memos.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Minutes/Minutes.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/MyDocuments/MyDocuments.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Planer/Planer.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/Property/Property.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/PropertyDef/PropertyDef.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/PropertySearch/PropertySearch.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/PropertySubUnits/PropertySubUnits.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/ReplaceInstalment/ReplaceInstalment.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/ServiceContract/ServiceContract.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/TenancyContract/TenancyContract.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/TerminateTenancyContract/TerminateTenancyContract.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/UpdateInstalment/UpdateInstalment.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual/UserManual.html,,candidate / deployment unconfirmed,
+admin,admin/UserManual.html,,candidate / deployment unconfirmed,
+admin,admin/address.aspx,admin/address.aspx.cs,candidate / deployment unconfirmed,GenCountry; GenState; GenCity; GenLocation
+admin,admin/adminmain.html,,candidate / deployment unconfirmed,
+admin,admin/alerts.asp,,candidate / deployment unconfirmed,
+admin,admin/contentmain.html,,candidate / deployment unconfirmed,
+admin,admin/contents.html,,candidate / deployment unconfirmed,
+admin,admin/correspondence-sender.asp,,candidate / deployment unconfirmed,getEmployeesForCorrespondence; getCorrespondenceSender; HR_CorrespondenceSender
+admin,admin/default.html,,candidate / deployment unconfirmed,
+admin,admin/email_setting.html,,candidate / deployment unconfirmed,
+admin,admin/index.aspx,admin/index.aspx.cs,candidate / deployment unconfirmed,getAdminSettings
+admin,admin/module_edit.asp,,candidate / deployment unconfirmed,GenModuleLables
+admin,admin/module_use_default.asp,,candidate / deployment unconfirmed,GenModuleLables
+admin,admin/modulecategory-add.asp,,candidate / deployment unconfirmed,GenModulesDetail; GenModulesCategory
+admin,admin/modulecategory-edit.asp,,candidate / deployment unconfirmed,GenModulesCategory; GenModulesDetail
+admin,admin/modulecategoryMngt.asp,,candidate / deployment unconfirmed,GenModuleLables; GenModules; GenModulesDetail
+admin,admin/modulecategory_edit.asp,,candidate / deployment unconfirmed,GenModuleLables
+admin,admin/modulecategory_use_default.asp,,candidate / deployment unconfirmed,GenModuleLables
+admin,admin/modulemanagement_export.asp,,candidate / deployment unconfirmed,GenModuleLables; GenModules; GenModulesDetail
+admin,admin/modulemanagement_print.asp,,candidate / deployment unconfirmed,GenModuleLables; GenModules; GenModulesDetail
+admin,admin/modulesubcategory_edit.asp,,candidate / deployment unconfirmed,GenModuleLables; GenModulesDetail
+admin,admin/modulesubcategory_use_default.asp,,candidate / deployment unconfirmed,GenModuleLables
+admin,admin/password-maintenance.aspx,admin/password-maintenance.aspx.cs,candidate / deployment unconfirmed,getUserLoginDetails; GenUsers; HR_UserAccounts
+admin,admin/personnelcontactdetails.asp,,candidate / deployment unconfirmed,HR_ContactDetails
+admin,admin/personnelinfo.asp,,candidate / deployment unconfirmed,HR_Personnel; HR_Nationality; GenCountry
+admin,admin/personnelmenu.asp,,candidate / deployment unconfirmed,
+admin,admin/property-content.asp,,candidate / deployment unconfirmed,
+admin,admin/report-PropertySubmission.aspx,admin/report-PropertySubmission.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+admin,admin/reports-main.html,,candidate / deployment unconfirmed,
+admin,admin/reports-management-details.aspx,admin/reports-management-details.aspx.cs,candidate / deployment unconfirmed,getUserReports
+admin,admin/reports-management.aspx,admin/reports-management.aspx.cs,candidate / deployment unconfirmed,HR_Department; getSystemReports; vwModules; vwCompanyModules; getEmployeesForCorrespondence; GenUserReports
+admin,admin/settings-accounts.aspx,admin/settings-accounts.aspx.cs,candidate / deployment unconfirmed,getBusinessPeriod; getPayrollPeriod; DealCommissionStructure; HR_PayName; HR_LoanTypes; DealTypes; DealCommissionTypes; DealDocumenTypes; HR_PayrollPeriod; DealCommissionStructureDetail; DealBusinessPeriod
+admin,admin/settings-company.aspx,admin/settings-company.aspx.cs,candidate / deployment unconfirmed,GenCompany; GenUsers
+admin,admin/settings-email.aspx,admin/settings-email.aspx.cs,candidate / deployment unconfirmed,getEmailSettings; GenCompany; GenUsers
+admin,admin/settings-hr.aspx,admin/settings-hr.aspx.cs,candidate / deployment unconfirmed,GenCountry; HR_HolidayType; getBusinessPeriod; HR_Colors; HR_AttendanceAdjustedFor; HR_AttendanceAdjustmentType; getAttendanceRuleSummary; HR_Department; HR_Designation; HR_Language; HR_FamilyRelationship; HR_Nationality; HR_VisaType; HR_EmployeeStatus; HR_LeaveTypes; getHolidays; HR_AlertTypes; HR_VehicleType; HR_CarManufacturers; HR_CarModelYear; HR_CarTypes; HR_ApprovalType; HR_AttendanceRules; HR_HolidayManagement
+admin,admin/settings-logs.aspx,admin/settings-logs.aspx.cs,candidate / deployment unconfirmed,getCalls; GenUsers; getHREmployee
+admin,admin/settings-sms.aspx,admin/settings-sms.aspx.cs,candidate / deployment unconfirmed,GenServerSMS; GenUsers; GenCompany
+admin,admin/system_settings.html,,candidate / deployment unconfirmed,
+admin,admin/template.asp,,candidate / deployment unconfirmed,
+admin,admin/template_main.asp,,candidate / deployment unconfirmed,
+root,area-converter.htm,,candidate / deployment unconfirmed,
+call_center,call_center/AddInquiry.aspx,call_center/AddInquiry.aspx.cs,candidate / deployment unconfirmed,GenPhoneType; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Language; HR_Department; getHRActiveEmployee; CallMaster; CallDtl
+call_center,call_center/CRMFollowup.aspx,call_center/CRMFollowup.aspx.cs,candidate / deployment unconfirmed,CallDtl; GenPhoneType; GenRatings; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel; CallFollowupDtl
+call_center,call_center/CRMFollowup15.aspx,call_center/CRMFollowup15.aspx.cs,candidate / deployment unconfirmed,CallDtl; GenPhoneType; GenRatings; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel; CallFollowupDtl
+call_center,call_center/CRMInquiries.aspx,call_center/CRMInquiries.aspx.cs,candidate / deployment unconfirmed,getCalls; CallFollowupDtl; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel; GenFollowupType
+call_center,call_center/CRMInquiries_O24-05-2016.aspx,,variant / deployment unconfirmed,getCalls; CallFollowupDtl; GenFollowupType
+call_center,call_center/DeptInquiries.aspx,call_center/DeptInquiries.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyAvailabilityType; getCalls; CallFollowupDtl; GenCountry; GenCity; GenLocation; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel; GenUsers; getemployees; CallMaster
+call_center,call_center/EditInquiry.aspx,call_center/EditInquiry.aspx.cs,candidate / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenPhoneType; CallDtl; HR_Department; getHRActiveEmployee; GenInquiryType; GenInquirySource; HR_Language; CallMaster
+call_center,call_center/EmployeeInquiries.aspx,call_center/EmployeeInquiries.aspx.cs,candidate / deployment unconfirmed,getCalls; CallFollowupDtl; GenUsers; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel
+call_center,call_center/FollowupCall.aspx,call_center/FollowupCall.aspx.cs,candidate / deployment unconfirmed,CallDtl; GenPhoneType; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel; CallFollowupDtl; GenPropertyMaster; GenPropertyType; getEmployees
+call_center,call_center/Inquiries.aspx,call_center/Inquiries.aspx.cs,candidate / deployment unconfirmed,GenPhoneType; CallFollowupDtl; vwCallDetails; CallMaster; CallDtl
+call_center,call_center/Inquiries_O25-05-2016.aspx,,variant / deployment unconfirmed,GenPhoneType; CallFollowupDtl; vwCallDetails
+call_center,call_center/Inquiries_Orignal 20-04-2016.aspx,,variant / deployment unconfirmed,GenPhoneType; CallFollowupDtl; vwCallDetails
+call_center,call_center/MGRFollowup.aspx,call_center/MGRFollowup.aspx.cs,candidate / deployment unconfirmed,CallDtl; GenPhoneType; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel; CallFollowupDtl; GenRatings
+call_center,call_center/MgrViewInquiry.aspx,call_center/MgrViewInquiry.aspx.cs,candidate / deployment unconfirmed,CallDtl; GenPhoneType; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel; CallFollowupDtl; GenRatings
+call_center,call_center/SelectCallDate.asp,,candidate / deployment unconfirmed,
+call_center,call_center/ShowRelated.aspx,call_center/ShowRelated.aspx.cs,candidate / deployment unconfirmed,
+call_center,call_center/SubmitInquiry.aspx,call_center/SubmitInquiry.aspx.cs,candidate / deployment unconfirmed,GenCountry; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenPhoneType; HR_Department; GenInquiryType; GenInquirySource; HR_Language; CallMaster; CallDtl
+call_center,call_center/SubmitInquiryO.aspx,,candidate / deployment unconfirmed,GenCountry; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenPhoneType; HR_Department; GenInquiryType; GenInquirySource; HR_Language
+call_center,call_center/ViewInquiry.aspx,call_center/ViewInquiry.aspx.cs,candidate / deployment unconfirmed,CallDtl; GenPhoneType; GenCallSMSs; CallMaster; GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyAvailabilityType; GenInquiryType; GenInquirySource; HR_Department; HR_Personnel
+call_center,call_center/dept_callreport-Old.asp,,variant / deployment unconfirmed,
+call_center,call_center/dept_callreport.asp,,candidate / deployment unconfirmed,
+call_center,call_center/dept_callreportDetail.asp,,candidate / deployment unconfirmed,
+call_center,call_center/report-Call-Summary.aspx,call_center/report-Call-Summary.aspx.cs,candidate / deployment unconfirmed,HR_Department; vwCallDetails; getEmployees; getCompanyDetails; getCompanyContactDetails
+call_center,call_center/report-CallDetails.aspx,call_center/report-CallDetails.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+call_center,call_center/report-CallSMSDetails.aspx,call_center/report-CallSMSDetails.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+call_center,call_center/report-CallsBySource.aspx,call_center/report-CallsBySource.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCalls; getCompanyDetails; getCompanyContactDetails
+call_center,call_center/report-Custom-CallDetails.aspx,call_center/report-Custom-CallDetails.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+call_center,call_center/report-FollowUpDetails.aspx,call_center/report-FollowUpDetails.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+call_center,call_center/report-FullDetails.aspx,call_center/report-FullDetails.aspx.cs,candidate / deployment unconfirmed,vwCallDetails; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+call_center,call_center/xxx/Inquiries.aspx,call_center/xxx/Inquiries.aspx.cs,variant / deployment unconfirmed,GenPhoneType; CallFollowupDtl; vwCallDetails; CallMaster; CallDtl
+clients,clients/BouncedChequesLogs.aspx,clients/BouncedChequesLogs.aspx.cs,candidate / deployment unconfirmed,PM_TenancyContractInst
+clients,clients/ChangePassword.aspx,clients/ChangePassword.aspx.cs,candidate / deployment unconfirmed,GenUsers
+clients,clients/Childs.aspx,clients/Childs.aspx.cs,candidate / deployment unconfirmed,GenPropertyPrice; GenPropertyMaster
+clients,clients/ComplaintInvoice.aspx,clients/ComplaintInvoice.aspx.cs,candidate / deployment unconfirmed,vwPMPropertyComplaints
+clients,clients/Complaints.aspx,clients/Complaints.aspx.cs,candidate / deployment unconfirmed,PM_Property_Complaint; GenPropertyMaster; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+clients,clients/ComplaintsInvoicing.aspx,clients/ComplaintsInvoicing.aspx.cs,candidate / deployment unconfirmed,vwPMPropertyComplaints; getEmployeesForCorrespondence; genPropertyMaster; PM_Property_Complaint
+clients,clients/ContactUs.aspx,clients/ContactUs.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/FeedBack.aspx,clients/FeedBack.aspx.cs,candidate / deployment unconfirmed,GenUsers
+clients,clients/InstallationHistory.aspx,clients/InstallationHistory.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; GenClientMaster; GenPropertyMaster; PM_TenancyContractInst; PM_TenancyContract
+clients,clients/LPCases.aspx,clients/LPCases.aspx.cs,candidate / deployment unconfirmed,vwPMTenancyContracts; PMCases; GenPriority; GenPMCaseStatus; GenCaseType; PMCaseFor; GenPropertyMaster
+clients,clients/LPCases1.aspx,clients/LPCases1.aspx.cs,candidate / deployment unconfirmed,vwPMTenancyContracts; PMCases; GenPriority; GenPMCaseStatus; GenCaseType; PMCaseFor; GenPropertyMaster
+clients,clients/LPCasesxx.aspx,,candidate / deployment unconfirmed,vwPMTenancyContracts; PMCases; GenPriority; GenPMCaseStatus; GenCaseType; PMCaseFor
+clients,clients/PrintClient.aspx,clients/PrintClient.aspx.cs,candidate / deployment unconfirmed,GenPhoneType; GenPropertyPrice; GenLocation; GenState; GenPropertyStatus; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity
+clients,clients/PropertiesAvailable.aspx,clients/PropertiesAvailable.aspx.cs,candidate / deployment unconfirmed,GenPropertyMaster; vwPMAvailableProperties
+clients,clients/PropertyView.aspx,clients/PropertyView.aspx.cs,candidate / deployment unconfirmed,GenClassAttributes; GenPropertyAttributesDtl; GenImageDtl; GenImageTypes; GenPhoneType; GenPropertyMaster; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity; GenPropertyClass; GenPropertyType; GenPropertyAvailabilityType; GenPropertyStatus; GenAreaType; GenState; GenLocation; GenDeveloper; GenProjects; GenPropertyPrice; GenPriceType; GenPriceCategory; GenPropertymaster
+clients,clients/TenancyContract.aspx,clients/TenancyContract.aspx.cs,candidate / deployment unconfirmed,PM_TenancyContract; GenPropertyMaster; GenPropertyClass; GenClientMaster; GenTitle
+clients,clients/TestQuery.aspx,clients/TestQuery.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/ViewClient.aspx,clients/ViewClient.aspx.cs,candidate / deployment unconfirmed,GenDocumentType; GenPropertyPrice; GenPropertyMaster; GenCountry; GenCity; GenPropertyClass; GenPropertyAvailabilityType; GenLocation; GenState; GenPhoneType; GenClientMaster; GenClientType; GenTitle; GenAddressType
+clients,clients/landlord-properties-case.aspx,clients/landlord-properties-case.aspx.cs,candidate / deployment unconfirmed,vwPMCases; GenPropertyClass; PM_TenancyContract; genPropertyClass; getPropertyDetails; GenClientMaster; GenPropertyMaster
+clients,clients/landlord-properties-cases.aspx,clients/landlord-properties-cases.aspx.cs,candidate / deployment unconfirmed,vwPMTenancyContracts; PMCases; GenPriority; GenPMCaseStatus; GenCaseType; PMCaseFor; GenPropertyMaster
+clients,clients/landlord-properties.aspx,clients/landlord-properties.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; genPropertyClass; getPropertyDetails; GenClientMaster
+clients,clients/landlord-properties1.aspx,clients/landlord-properties1.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; genPropertyClass; getPropertyDetails; GenClientMaster
+clients,clients/landlord-tenancy-contracts.aspx,clients/landlord-tenancy-contracts.aspx.cs,candidate / deployment unconfirmed,vwPMTenancyContracts
+clients,clients/landlord.aspx,clients/landlord.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/landlord1.aspx,clients/landlord1.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/payement-details.aspx,clients/payement-details.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; GenClientMaster; GenPropertyMaster; vwPMReceivedInstalments; PM_TenancyContract
+clients,clients/personnel-details.aspx,clients/personnel-details.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/print-landlord-properties.aspx,clients/print-landlord-properties.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/property-complaints.aspx,clients/property-complaints.aspx.cs,candidate / deployment unconfirmed,vwPMPropertyComplaints; GenPropertyMaster
+clients,clients/report-Instalments.aspx,clients/report-Instalments.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; GenClientMaster; GenPropertyMaster; getHRActiveEmployee; HR_Department; PM_TenancyContract; getCompanyDetails; getCompanyContactDetails
+clients,clients/report-PeriodSummary.aspx,clients/report-PeriodSummary.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; getHRActiveEmployee; HR_Department; GenPropertyMaster; PM_ManagementContract; getCompanyDetails; getCompanyContactDetails
+clients,clients/report-properties.aspx,clients/report-properties.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/searchProperties.aspx,clients/searchProperties.aspx.cs,candidate / deployment unconfirmed,
+clients,clients/xx/landlord-properties.aspx,clients/xx/landlord-properties.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; genPropertyClass; getPropertyDetails; GenClientMaster
+clients,clients/xx/landlord-properties1.aspx.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; genPropertyClass; getPropertyDetails; GenClientMaster
+root,contentleft.asp,,candidate / deployment unconfirmed,GenUsers; vwUserModulesCategory
+root,contentleft.aspx,contentleft.aspx.cs,candidate / deployment unconfirmed,GenUsers
+root,contenttop.asp,,candidate / deployment unconfirmed,
+root,contenttop.aspx,contenttop.aspx.cs,candidate / deployment unconfirmed,
+root,currency-converter.aspx,currency-converter.aspx.cs,candidate / deployment unconfirmed,
+root,fn.asp,,candidate / deployment unconfirmed,
+root,gethint.asp,,candidate / deployment unconfirmed,
+hr,hr/Default.aspx,hr/Default.aspx.cs,candidate / deployment unconfirmed,
+hr,hr/Deptwise.aspx,hr/Deptwise.aspx.cs,candidate / deployment unconfirmed,rptHRAlerts
+hr,hr/ExpiryReport.aspx,hr/ExpiryReport.aspx.cs,candidate / deployment unconfirmed,vwPMManagementContracts; vwPMTenancyContracts; vwPMServiceContracts2
+hr,hr/HRAlertsMay2016.htm,,candidate / deployment unconfirmed,
+hr,hr/HRTask1.aspx,hr/HRTask1.aspx.cs,candidate / deployment unconfirmed,
+hr,hr/HRTaskJ.aspx,hr/HRTaskJ.aspx.cs,candidate / deployment unconfirmed,HR_AlertTypes; rptHRAlerts
+hr,hr/Mr.Sami.html,,candidate / deployment unconfirmed,
+hr,hr/Test.asp,,candidate / deployment unconfirmed,
+hr,hr/_Ronald.htm,,candidate / deployment unconfirmed,
+hr,hr/add-employee.asp,,candidate / deployment unconfirmed,GenSecuUserType; HR_Department; HR_Designation; getCompanyBranches; HR_Nationality; GenCountry; GenUsers; HR_Personnel; HR_EmploymentDetail; getEmployees; HR_UserAccounts
+hr,hr/application-approvals.aspx,hr/application-approvals.aspx.cs,candidate / deployment unconfirmed,HR_ApprovalType; rptLoans; rptLeaveHistory2017v2; vwShortVisitEmployee; getLoanPaymentPlan; getEmployees; getLoanApprovals; HR_LoanApproval; HR_Loan; getLeaveApprovalDetails; HR_LeaveApproval; HR_LeaveApplication; tblSVApplication; GenUsers; HR_LoanPaymentPlan; getPayrollPeriod; HR_PayrollDetails
+hr,hr/application-approvals_Orignal as 16-04-2017.aspx,,variant / deployment unconfirmed,HR_ApprovalType; rptLoans; rptLeaveHistory; getLoanPaymentPlan
+hr,hr/application-approvals_Orignal as 27-11-2016.aspx,,variant / deployment unconfirmed,HR_ApprovalType; rptLoans; rptLeaveHistory; getLoanPaymentPlan
+hr,hr/application-approvalsxxx.aspx.aspx,,candidate / deployment unconfirmed,HR_ApprovalType; rptLoans; rptLeaveHistory; getLoanPaymentPlan
+hr,hr/application-leave.aspx,hr/application-leave.aspx.cs,candidate / deployment unconfirmed,HR_LeaveTypes; rptLeaveHistory2017v2; getHREmployee; rptLeaveHistory; HR_LeaveApplication
+hr,hr/application-loans-paymentplan.aspx,hr/application-loans-paymentplan.aspx.cs,candidate / deployment unconfirmed,GenPaymentMode; getLoanPaymentPlan; HR_Loan; HR_LoanPaymentPlan
+hr,hr/application-loans.aspx,hr/application-loans.aspx.cs,candidate / deployment unconfirmed,HR_LoanTypes; rptLoans; HR_Loan; HR_LoanPaymentPlan
+hr,hr/application-project.aspx,hr/application-project.aspx.cs,candidate / deployment unconfirmed,HR_AttendanceAdjustedFor; vwShortVisitEmployee; tblSVApplication
+hr,hr/attendance-adjustment-request.asp,,candidate / deployment unconfirmed,HR_AttendanceAdjustmentType; HR_AttendanceAdjustedFor; HR_AdvandAttApproval; HR_AttendanceAdjustment; HR_Attendance; HR_HolidayType
+hr,hr/attendance-adjustment.asp,,candidate / deployment unconfirmed,HR_AttendanceAdjustmentType; HR_AttendanceAdjustedFor; HR_AttendanceAdjustment; HR_Attendance; HR_HolidayType
+hr,hr/attendance-management-Old29122010.asp,,variant / deployment unconfirmed,GenModulesDetail; GenUserFormRights; getEmployees
+hr,hr/attendance-management.asp,,candidate / deployment unconfirmed,GenModulesDetail; GenUserFormRights; getEmployees
+hr,hr/attendance-management2.asp,,candidate / deployment unconfirmed,GenModulesDetail; GenUserFormRights; getEmployees
+hr,hr/attendance-summary.asp,,candidate / deployment unconfirmed,HR_LeaveApplication; HR_AttendanceAdjustment; HR_HolidayType; getEmployees; HR_EmploymentDetail; HR_PersonnelTimings; HR_AttendanceAdjustedFor; HR_Attendance; HR_AttendanceSummary
+hr,hr/attendance-update.aspx,hr/attendance-update.aspx.cs,candidate / deployment unconfirmed,getUserLoginDetails; HR_AttendanceSummary; getEmployees; HR_AttendanceAdjustedFor; HR_AttendanceAlert
+hr,hr/attendance-update2.aspx,hr/attendance-update2.aspx.cs,candidate / deployment unconfirmed,getUserLoginDetails; HR_Attendance; getEmployees; HR_AttendanceAdjustedFor; HR_AttendanceAlert
+hr,hr/attendance-upload-orig.asp,,candidate / deployment unconfirmed,HR_Attendance; HR_AttendanceSummary
+hr,hr/attendance-upload.asp,,candidate / deployment unconfirmed,HR_Attendance; HR_AttendanceSummary
+hr,hr/attendance-upload2.asp,,candidate / deployment unconfirmed,HR_Attendance
+hr,hr/attendance-upload_OLD AS 18-06-2015 HR ALERTS.asp,,variant / deployment unconfirmed,HR_Attendance; HR_AttendanceSummary
+hr,hr/attendance-upload_Sadaqat updated on 18-06-2015 for Att Email.asp,,variant / deployment unconfirmed,HR_Attendance; HR_AttendanceSummary
+hr,hr/attendance-upload_xxxxxx.asp,,variant / deployment unconfirmed,HR_Attendance; HR_AttendanceSummary
+hr,hr/attendance-viewprint-daily.asp,,candidate / deployment unconfirmed,HR_LeaveApplication; HR_AttendanceAdjustment; HR_HolidayType; getHRAttendance; getCompanyDetails; getCompanyContactDetails; getHRAttendanceSummary
+hr,hr/attendance-viewprint-daily_new.asp,,candidate / deployment unconfirmed,HR_LeaveApplication; HR_AttendanceAdjustment; HR_HolidayType; getHRAttendance; getCompanyDetails; getCompanyContactDetails; getHRAttendanceSummary
+hr,hr/attendance-viewprint-other.asp,,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getHRActiveEmployee; getHRAttendanceSummary
+hr,hr/attendance-viewprint-other_new.asp,,candidate / deployment unconfirmed,HR_LeaveApplication; HR_AttendanceAdjustment; HR_HolidayType; getCompanyDetails; getCompanyContactDetails; getHRActiveEmployee; getHRAttendanceSummary
+hr,hr/attendance-viewprint.asp,,candidate / deployment unconfirmed,
+hr,hr/bulk-attendance-adjustment.asp,,candidate / deployment unconfirmed,HR_AttendanceAdjustmentType; HR_AttendanceAdjustedFor; HR_AttendanceAdjustment; HR_Attendance; HR_HolidayType
+hr,hr/dbUpdate.asp,,candidate / deployment unconfirmed,GenPropertyAttributesDtl; GenClientMaster; GenCountry
+hr,hr/delete.asp,,candidate / deployment unconfirmed,HR_EmploymentDetail; GenUsers
+hr,hr/disable.asp,,candidate / deployment unconfirmed,HR_EmploymentDetail; GenUsers
+hr,hr/employee-arrange.asp,,candidate / deployment unconfirmed,HR_Department; getEmployeesForCorrespondence; HR_EmploymentDetail
+hr,hr/employee-timing.asp,,candidate / deployment unconfirmed,HR_PersonnelTimings
+hr,hr/employees-export.asp,,candidate / deployment unconfirmed,getHREmployee; getEmployees
+hr,hr/employees-print.asp,,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getHREmployee; getEmployees
+hr,hr/employees.asp,,candidate / deployment unconfirmed,GenModulesDetail; GenUserFormRights; getEmployees
+hr,hr/enable.asp,,candidate / deployment unconfirmed,HR_EmploymentDetail; GenUsers
+hr,hr/fn.asp,,candidate / deployment unconfirmed,
+hr,hr/fn11-2018.asp,,candidate / deployment unconfirmed,
+hr,hr/fn_Orignal As 02-01-2016 Javaid.asp,,variant / deployment unconfirmed,
+hr,hr/fn_Orignal_19-11-2014.asp,,variant / deployment unconfirmed,
+hr,hr/fnn.asp,,candidate / deployment unconfirmed,
+hr,hr/jobprofile-print.asp,,candidate / deployment unconfirmed,getHREmployee; HR_ContactDetails; rptCarAllotment; HR_Personnel; PM_UserActLog; HR_EducationalBackground; HR_EmploymentHistory; getDealClosedBy; getDealSumSales; DealCommissionSharing; getPropertyConsultants; getUserLogin; getCalls; getAttendanceAbsence; getAttendanceLate; getAttendancePresent; getAttendanceLeave; getAttendanceSummary; GenConversations; GenConversationsDtl; GenConversationType; GenClientType; GenClientMaster; GenUsers; HR_BasicPayDetail; HR_LeaveApplication; HR_Attendance; HR_HolidayType
+hr,hr/jobprofile.asp,,candidate / deployment unconfirmed,getHREmployee; HR_ContactDetails; rptCarAllotment; HR_Personnel; PM_UserActLog; HR_EducationalBackground; HR_EmploymentHistory; getDealsByConsultants; GenPropertyMaster; GenUsers; getPropertyConsultants; getUserLogin; getCalls; getAttendanceAbsence; getAttendanceLate; getAttendancePresent; getAttendanceLeave; getAttendanceSummary; GenConversations; GenConversationsDtl; GenConversationType; GenClientType; GenClientMaster; HR_BasicPayDetail; HR_LeaveApplication; HR_Attendance; HR_HolidayType
+hr,hr/leave-details.asp,,candidate / deployment unconfirmed,rptLeaveHistory
+hr,hr/leavehistory.asp,,candidate / deployment unconfirmed,HR_LeaveApplication
+hr,hr/loan.asp,,candidate / deployment unconfirmed,HR_Loan; HR_LoanTypes; HR_Personnel
+hr,hr/loanapply.asp,,candidate / deployment unconfirmed,HR_Loan; HR_LoanTypes; HR_Personnel
+hr,hr/loanapproval.asp,,candidate / deployment unconfirmed,HR_Loan; HR_LoanTypes; HR_Personnel
+hr,hr/loanrecord.asp,,candidate / deployment unconfirmed,HR_Loan
+hr,hr/mrk.asp,,candidate / deployment unconfirmed,
+hr,hr/overtime.aspx,hr/overtime.aspx.cs,candidate / deployment unconfirmed,PM_MaintCompEmployee1; HR_OvertimeAdjustment
+hr,hr/overtimechart.aspx,hr/overtimechart.aspx.cs,candidate / deployment unconfirmed,HR_OvertimeAdjustment; PM_MaintCompEmployee1; HR_Designation
+hr,hr/overtimemain.aspx,hr/overtimemain.aspx.cs,candidate / deployment unconfirmed,HR_OvertimeAdjustment; PM_MaintCompEmployee1
+hr,hr/overtimereport.aspx,hr/overtimereport.aspx.cs,candidate / deployment unconfirmed,PM_MaintCompEmployee1
+hr,hr/personnel-pictures.asp,,candidate / deployment unconfirmed,getEmployees
+hr,hr/personnelEID.asp,,candidate / deployment unconfirmed,HR_EmiratesID; HR_Alerts
+hr,hr/personnel_attendance.asp,,candidate / deployment unconfirmed,getHREmployee; HR_ContactDetails
+hr,hr/personnel_details.asp,,candidate / deployment unconfirmed,HR_Personnel; HR_BasicPayDetail; HR_PersonnelTimings; HR_ContactDetails; HR_EmploymentHistory; HR_EducationalBackground; HR_PersonnelLanguages; HR_FamilyBackground; HR_PersonnelContact; HR_Passport; HR_Visa; HR_LaborCard; HR_DrivingLicense; HR_LaborContract; HR_EmiratesID
+hr,hr/personnel_details_print.asp,,candidate / deployment unconfirmed,HR_Personnel; HR_BasicPayDetail; HR_PersonnelTimings; HR_ContactDetails; HR_EmploymentHistory; HR_EducationalBackground; HR_PersonnelLanguages; HR_FamilyBackground; HR_PersonnelContact; HR_Passport; HR_Visa; HR_LaborCard; HR_DrivingLicense; HR_LaborContract; HR_EmiratesID
+hr,hr/personnelcontactdetails.asp,,candidate / deployment unconfirmed,HR_ContactDetails
+hr,hr/personnelcontactperson.asp,,candidate / deployment unconfirmed,HR_PersonnelContact; HR_FamilyRelationship
+hr,hr/personnelcontractdetails.asp,,candidate / deployment unconfirmed,HR_LaborContract; HR_Alerts
+hr,hr/personneldrivinglicense.asp,,candidate / deployment unconfirmed,HR_DrivingLicense; HR_VehicleType; HR_Alerts
+hr,hr/personneleducationalbackground.asp,,candidate / deployment unconfirmed,HR_EducationalBackground; HR_SchoolAttainment
+hr,hr/personnelemploymenthistory.asp,,candidate / deployment unconfirmed,HR_EmploymentHistory; HR_Designation
+hr,hr/personnelemploymentsettings.asp,,candidate / deployment unconfirmed,HR_EmploymentDetail; HR_Designation; HR_Department; HR_EmployeeStatus
+hr,hr/personnelfamilybackground.asp,,candidate / deployment unconfirmed,HR_FamilyBackground; HR_FamilyRelationship; HR_Designation
+hr,hr/personnelinfo.asp,,candidate / deployment unconfirmed,HR_Personnel; getEmployees; HR_UserAccounts; GenSecuUserType; getCompanyBranches; HR_Nationality; GenCountry; GenUsers; General
+hr,hr/personnellaborcard.asp,,candidate / deployment unconfirmed,HR_LaborCard; HR_Alerts
+hr,hr/personnellanguages.asp,,candidate / deployment unconfirmed,HR_PersonnelLanguages; HR_Language
+hr,hr/personnelmenu.asp,,candidate / deployment unconfirmed,
+hr,hr/personnelmenu_ORIGNAL As 11-11-2015.asp,,variant / deployment unconfirmed,
+hr,hr/personnelpassport.asp,,candidate / deployment unconfirmed,HR_Passport; HR_Alerts
+hr,hr/personneltimings.asp,,candidate / deployment unconfirmed,HR_PersonnelTimings
+hr,hr/personnelvisa.asp,,candidate / deployment unconfirmed,HR_Personnel; HR_Visa; HR_VisaType; HR_Designation; HR_Alerts
+hr,hr/real-estate-team-04052008.asp,,variant / deployment unconfirmed,getEmployees
+hr,hr/real-estate-team.asp,,candidate / deployment unconfirmed,getEmployees
+hr,hr/real-estate-team_Mnt.asp,,candidate / deployment unconfirmed,getEmployees
+hr,hr/report-3times-attendance-details.aspx,hr/report-3times-attendance-details.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getEmployeesForCorrespondence; HR_AttendanceAdjustmentType
+hr,hr/report-attendance-daily.aspx,hr/report-attendance-daily.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getEmployees; HR_AttendanceAdjustmentType
+hr,hr/report-attendance-details.aspx,hr/report-attendance-details.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getEmployeesForCorrespondence; HR_AttendanceAdjustmentType
+hr,hr/report-attendance-other.aspx,hr/report-attendance-other.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getEmployees; HR_AttendanceAdjustmentType
+hr,hr/report-attendance-othertimeout.aspx,hr/report-attendance-othertimeout.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getEmployees; HR_AttendanceAdjustmentType
+hr,hr/report-daily-attendence.aspx,hr/report-daily-attendence.aspx.cs,candidate / deployment unconfirmed,vwCallDetails; getCompanyDetails; getCompanyContactDetails; getAttendanceLateAbsent
+hr,hr/report-employee-attendance-bycolors.aspx,hr/report-employee-attendance-bycolors.aspx.cs,candidate / deployment unconfirmed,HR_AttendanceAdjustmentType; HR_AttendanceAdjustedFor; getEmployeesForCorrespondence; HR_Department; HR_AttendanceSummary; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-employee-attendance-details.aspx,hr/report-employee-attendance-details.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getBusinessPeriod; getHRActiveEmployee
+hr,hr/report-employee-attendance.aspx,hr/report-employee-attendance.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getBusinessPeriod; getHRActiveEmployee
+hr,hr/report-employee-cars.aspx,hr/report-employee-cars.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-employee-details.aspx,hr/report-employee-details.aspx.cs,candidate / deployment unconfirmed,getEmployees
+hr,hr/report-employee-hralerts.aspx,hr/report-employee-hralerts.aspx.cs,candidate / deployment unconfirmed,HR_AlertTypes; getUserLoginDetails; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-employee-hralerts_Orignal REMS 09-11-2015.aspx,hr/report-employee-hralerts_Orignal REMS 09-11-2015.aspx.cs,variant / deployment unconfirmed,HR_AlertTypes; getUserLoginDetails; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-employee-leaves-summary.aspx,hr/report-employee-leaves-summary.aspx.cs,candidate / deployment unconfirmed,HR_LeaveTypes; getEmployees; HR_Department; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-employee-leaves.aspx,hr/report-employee-leaves.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-employee-listing.aspx,hr/report-employee-listing.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; HR_EmploymentDetail; HR_Personnel; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-employee-perform-details.aspx,hr/report-employee-perform-details.aspx.cs,candidate / deployment unconfirmed,HR_Department; getBusinessPeriod; getEmployees; GenPropertyMaster; GenClientMaster; rptCarAllotment; getUserActivities; getDealClosedBy; rptSalesSummary; getDealConsultantDepartment; DealCommissionSharing; getHREmployeeListings; getAttendanceSummary; getCalls; getCompanyDetails; getCompanyContactDetails
+hr,hr/report-labor-contract.aspx,hr/report-labor-contract.aspx.cs,candidate / deployment unconfirmed,getEmployees; HR_Department; HR_EmploymentDetail; HR_Personnel; getCompanyDetails; getCompanyContactDetails
+hr,hr/send-attendance O 21-07-2019.asp,,variant / deployment unconfirmed,getAttendanceLateAbsent
+hr,hr/send-attendance.asp,,candidate / deployment unconfirmed,getAttendanceLateAbsent
+hr,hr/send-attendanceREMS O 20-09-2015.aspx,hr/send-attendanceREMS O 20-09-2015.aspx.cs,variant / deployment unconfirmed,getAttendanceLateAbsent
+hr,hr/sendmessage.asp,,candidate / deployment unconfirmed,GenConversationType; GenUsers; GenConversations; HR_ContactDetails
+root,index-N.asp,,candidate / deployment unconfirmed,vwPrptyByEmpNew; getBasicActiveEmployeeDetails
+root,index.asp,,candidate / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,index.html,,candidate / deployment unconfirmed,
+root,index02012019.asp,,variant / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,index02112019.asp,,variant / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,indexO02012020.asp,,variant / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,index_Changed Back on 02-01-2015.asp,,variant / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,index_ORIGNAL_03-01-2015.asp,,variant / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,index_Orignal 02-01-2017.asp,,variant / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,index_Orignal as 02-01-2016.asp,,variant / deployment unconfirmed,getBasicActiveEmployeeDetails
+root,logout.aspx,,candidate / deployment unconfirmed,
+root,main.html,,candidate / deployment unconfirmed,
+marketing,marketing/AddChild.aspx,marketing/AddChild.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyStatus; GenAreaType; GenFacingLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenImageTypes; GenUsers; GenPropertyMaster; GenFacingDtl; GenClassAttributesDtl; GenPropertyAttributesDtl; GenImageDtl
+marketing,marketing/AddDeveloperContract.aspx,marketing/AddDeveloperContract.aspx.cs,candidate / deployment unconfirmed,GenClientMaster; GenPropertyClass; GenPropertyMaster; GenCommissionTypes; GenCompany; MrKt_Contracts; Mrkt_ContractsPP; Mrkt_ContractsPPDtl; Mrkt_ContractsWitness
+marketing,marketing/AddPartnerShipContract.aspx,marketing/AddPartnerShipContract.aspx.cs,candidate / deployment unconfirmed,GenClientMaster; GenPropertyClass; GenPropertyMaster; GenCommissionTypes; GenCompany; MrKt_Contracts; Mrkt_ContractsWitness
+marketing,marketing/Childs.aspx,marketing/Childs.aspx.cs,candidate / deployment unconfirmed,GenPropertyPrice; GenPropertyMaster
+marketing,marketing/DeveloperContract.aspx,marketing/DeveloperContract.aspx.cs,candidate / deployment unconfirmed,GenCommissionTypes; Mrkt_Contracts
+marketing,marketing/EditC.aspx,marketing/EditC.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenPhoneType; GenCountry; GenClientType; GenCity; GenClientMaster
+marketing,marketing/EditDeveloperContract.aspx,marketing/EditDeveloperContract.aspx.cs,candidate / deployment unconfirmed,GenClientMaster; GenPropertyClass; GenPropertyMaster; GenCommissionTypes; Mrkt_ContractsPP; Mrkt_ContractsPPDtl; Mrkt_ContractsWitness; Mrkt_Contracts; GenCompany
+marketing,marketing/EditP.aspx,marketing/EditP.aspx.cs,candidate / deployment unconfirmed,GenPropertyType; GenPropertyClass; GenPropertyStatus; GenPropertyAvailabilityType; GenPropertyCategory; GenAreaType; GenFacingLocation; GenDeveloper; GenProjects; GenCountry; GenState; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenPropertyAttributesDtl; GenPriceType; GenPriceCategory; GenPropertyPrice; GenImageTypes; GenImageDtl; GenPropertyMaster; GenFacingDtl; GenClassAttributesDtl
+marketing,marketing/EditPartnerShipContract.aspx,marketing/EditPartnerShipContract.aspx.cs,candidate / deployment unconfirmed,GenClientMaster; GenPropertyClass; GenPropertyMaster; GenCommissionTypes; Mrkt_ContractsWitness; Mrkt_Contracts; GenCompany
+marketing,marketing/ImagesView.aspx,marketing/ImagesView.aspx.cs,candidate / deployment unconfirmed,GenImageDtl; GenImageTypes; GenPropertyMaster
+marketing,marketing/MyClients.aspx,marketing/MyClients.aspx.cs,candidate / deployment unconfirmed,GenPropertyMaster; GenClientMaster
+marketing,marketing/MyProperties.aspx,marketing/MyProperties.aspx.cs,candidate / deployment unconfirmed,GenPropertyRelation; GenPropertyPrice; GenPropertyClass; GenPropertyAvailabilityType; GenCountry; GenCity; GenLocation; GenState; GenPropertyStatus; GenPropertyMaster
+marketing,marketing/PartnerShipContract.aspx,marketing/PartnerShipContract.aspx.cs,candidate / deployment unconfirmed,GenCommissionTypes; Mrkt_Contracts
+marketing,marketing/PrintContract.aspx,marketing/PrintContract.aspx.cs,candidate / deployment unconfirmed,GenCompany; Mrkt_ContractsWitness; Mrkt_ContractsPPDtl; Mrkt_ContractsPP; vwMarketingContracts; getCompanyDetails; getCompanyContactDetails
+marketing,marketing/PropertyView.aspx,marketing/PropertyView.aspx.cs,candidate / deployment unconfirmed,GenClassAttributes; GenPropertyAttributesDtl; GenImageDtl; GenImageTypes; GenPhoneType; GenPropertyMaster; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity; GenPropertyClass; GenPropertyType; GenPropertyAvailabilityType; GenPropertyStatus; GenAreaType; GenState; GenLocation; GenDeveloper; GenProjects; GenPropertyPrice; GenPriceType; GenPriceCategory; GenPropertymaster
+marketing,marketing/SubmitC.aspx,marketing/SubmitC.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenPhoneType; GenCountry; GenClientType; GenCity; GenUsers; GenClientMaster
+marketing,marketing/SubmitP.aspx,marketing/SubmitP.aspx.cs,candidate / deployment unconfirmed,GenPropertyType; GenPropertyClass; GenPropertyStatus; GenPropertyAvailabilityType; GenPropertyCategory; GenAreaType; GenFacingLocation; GenDeveloper; GenProjects; GenCountry; GenState; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenPriceType; GenPriceCategory; GenImageTypes; GenPropertyMaster; GenPropertymaster; GenPropertyPrice; GenFacingDtl; GenClassAttributesDtl; GenPropertyAttributesDtl; GenUsers; GenImageDtl
+marketing,marketing/ViewClient.aspx,marketing/ViewClient.aspx.cs,candidate / deployment unconfirmed,GenPropertyPrice; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity; GenPropertyMaster
+marketing,marketing/report-MarketingClients.aspx,marketing/report-MarketingClients.aspx.cs,candidate / deployment unconfirmed,vwMarketingClients; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+marketing,marketing/report-MarketingContracts.aspx,marketing/report-MarketingContracts.aspx.cs,candidate / deployment unconfirmed,vwMarketingContracts; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+marketing,marketing/report-MarketingProperties.aspx,marketing/report-MarketingProperties.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; getCompanyDetails; getCompanyContactDetails
+root,midpage.asp,,candidate / deployment unconfirmed,
+property_management,property_management/01AddComplaints.aspx,property_management/01AddComplaints.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; GenClientMaster; PM_TenancyContract; PM_Property_ComplaintNew
+property_management,property_management/11AddComplaints.aspx,property_management/11AddComplaints.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; GenClientMaster; PM_TenancyContract; PM_Property_ComplaintNew
+property_management,property_management/1AddProjectDetails.aspx,property_management/1AddProjectDetails.aspx.cs,variant / deployment unconfirmed,ProjectMaintenanceParts; MedcoLaborDailyAttendance; GenUsers; HR_Personnel; MEDCOBasicPayView; MEDCOBasicOHPayView2; HR_AttendanceSummary; GenClassAttributesDtl; HR_AttendanceAdjustment
+property_management,property_management/1AddTenancyContract.aspx,property_management/1AddTenancyContract.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; PM_TenancyContract; GenPaymentMode; PM_TenancyContractInst; GenPaymentPaidAs
+property_management,property_management/1CloseComplaints.aspx,property_management/1CloseComplaints.aspx.cs,variant / deployment unconfirmed,PM_Property_ComplaintNew; GenComplaintStatus; GenComplainType; GenPriority; PM_Property_Complaint; PM_Complaint_AsignNew2016
+property_management,property_management/1Complaints.aspx,property_management/1Complaints.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; PM_Property_ComplaintNew; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/1EditComplaints.aspx,property_management/1EditComplaints.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; PM_TenancyContract; PM_Property_ComplaintNew
+property_management,property_management/1ProjectPictures.aspx,property_management/1ProjectPictures.aspx.cs,variant / deployment unconfirmed,
+property_management,property_management/1SMS_Sending.aspx,property_management/1SMS_Sending.aspx.cs,variant / deployment unconfirmed,GenCallSMSs
+property_management,property_management/1TenancyContract.aspx,property_management/1TenancyContract.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; GenPropertyMaster; GenClientMaster; GenTitle
+property_management,property_management/1ViewTenancyContract.aspx,property_management/1ViewTenancyContract.aspx.cs,variant / deployment unconfirmed,PM_TenancyContract; GenPaymentMode; GenUsers; GenCompany; PM_TenantContactPerson; PM_TenancyContractInst
+property_management,property_management/AddCase.aspx,property_management/AddCase.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenCaseType; vwPMTenancyContractsDtl; GenPriority; GenPMCaseStatus; GenClientMaster; PM_TenancyContract; PM_TenancyContractInst; PM_Property_Complaint; PMCases; PMCaseFor; PMCaseInstalments
+property_management,property_management/AddChild.aspx,property_management/AddChild.aspx.cs,candidate / deployment unconfirmed,GenPropertyRelation; GenPropertyMaster; GenPropertyStatus; GenAreaType; GenFacingLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenImageTypes; GenUsers; GenFacingDtl; GenClassAttributesDtl; GenPropertyAttributesDtl; GenImageDtl
+property_management,property_management/AddComplaints.aspx,property_management/AddComplaints.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; GenClientMaster; PM_TenancyContract; PM_Property_Complaint
+property_management,property_management/AddExpense.aspx,property_management/AddExpense.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenExpenseType; PM_Expenses
+property_management,property_management/AddManagementContract.aspx,property_management/AddManagementContract.aspx.cs,candidate / deployment unconfirmed,GenClientMaster; PM_ManagementContract; GenClientBank; GenPropertyClass; GenPropertyMaster; PM_ManagementContractBank
+property_management,property_management/AddProject.aspx,,candidate / deployment unconfirmed,PMInvoiceDtls
+property_management,property_management/AddProjectDetails.aspx,property_management/AddProjectDetails.aspx.cs,candidate / deployment unconfirmed,ProjectMaintenanceParts; MedcoLaborDailyAttendance; GenUsers; HR_Personnel; MEDCOBasicPayView; HR_AttendanceSummary; GenClassAttributesDtl; HR_AttendanceAdjustment
+property_management,property_management/AddTenancyContract.aspx,property_management/AddTenancyContract.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; PM_TenancyContract; GenPaymentMode; PM_TenancyContractInst; GenPaymentPaidAs
+property_management,property_management/CRMComplaintReport.aspx,property_management/CRMComplaintReport.aspx.cs,candidate / deployment unconfirmed,vwPMPropertyComplaints; GenClientMaster; PM_Property_Complaint
+property_management,property_management/CRMComplaints.aspx,property_management/CRMComplaints.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence; PM_Property_Complaint
+property_management,property_management/CaseFollowUp.aspx,property_management/CaseFollowUp.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenCaseType; vwPMTenancyContractsDtl; GenPriority; GenPMCaseStatus; vwPMCaseFollowup; PM_TenancyContract; vwPMCases; PMCases; PMCaseFor; PMCaseFollowUp; PMCaseInstalments
+property_management,property_management/Cases.aspx,property_management/Cases.aspx.cs,candidate / deployment unconfirmed,vwPMCases; vwPmCases; PMCases
+property_management,property_management/Childs.aspx,property_management/Childs.aspx.cs,candidate / deployment unconfirmed,GenPropertyPrice; GenPropertyMaster
+property_management,property_management/CloseComplaints.aspx,property_management/CloseComplaints.aspx.cs,candidate / deployment unconfirmed,PM_Property_Complaint; GenComplaintStatus; GenComplainType; GenPriority; PM_Complaint_Asign
+property_management,property_management/ComplaintInvoice.aspx,property_management/ComplaintInvoice.aspx.cs,candidate / deployment unconfirmed,PM_Complaint_Asign; PMInvoiceDtls; vwPMPropertyComplaints; PM_Property_Complaint; GenClassAttributesDtl
+property_management,property_management/ComplaintInvoiceV2.aspx,,candidate / deployment unconfirmed,PMInvoiceDtls
+property_management,property_management/ComplaintInvoice_LabelBox.aspx,property_management/ComplaintInvoice_LabelBox.aspx.cs,candidate / deployment unconfirmed,PMInvoiceDtls; vwPMPropertyComplaints; PM_Property_Complaint; GenClassAttributesDtl
+property_management,property_management/ComplaintPictures.aspx,property_management/ComplaintPictures.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/ComplaintPicturesAfter.aspx,property_management/ComplaintPicturesAfter.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/ComplaintPicturesBefore.aspx,property_management/ComplaintPicturesBefore.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/Complaint_SMS_Sending.aspx,property_management/Complaint_SMS_Sending.aspx.cs,candidate / deployment unconfirmed,GenCallSMSs
+property_management,property_management/Complaint_SMS_Sending_Orignal 24-04-2016.aspx,,variant / deployment unconfirmed,GenCallSMSs
+property_management,property_management/Complaints.aspx,property_management/Complaints.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/ComplaintsInvoicing.aspx,property_management/ComplaintsInvoicing.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_ManagementContract; PM_Property_Complaint; GenComplainType; vwPMPropertyComplaints2018; getEmployeesForCorrespondence
+property_management,property_management/ComplaintsNew.aspx,property_management/ComplaintsNew.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_ComplaintNew; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/Complaints_O30-05-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/Complaints_O30-05-20162.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/Defaulttt.aspx,property_management/Defaulttt.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/Documents.aspx,property_management/Documents.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/EditC.aspx,property_management/EditC.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenPhoneType; GenCountry; GenClientType; GenCity; HR_Nationality; GenDocumentType; GenClientMaster; GenClientBank; PM; GenClientbank
+property_management,property_management/EditCase.aspx,property_management/EditCase.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenCaseType; vwPMTenancyContractsDtl; GenPriority; GenPMCaseStatus; PM_TenancyContract; vwPMCases; PMCases; PMCaseFor; PMCaseInstalments
+property_management,property_management/EditComplaints.aspx,property_management/EditComplaints.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; PM_TenancyContract; PM_Property_Complaint
+property_management,property_management/EditComplaintsNew.aspx,property_management/EditComplaintsNew.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; PM_TenancyContract; PM_Property_ComplaintNew
+property_management,property_management/EditManagementContract.aspx,property_management/EditManagementContract.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; GenClientBank; PM_managementContract; PM_ManagementContractBank; GenClientMaster; PM_ManagementCOntract; PM_ManagementContract
+property_management,property_management/EditP.aspx,property_management/EditP.aspx.cs,candidate / deployment unconfirmed,GenPropertyType; GenPropertyClass; GenPropertyStatus; GenPropertyAvailabilityType; GenPropertyCategory; GenAreaType; GenFacingLocation; GenDeveloper; GenProjects; GenCountry; GenState; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenPropertyAttributesDtl; GenImageTypes; GenImageDtl; GenPropertyMaster; GenFacingDtl; GenClassAttributesDtl; PM
+property_management,property_management/EditReceivedInstalments.aspx,property_management/EditReceivedInstalments.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; PM_TenancyContract; GenInstalmentStatus; vwPMReceivedInstalments; GenPaymentMode; GenPaymentPaidAs; PM_InstalmentRecieved; PM_TenancyContractInst
+property_management,property_management/EditTenancyContract.aspx,property_management/EditTenancyContract.aspx.cs,candidate / deployment unconfirmed,GenClientMaster; GenPaymentMode; PM_TenancyContractInst; PM_InstalmentRecieved; GenPaymentPaidAs; PM_ManagementContract; GenPropertyMaster; PM_TenancyContract; PM_TenantContactPerson
+property_management,property_management/Expenses.aspx,property_management/Expenses.aspx.cs,candidate / deployment unconfirmed,PM_Expenses; GenExpenseType
+property_management,property_management/ExpensesDetails.aspx,property_management/ExpensesDetails.aspx.cs,candidate / deployment unconfirmed,vwPMGeneralExpense
+property_management,property_management/InstallmentSchedule.aspx,property_management/InstallmentSchedule.aspx.cs,candidate / deployment unconfirmed,GenPaymentMode; PM_ManagementContractSch
+property_management,property_management/InstalmentDetails.aspx,property_management/InstalmentDetails.aspx.cs,candidate / deployment unconfirmed,vwPM_Instalments
+property_management,property_management/InvoiceComplaint.aspx,property_management/InvoiceComplaint.aspx.cs,candidate / deployment unconfirmed,vwPMPropertyComplaints; PM_Property_Complaint
+property_management,property_management/ManagementContract.aspx,property_management/ManagementContract.aspx.cs,candidate / deployment unconfirmed,PM_ServiceContracts; PM_ManagementContract
+property_management,property_management/MonthlyLandlordReportDocs.aspx,property_management/MonthlyLandlordReportDocs.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/MyClients.aspx,property_management/MyClients.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; GenTitle; vwPMTenancyContracts; GenPropertyMaster; GenClientMaster
+property_management,property_management/O120820181AddProjectDetails.aspx,,variant / deployment unconfirmed,ProjectMaintenanceParts; MedcoLaborDailyAttendance; GenUsers; HR_Personnel
+property_management,property_management/O1208201821AddProjectDetails.aspx,,variant / deployment unconfirmed,ProjectMaintenanceParts; MedcoLaborDailyAttendance; GenUsers; HR_Personnel
+property_management,property_management/O1208201881AddComplaints.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/O1AddProjectDetails.aspx,property_management/O1AddProjectDetails.aspx.cs,variant / deployment unconfirmed,ProjectMaintenanceParts; MedcoLaborDailyAttendance; GenUsers; HR_Personnel; MEDCOBasicPayView; MEDCOBasicOHPayView; HR_AttendanceSummary; GenClassAttributesDtl; HR_AttendanceAdjustment
+property_management,property_management/O1CloseComplaints.aspx,,variant / deployment unconfirmed,
+property_management,property_management/O21CloseComplaints.aspx,,variant / deployment unconfirmed,
+property_management,property_management/OCloseComplaints.aspx,,candidate / deployment unconfirmed,
+property_management,property_management/ORIGNALOld1AddProjectDetails.aspx,property_management/ORIGNALOld1AddProjectDetails.aspx.cs,variant / deployment unconfirmed,ProjectMaintenanceParts; MedcoLaborDailyAttendance; GenUsers; HR_Personnel; MEDCOBasicPayView; HR_AttendanceSummary; GenClassAttributesDtl; HR_AttendanceAdjustment
+property_management,property_management/ORIGNALViewSummaryDetails.aspx,,variant / deployment unconfirmed,MedcoLaborDailyAttendance; MedcoBasicPayView; HR_Personnel; ProjectMaintenanceParts
+property_management,property_management/PDC.aspx,property_management/PDC.aspx.cs,candidate / deployment unconfirmed,PM_PDC
+property_management,property_management/PMProperties.aspx,property_management/PMProperties.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; GenPropertyRelation; GenPropertyPrice; GenPropertyAvailabilityType; GenCountry; GenCity; GenLocation; GenState; GenPropertyStatus; GenPropertyMaster; GenClientMaster
+property_management,property_management/PrintClient.aspx,property_management/PrintClient.aspx.cs,candidate / deployment unconfirmed,GenPhoneType; GenPropertyPrice; GenLocation; GenState; GenPropertyStatus; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity
+property_management,property_management/PrintMntComp.asp,,candidate / deployment unconfirmed,vwPmInvoices; AccCheques
+property_management,property_management/PrintMntCompv2.asp,,candidate / deployment unconfirmed,vwPmInvoices; AccCheques
+property_management,property_management/PrintSms.aspx,property_management/PrintSms.aspx.cs,candidate / deployment unconfirmed,GenCallSMSs
+property_management,property_management/PrintTenancyContract.aspx,property_management/PrintTenancyContract.aspx.cs,candidate / deployment unconfirmed,PM_TenancyContract
+property_management,property_management/PrintTerminatedTenancyContract.aspx,property_management/PrintTerminatedTenancyContract.aspx.cs,candidate / deployment unconfirmed,PM_TerminatedTenancyContract; PM_TenancyContract; GenPropertyMaster; GenClientMaster; PM_TenancyContractInst; PM_TerminatedTenancyContractDtl; GenDeductionExpense
+property_management,property_management/Print_ComplaintInvoice.aspx,property_management/Print_ComplaintInvoice.aspx.cs,candidate / deployment unconfirmed,PMInvoiceDtls; vwPmInvoices
+property_management,property_management/PropertyBooking.aspx,property_management/PropertyBooking.aspx.cs,candidate / deployment unconfirmed,genPropertyMaster
+property_management,property_management/PropertyView.aspx,property_management/PropertyView.aspx.cs,candidate / deployment unconfirmed,GenClassAttributes; GenPropertyAttributesDtl; GenImageDtl; GenImageTypes; GenPhoneType; GenPropertyMaster; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity; GenPropertyClass; GenPropertyType; GenPropertyAvailabilityType; GenPropertyStatus; GenAreaType; GenState; GenLocation; GenDeveloper; GenProjects; GenPropertyPrice; GenPriceType; GenPriceCategory; GenPropertymaster
+property_management,property_management/RenewTenancyContract.aspx,property_management/RenewTenancyContract.aspx.cs,candidate / deployment unconfirmed,GenClientMaster; GenPaymentMode; GenPaymentPaidAs; PM_ManagementContract; GenPropertyMaster; PM_TenancyContract; PM_TenancyContractInst; PM_TenancyContractDetails; GenContractDtlsDesc; PM_tenancyContract
+property_management,property_management/RepalceInstalments.aspx,property_management/RepalceInstalments.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; PM_TenancyContract; PM_TenancyContractInst; GenPaymentMode; GenPaymentPaidAs; GenInstalmentStatus; GenpaymentPaidas
+property_management,property_management/SMS_Sending.aspx,property_management/SMS_Sending.aspx.cs,candidate / deployment unconfirmed,GenCallSMSs
+property_management,property_management/SearchComplaintPictures.aspx,property_management/SearchComplaintPictures.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/ServiceContract.aspx,property_management/ServiceContract.aspx.cs,candidate / deployment unconfirmed,GenContractDtls; PM_ServiceContracts; GenContractStatus; PM_ManagementContract; PM_ServiceContractsDetail; GenContractDtlsDesc
+property_management,property_management/Settlement.aspx,property_management/Settlement.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenPropertyClass; GenPropertyMaster; PM_LLSettlementsInstDtl; PM_LLSettlements; PM_LLSettlementsDtl; GenClientBank
+property_management,property_management/SubmitC.aspx,property_management/SubmitC.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenPhoneType; GenCountry; GenClientType; GenCity; HR_Nationality; GenDocumentType; GenUsers; GenClientMaster; GenClientbank
+property_management,property_management/SubmitP.aspx,property_management/SubmitP.aspx.cs,candidate / deployment unconfirmed,GenPropertyType; GenPropertyClass; GenPropertyStatus; GenAreaType; GenFacingLocation; GenDeveloper; GenProjects; GenCountry; GenState; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenImageTypes; GenPropertyMaster; GenFacingDtl; GenClassAttributesDtl; GenPropertyAttributesDtl; GenUsers; GenImageDtl
+property_management,property_management/TenancyContract.aspx,property_management/TenancyContract.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; GenPropertyMaster; GenClientMaster; GenTitle
+property_management,property_management/TenancyContractCharges.aspx,property_management/TenancyContractCharges.aspx.cs,candidate / deployment unconfirmed,GenPMAdditionalCharges; GenPaymentMode; GenInstalmentStatus; PM_TenancyContractCharges
+property_management,property_management/TerminateManagementContract.aspx,property_management/TerminateManagementContract.aspx.cs,candidate / deployment unconfirmed,PM_TenancyContractInst; GenPaymentMode; GenPropertyMaster; GenPropertyClass; GenExpenseType; GenContractDtls; PM_ManagementContract; PM_TerminatedManagementContracts; PM_TenancyContract; PM_ServiceContracts
+property_management,property_management/TerminateTenancyContract.aspx,property_management/TerminateTenancyContract.aspx.cs,candidate / deployment unconfirmed,PM_TenancyContractInst; GenPaymentMode; GenInstalmentStatus; GenpaymentPaidas; PM_TenancyContract; PM_TenancyContractCharges; GenPMAdditionalCharges; PM_InstalmentRecieved; vwPMPropertyComplaints; getEmployeesForCorrespondence; GenDeductionExpense; GenCompany; PM_TerminatedTenancyContract; PM_TerminatedTenancyContractDtl; genPropertyMaster
+property_management,property_management/UpdateInstalments.aspx,property_management/UpdateInstalments.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; PM_TenancyContract; PM_TenancyContractInst; GenPaymentMode; GenInstalmentStatus; GenPaymentPaidAs; GenClientMaster; GenTitle; GenpaymentPaidas; PM_InstalmentRecieved
+property_management,property_management/UpdateInstalmentsByDate.aspx,property_management/UpdateInstalmentsByDate.aspx.cs,candidate / deployment unconfirmed,GenPaymentMode; GenInstalmentStatus; GenPaymentPaidAs; PM_InstalmentRecieved; PM_TenancyContract; GenClientMaster; GenTitle; GenpaymentPaidas; GenPropertyMaster; GenPropertyClass; PM_TenancyContractInst
+property_management,property_management/ViewClient.aspx,property_management/ViewClient.aspx.cs,candidate / deployment unconfirmed,GenDocumentType; GenPropertyPrice; GenPropertyMaster; GenCountry; GenCity; GenPropertyClass; GenPropertyAvailabilityType; GenLocation; GenState; GenPhoneType; GenClientMaster; HR_Nationality; GenClientType; GenTitle; GenAddressType
+property_management,property_management/ViewSummaryDetails.aspx,property_management/ViewSummaryDetails.aspx.cs,candidate / deployment unconfirmed,MedcoLaborDailyAttendance; MEDCOBasicOHPayView; HR_Personnel; MedcoBasicPayView; ProjectMaintenanceParts; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/ViewTenancyContract.aspx,property_management/ViewTenancyContract.aspx.cs,candidate / deployment unconfirmed,GenDocumentType; PM_TenancyContract; GenPaymentMode; GenInstalmentStatus; GenpaymentPaidas; PM_TenancyContractCharges; GenPMAdditionalCharges; GenUsers; GenCompany; PM_TenantContactPerson; PM_TenancyContractInst
+property_management,property_management/ViewprintProjectSummary.asp,,candidate / deployment unconfirmed,
+property_management,property_management/X21AddProjectDetails.aspx,,variant / deployment unconfirmed,ProjectMaintenanceParts; MedcoLaborDailyAttendance; GenUsers; HR_Personnel
+property_management,property_management/XXX/1/tPrintTenancyContract.aspx,,variant / deployment unconfirmed,PM_TenancyContract
+property_management,property_management/XXX/2/tPrintTenancyContract.aspx,property_management/XXX/2/tPrintTenancyContract.aspx.cs,variant / deployment unconfirmed,PM_TenancyContract
+property_management,property_management/XXX/PrintTenancyContract.aspx,property_management/XXX/PrintTenancyContract.aspx.cs,variant / deployment unconfirmed,PM_TenancyContract
+property_management,property_management/XXX/tPrintTenancyContract.aspx,property_management/XXX/tPrintTenancyContract.aspx.cs,variant / deployment unconfirmed,PM_TenancyContract
+property_management,property_management/attendance-viewprint.asp,,candidate / deployment unconfirmed,
+property_management,property_management/attendance-viewprint2.asp,,candidate / deployment unconfirmed,
+property_management,property_management/landlord-properties-case.aspx,property_management/landlord-properties-case.aspx.cs,candidate / deployment unconfirmed,vwPMCases; GenPropertyClass; PM_TenancyContract; genPropertyClass; getPropertyDetails; GenClientMaster
+property_management,property_management/report-AvailableProperties.aspx,property_management/report-AvailableProperties.aspx.cs,candidate / deployment unconfirmed,GenpropertyMaster; getHRActiveEmployee; HR_Department; vwPMTenancyContracts; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-ClientDocuments.aspx,property_management/report-ClientDocuments.aspx.cs,candidate / deployment unconfirmed,GenClientType; GenClientMaster; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-GeneralExpenses.aspx,property_management/report-GeneralExpenses.aspx.cs,candidate / deployment unconfirmed,vwPMGeneralExpense; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-Instalments.aspx,property_management/report-Instalments.aspx.cs,candidate / deployment unconfirmed,GenInstalmentStatus; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-MaintenanceComplaints.aspx,property_management/report-MaintenanceComplaints.aspx.cs,candidate / deployment unconfirmed,vwPMPropertyComplaints; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-MaintenanceJobs.aspx,property_management/report-MaintenanceJobs.aspx.cs,candidate / deployment unconfirmed,vwPMPropertyComplaints; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-ManagementContracts.aspx,property_management/report-ManagementContracts.aspx.cs,candidate / deployment unconfirmed,GenContractStatus; vwPMManagementContracts; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-PMClinets.aspx,property_management/report-PMClinets.aspx.cs,candidate / deployment unconfirmed,PM_TenancyContract; getPMClientsDetails; getHRActiveEmployee; HR_Department; GenPropertyMaster; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-PMProperties.aspx,property_management/report-PMProperties.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-PeriodSummary.aspx,property_management/report-PeriodSummary.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_ManagementContract; getHRActiveEmployee; HR_Department; GenPropertyMaster; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-PropertyCases.aspx,property_management/report-PropertyCases.aspx.cs,candidate / deployment unconfirmed,vwPMCases; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-ReceivedInstalments.aspx,property_management/report-ReceivedInstalments.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-SecurityDeposit.aspx,property_management/report-SecurityDeposit.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-ServiceContracts.aspx,property_management/report-ServiceContracts.aspx.cs,candidate / deployment unconfirmed,GenContractStatus; vwPMServiceContracts; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-TenancyContracts.aspx,property_management/report-TenancyContracts.aspx.cs,candidate / deployment unconfirmed,GenContractStatus; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-TerminateManagementContract.aspx,property_management/report-TerminateManagementContract.aspx.cs,candidate / deployment unconfirmed,GenPropertyMaster; GenPropertyClass; getHRActiveEmployee; HR_Department; PM_TenancyContractInst; GenPaymentMode; GenExpenseType; GenContractDtls; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-TerminatedManagementContracts.aspx,property_management/report-TerminatedManagementContracts.aspx.cs,candidate / deployment unconfirmed,GenContractStatus; vwPMManagementContracts; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-TerminatedTenancyContracts.aspx,property_management/report-TerminatedTenancyContracts.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-TodaySummary.aspx,property_management/report-TodaySummary.aspx.cs,candidate / deployment unconfirmed,vwPMManagementContracts; GenPropertyClass; getHRActiveEmployee; HR_Department; vwPMGeneralExpense; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report-attendance-other.aspx,property_management/report-attendance-other.aspx.cs,candidate / deployment unconfirmed,getCompanyDetails; getCompanyContactDetails; getEmployees; HR_AttendanceAdjustmentType
+property_management,property_management/report-casefollowup.aspx,property_management/report-casefollowup.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report_BookedProperties.aspx,property_management/report_BookedProperties.aspx.cs,candidate / deployment unconfirmed,GenpropertyMaster; getHRActiveEmployee; HR_Department; vwPMTenancyContracts; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/report_IstallmentSchedule.aspx,property_management/report_IstallmentSchedule.aspx.cs,candidate / deployment unconfirmed,vwPMManagementContracts; GenInstalmentStatus; getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+property_management,property_management/tDefault.aspx,property_management/tDefault.aspx.cs,candidate / deployment unconfirmed,
+property_management,property_management/tPrintTenancyContract.aspx,,candidate / deployment unconfirmed,PM_TenancyContract
+property_management,property_management/tPrintTenancyContract1.aspx,,candidate / deployment unconfirmed,PM_TenancyContract
+property_management,property_management/xxxComplaints/AddComplaintsNew.aspx,property_management/xxxComplaints/AddComplaintsNew.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; GenClientMaster; PM_TenancyContract; PM_Property_Complaint
+property_management,property_management/xxxComplaints/ComplaintsNew.aspx,property_management/xxxComplaints/ComplaintsNew.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_ComplaintNew; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/0Complaints.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; PM_Property_ComplaintNew; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/AddComplaintsNew.aspx,property_management/xxxx/AddComplaintsNew.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; GenClientMaster; PM_TenancyContract; PM_Property_ComplaintNew
+property_management,property_management/xxxx/AddComplaints_FINAL_UPDATED.aspx,,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/AddComplaints_O30-05-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/AddComplaints_O30-05-20161.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/AddComplaints_O30-05-20162.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/AddComplaints_Orignal 06-04-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/AddComplaints_Orignal 19-04-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/AddComplaints_Orignal 20-04-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/AddComplaints_Orignal 24-04-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/CloseComplaintsNew.aspx,property_management/xxxx/CloseComplaintsNew.aspx.cs,variant / deployment unconfirmed,GenImageTypes; GenImageDtl; PM_Property_ComplaintNew; GenComplaintStatus; GenComplainType; GenPriority; PM_Complaint_Asign
+property_management,property_management/xxxx/CloseComplaints_14-10-2014 of Sadaqat.aspx,property_management/xxxx/CloseComplaints_14-10-2014 of Sadaqat.aspx.cs,variant / deployment unconfirmed,PM_MaintCompEmployee1; PM_Property_Complaint; GenComplaintStatus; GenComplainType; GenPriority; PM_Complaint_Asign; HR_BasicPayDetail
+property_management,property_management/xxxx/CloseComplaints_18-108-2014 of Sadaqat.aspx,property_management/xxxx/CloseComplaints_18-108-2014 of Sadaqat.aspx.cs,variant / deployment unconfirmed,PM_MaintCompEmployee1; PM_Property_Complaint; GenComplaintStatus; GenComplainType; GenPriority; PM_Complaint_Asign; HR_BasicPayDetail
+property_management,property_management/xxxx/ComplaintInvoice_OldOrignalTobeRestoredtoday20-10-2014.aspx,property_management/xxxx/ComplaintInvoice_OldOrignalTobeRestoredtoday20-10-2014.aspx.cs,variant / deployment unconfirmed,PMInvoiceDtls; vwPMPropertyComplaints; PM_Property_Complaint; GenClassAttributesDtl
+property_management,property_management/xxxx/ComplaintInvoice_Orignal17092014.aspx,property_management/xxxx/ComplaintInvoice_Orignal17092014.aspx.cs,variant / deployment unconfirmed,PMInvoiceDtls; vwPMPropertyComplaints; PM_Property_Complaint; GenClassAttributesDtl
+property_management,property_management/xxxx/ComplaintPictures_O.aspx,property_management/xxxx/ComplaintPictures_O.aspx.cs,variant / deployment unconfirmed,
+property_management,property_management/xxxx/Complaints111.aspx.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/ComplaintsInvoicing_18-108-2014 of Sadaqat.aspx,property_management/xxxx/ComplaintsInvoicing_18-108-2014 of Sadaqat.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; PM_ManagementContract; PM_Property_Complaint; GenComplainType; vwPMPropertyComplaints; getEmployeesForCorrespondence
+property_management,property_management/xxxx/ComplaintsInvoicing_J29-01-2011-2.aspx,property_management/xxxx/ComplaintsInvoicing_J29-01-2011-2.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; PM_ManagementContract; PM_Property_Complaint; GenComplainType; vwPMPropertyComplaints; getEmployeesForCorrespondence
+property_management,property_management/xxxx/ComplaintsInvoicing_J29-01-2011.aspx,property_management/xxxx/ComplaintsInvoicing_J29-01-2011.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; PM_ManagementContract; PM_Property_Complaint; GenComplainType; vwPMPropertyComplaints; getEmployeesForCorrespondence
+property_management,property_management/xxxx/ComplaintsInvoicing_Sadaqat on 30-09-2014.aspx,property_management/xxxx/ComplaintsInvoicing_Sadaqat on 30-09-2014.aspx.cs,variant / deployment unconfirmed,GenPropertyClass; PM_ManagementContract; PM_Property_Complaint; GenComplainType; vwPMPropertyComplaints; getEmployeesForCorrespondence
+property_management,property_management/xxxx/ComplaintsO_24-03-20162.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaints_FU_Errors.aspx,property_management/xxxx/Complaints_FU_Errors.aspx.cs,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyMaster; GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaints_New.aspx,property_management/xxxx/Complaints_New.aspx.cs,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyMaster; GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaints_ORIGNAL23-06-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaints_Orignal 20-04-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaints_Orignal 24-03-2016.aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaints_Sadaqat on 30-09-2014.aspx,property_management/xxxx/Complaints_Sadaqat on 30-09-2014.aspx.cs,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyMaster; GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaintsxxx (2).aspx,,variant / deployment unconfirmed,GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Complaintsxxx.aspx,property_management/xxxx/Complaintsxxx.aspx.cs,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyMaster; GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_management,property_management/xxxx/Copy of CloseComplaints.aspx,property_management/xxxx/Copy of CloseComplaints.aspx.cs,variant / deployment unconfirmed,PM_MaintCompEmployee; PM_Property_Complaint; GenComplaintStatus; GenComplainType; GenPriority; PM_Complaint_Asign
+property_management,property_management/xxxx/JAddComplaints.aspx,,variant / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/NewAddComplaints.aspx (1).aspx,,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority
+property_management,property_management/xxxx/New_AddComplaints.aspx,property_management/xxxx/New_AddComplaints.aspx.cs,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; GenClientMaster; PM_TenancyContract; PM_Property_Complaint
+property_management,property_management/xxxx/Orignal2_AddComplaints.aspx,property_management/xxxx/Orignal2_AddComplaints.aspx.cs,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyClass; GenPropertyMaster; PM_ManagementContract; GenComplainType; GenPriority; GenClientMaster; PM_TenancyContract; PM_Property_Complaint
+property_management,property_management/xxxx/Orignal2_Complaints.aspx,property_management/xxxx/Orignal2_Complaints.aspx.cs,variant / deployment unconfirmed,GenCountry; GenCity; GenLocation; GenPropertyMaster; GenPropertyClass; PM_TenancyContract; PM_Property_Complaint; GenComplainType; GenComplaintStatus; GenPriority; getEmployeesForCorrespondence
+property_sales,property_sales/EditC.aspx,property_sales/EditC.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenPhoneType; GenCountry; GenClientType; GenCity; GenClientMaster
+property_sales,property_sales/EditP.aspx,property_sales/EditP.aspx.cs,candidate / deployment unconfirmed,GenPropertyType; GenPropertyClass; GenPropertyStatus; GenPropertyAvailabilityType; GenPropertyCategory; GenAreaType; GenFacingLocation; GenCountry; GenState; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenPropertyAttributesDtl; GenPriceType; GenPriceCategory; GenPropertyPrice; GenImageTypes; GenImageDtl; GenPropertyMaster; GenFacingDtl; GenClassAttributesDtl
+property_sales,property_sales/ImagesView.aspx,property_sales/ImagesView.aspx.cs,candidate / deployment unconfirmed,GenImageDtl; GenImageTypes; GenPropertyMaster
+property_sales,property_sales/MyClients.aspx,property_sales/MyClients.aspx.cs,candidate / deployment unconfirmed,GenPropertyMaster; GenClientMaster; GenTitle; GenClientType
+property_sales,property_sales/MyProperties.aspx,property_sales/MyProperties.aspx.cs,candidate / deployment unconfirmed,GenPropertyClass; GenPropertyMaster; PM_TenancyContract; GenLocation; GenPropertyPrice; GenPropertyAvailabilityType; GenCountry; GenCity; GenState; GenPropertyStatus; GenAuctionProperties
+property_sales,property_sales/PrintClient.aspx,property_sales/PrintClient.aspx.cs,candidate / deployment unconfirmed,GenPhoneType; GenPropertyPrice; GenLocation; GenState; GenPropertyStatus; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity
+property_sales,property_sales/PropertyList.aspx,property_sales/PropertyList.aspx.cs,candidate / deployment unconfirmed,GenCompanyDetails; GenPropertyPrice; GenCompany; GenCountry; GenCity; GenAddressType; GenPhoneType
+property_sales,property_sales/PropertyPrint.aspx,property_sales/PropertyPrint.aspx.cs,candidate / deployment unconfirmed,GenPropertyAttributesDtl; GenClassAttributes; GenCompanyDetails; GenPriceCategory; GenPriceType; GenPropertyMaster; GenCountry; GenImageDtl; GenImageTypes; GenProjectImages; getCompanyDetails; getCompanyContactDetails; GetEmployees; GenLocation; GenDeveloper; GenProjects; GenPropertyCategory; GenPropertyStatus; GenAreaType; GenPropertyAvailabilityType; GenPropertyType; GenPropertyClass; GenCity; GenState; getPropertyDetails; GenClientMaster; GenCompany; GenAddressType; GenPhoneType
+property_sales,property_sales/PropertyView.aspx,property_sales/PropertyView.aspx.cs,candidate / deployment unconfirmed,GenClassAttributes; GenPropertyAttributesDtl; GenImageDtl; GenImageTypes; GenPhoneType; GenPropertyMaster; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity; GenPropertyClass; GenPropertyType; GenPropertyAvailabilityType; GenPropertyStatus; GenAreaType; GenState; GenLocation; GenDeveloper; GenProjects; GenPropertyPrice; GenPriceType; GenPriceCategory; GenPropertymaster
+property_sales,property_sales/Rss.aspx,property_sales/Rss.aspx.cs,candidate / deployment unconfirmed,
+property_sales,property_sales/Sitemap.aspx,property_sales/Sitemap.aspx.cs,candidate / deployment unconfirmed,
+property_sales,property_sales/SubmitC.aspx,property_sales/SubmitC.aspx.cs,candidate / deployment unconfirmed,GenTitle; GenCountry; GenPhoneType; GenClientType; GenCity; GenUsers; GenClientMaster
+property_sales,property_sales/SubmitP 18-12-2017.aspx,,variant / deployment unconfirmed,GenPropertyType; GenPropertyClass; GenPropertyStatus; GenPropertyAvailabilityType; GenPropertyCategory; GenAreaType; GenFacingLocation; GenCountry; GenState; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenPriceType; GenPriceCategory; GenImageTypes
+property_sales,property_sales/SubmitP.aspx,property_sales/SubmitP.aspx.cs,candidate / deployment unconfirmed,GenPropertyType; GenPropertyClass; GenPropertyStatus; GenPropertyAvailabilityType; GenPropertyCategory; GenAreaType; GenFacingLocation; GenCountry; GenState; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenPriceType; GenPriceCategory; GenImageTypes; GenPropertyMaster; GenPropertymaster; GenPropertyPrice; GenFacingDtl; GenClassAttributesDtl; GenPropertyAttributesDtl; GenUsers; GenImageDtl
+property_sales,property_sales/Test.aspx,property_sales/Test.aspx.cs,candidate / deployment unconfirmed,
+property_sales,property_sales/ViewClient.aspx,property_sales/ViewClient.aspx.cs,candidate / deployment unconfirmed,GenPropertyPrice; GenLocation; GenState; GenPropertyStatus; GenPhoneType; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity; GenPropertyMaster
+property_sales,property_sales/report-DeptProperties.aspx,property_sales/report-DeptProperties.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; getHRActiveEmployee; HR_Department; GenUsers; GetEmployees; getCompanyDetails; getCompanyContactDetails
+property_sales,property_sales/report-MyProperties.aspx,property_sales/report-MyProperties.aspx.cs,candidate / deployment unconfirmed,getPropertyDetails; getCompanyDetails; getCompanyContactDetails
+reports,reports/X/reports-main0.aspx,reports/X/reports-main0.aspx.cs,variant / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/X/reports-main_As 02-07-2015.aspx,reports/X/reports-main_As 02-07-2015.aspx.cs,variant / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/X/reports-main_ORIGNAL 28-02-2015.aspx,reports/X/reports-main_ORIGNAL 28-02-2015.aspx.cs,variant / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/X/reports-main_ORIGNAL on 14-10-2014.aspx,reports/X/reports-main_ORIGNAL on 14-10-2014.aspx.cs,variant / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/X/reports_As 02-07-2015.aspx,reports/X/reports_As 02-07-2015.aspx.cs,variant / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/X/reports_ORIGNAL_28-02-2015.aspx,reports/X/reports_ORIGNAL_28-02-2015.aspx.cs,variant / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/reports-main.aspx,reports/reports-main.aspx.cs,candidate / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/reports-mainxxx.aspx,reports/reports-mainxxx.aspx.cs,candidate / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/reports.aspx,reports/reports.aspx.cs,candidate / deployment unconfirmed,getHREmployee; getUserLoginDetails; getUserReports
+reports,reports/rptDailySummary.asp,,candidate / deployment unconfirmed,GenConversations
+reports,reports/test.html,,candidate / deployment unconfirmed,
+search,search/Default.aspx,search/Default.aspx.cs,candidate / deployment unconfirmed,GenCompanyDetails; GenPropertyCLass; GenPropertyMaster; GenPropertyAvailabilityType; GenPropertyType; GenCountry; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyAttributes; GenPropertyPrice; GenCompany; GenPropertyCategory; GenPropertyStatus; GenAreaType; GenPropertyClass; GenState; GenClassAttributesDtl; GenUsers; GenPhoneType
+search,search/ImagesView.aspx,search/ImagesView.aspx.cs,candidate / deployment unconfirmed,GenImageDtl; GenImageTypes; GenPropertyMaster
+search,search/PropertySearch.aspx,search/PropertySearch.aspx.cs,candidate / deployment unconfirmed,GenCompanyDetails; GenPropertyCLass; GenPropertyMaster; GenPropertyAvailabilityType; GenPropertyType; GenCountry; GenCity; GenLocation; GenClassAttributesValues; GenClassAttributes; GenPropertyPrice; GenCompany; GenPropertyCategory; GenPropertyStatus; GenAreaType; GenPropertyClass; GenState; GenClassAttributesDtl; GenUsers; GenPhoneType
+search,search/PropertySearchAdvance.aspx,search/PropertySearchAdvance.aspx.cs,candidate / deployment unconfirmed,GenPropertyAvailabilityType; GenPropertyType; GenPropertyClass; GenCountry; GenCity; GenLocation; GenDeveloper; GenProjects; GenClassAttributes
+search,search/PropertySearchAdvance2.aspx,,candidate / deployment unconfirmed,GenPropertyAvailabilityType; GenPropertyType; GenPropertyClass; GenCountry; GenCity; GenLocation; GenDeveloper; GenProjects; GenClassAttributes
+search,search/PropertySearchResult.aspx,search/PropertySearchResult.aspx.cs,candidate / deployment unconfirmed,
+search,search/PropertySearchResult2.aspx,search/PropertySearchResult2.aspx.cs,candidate / deployment unconfirmed,
+search,search/PropertyView.aspx,search/PropertyView.aspx.cs,candidate / deployment unconfirmed,GenImageDtl; GenImageTypes; GenPropertyMaster; GenProjectImages; GenPriceCategory; GenPriceType; GenCountry; GenPropertyAttributesDtl; GenClassAttributes; GenClassAttributesDtl; getEmployees; getPropertyDetails
+search,search/Search.html,,candidate / deployment unconfirmed,
+search,search/SearchByNo.aspx,search/SearchByNo.aspx.cs,candidate / deployment unconfirmed,GenCompanyDetails; GenPropertyPrice; GenCompany; GenLocation; GenPropertyCategory; GenPropertyStatus; GenPropertyMaster; GenAreaType; GenPropertyAvailabilityType; GenPropertyType; GenPropertyClass; GenCity; GenState; GenCountry; GenUsers; GenPhoneType
+search,search/SearchFrame.aspx,search/SearchFrame.aspx.cs,candidate / deployment unconfirmed,GenCompanyDetails; GenPropertyCLass; GenPropertyMaster; GenPropertyAvailabilityType; GenPropertyType; GenCountry; GenCity; GenLocation; GenPropertyPrice; GenCompany; vwPMAvailableProperties; GenState; GenUsers; GenPhoneType
+search,search/SearchFrameNew.aspx,search/SearchFrameNew.aspx.cs,candidate / deployment unconfirmed,
+search,search/SubmitInquiry.aspx,search/SubmitInquiry.aspx.cs,candidate / deployment unconfirmed,
+root,session.aspx,,candidate / deployment unconfirmed,
+root,setlogin.asp,,candidate / deployment unconfirmed,getDetailsForLogin; GenClientMaster
+root,setlogout.asp,,candidate / deployment unconfirmed,
+root,startup.aspx,,candidate / deployment unconfirmed,
+super,super/Compsignup.asp,,candidate / deployment unconfirmed,GenUsers; GenCountry; GenModules
+super,super/default.html,,candidate / deployment unconfirmed,
+super,super/temp/modulecategory_add.asp,,variant / deployment unconfirmed,
+super,super/temp/signup.asp,,variant / deployment unconfirmed,GenCountry; GenModules
+system,system/Image.aspx,system/Image.aspx.cs,candidate / deployment unconfirmed,
+system,system/Template.aspx,system/Template.aspx.cs,candidate / deployment unconfirmed,
+root,systemtools.asp,,candidate / deployment unconfirmed,getUserAccessRights
+tools,tools/1SMS_Sending.aspx,tools/1SMS_Sending.aspx.cs,variant / deployment unconfirmed,GenCallSMSs
+tools,tools/AddDocument.aspx,tools/AddDocument.aspx.cs,candidate / deployment unconfirmed,GenBizDocType; GenBizDocs
+tools,tools/AddDocument2.aspx,tools/AddDocument2.aspx.cs,candidate / deployment unconfirmed,tbl_MedcoLPO; GenBizDocType
+tools,tools/AddDocument3.aspx,tools/AddDocument3.aspx.cs,candidate / deployment unconfirmed,tbl_KpreLPO; GenBizDocType
+tools,tools/AddDocument4.aspx,tools/AddDocument4.aspx.cs,candidate / deployment unconfirmed,tbl_MedcoRefQuot
+tools,tools/AddDocument5.aspx,tools/AddDocument5.aspx.cs,candidate / deployment unconfirmed,tbl_KpreRefQuot
+tools,tools/AddPlaner.aspx,tools/AddPlaner.aspx.cs,candidate / deployment unconfirmed,GenPlanerType; GenPriority; getHRActiveEmployee; HR_Department; GenPlanerDtl; GenPlanerAttendee; HR_HolidayManagement
+tools,tools/AddReminder.aspx,tools/AddReminder.aspx.cs,candidate / deployment unconfirmed,GenReminders
+tools,tools/AddReport.aspx,tools/AddReport.aspx.cs,candidate / deployment unconfirmed,GenUsers; GenClientMaster; HR_EmploymentDetail; HR_Department; GenActivityReport
+tools,tools/Dailyreport.aspx,tools/Dailyreport.aspx.cs,candidate / deployment unconfirmed,getUserLoginDetails; GenModulesCategory; GenModulesDetail; vw_Daily_Activity; HR_Department; getDeals; GenActivityReport; getEmployees
+tools,tools/Documents.aspx,tools/Documents.aspx.cs,candidate / deployment unconfirmed,
+tools,tools/Documents2.aspx,tools/Documents2.aspx.cs,candidate / deployment unconfirmed,tbl_MedcoLPO; GenBizDocType; GenUsers
+tools,tools/Documents3.aspx,tools/Documents3.aspx.cs,candidate / deployment unconfirmed,tbl_KpreLPO; GenBizDocType; GenUsers
+tools,tools/Documents4.aspx,tools/Documents4.aspx.cs,candidate / deployment unconfirmed,tbl_MedcoRefQuot; GenUsers
+tools,tools/Documents5...aspx,,candidate / deployment unconfirmed,
+tools,tools/Documents5..aspx,,candidate / deployment unconfirmed,
+tools,tools/Documents5.aspx,tools/Documents5.aspx.cs,candidate / deployment unconfirmed,tbl_KpreRefQuot; GenUsers
+tools,tools/EditDailyReport.aspx,tools/EditDailyReport.aspx.cs,candidate / deployment unconfirmed,GenUsers; GenClientMaster; HR_EmploymentDetail; HR_Department; GenActivityReport
+tools,tools/Memo.aspx,tools/Memo.aspx.cs,candidate / deployment unconfirmed,getCorrespondenceSender; getUserLoginDetails; GenModulesCategory; GenModulesDetail; getConversationDetails; getDeals; GenConversations; GenConversationType; GenUsers
+tools,tools/Minutes.aspx,tools/Minutes.aspx.cs,candidate / deployment unconfirmed,getCorrespondenceSender; getUserLoginDetails; GenModulesCategory; GenModulesDetail; getConversationDetails; getDeals; GenConversations; GenConversationType; GenUsers
+tools,tools/Planers.aspx,tools/Planers.aspx.cs,candidate / deployment unconfirmed,GenPlanerDates; GenPlanerType; GenPriority; GenUsers; GenPlanerAttendee; GetEmployees; GenPlanerDtl
+tools,tools/PriceListing.aspx,tools/PriceListing.aspx.cs,candidate / deployment unconfirmed,genLocation; GenPropertyClass; genCity; GenPriceUnitTypes; GenLocation; GenCity
+tools,tools/PrintClient.aspx,tools/PrintClient.aspx.cs,candidate / deployment unconfirmed,GenPhoneType; GenPropertyPrice; GenLocation; GenState; GenPropertyStatus; GenClientMaster; GenClientType; GenTitle; GenAddressType; GenCountry; GenCity
+tools,tools/PrintSms.aspx,tools/PrintSms.aspx.cs,candidate / deployment unconfirmed,GenCallSMSs
+tools,tools/Reminders.aspx,tools/Reminders.aspx.cs,candidate / deployment unconfirmed,GenReminders
+tools,tools/RssParametersDefinitions.htm,,candidate / deployment unconfirmed,getPropertyDetails
+tools,tools/RssProperties.aspx,tools/RssProperties.aspx.cs,candidate / deployment unconfirmed,GenUsers; HR_Personnel; GenPropertyClass; HR_EmploymentDetail; HR_Department; GenPropertyMaster
+tools,tools/RssSettings.aspx,tools/RssSettings.aspx.cs,candidate / deployment unconfirmed,
+tools,tools/SMS_Sending.aspx,tools/SMS_Sending.aspx.cs,candidate / deployment unconfirmed,GenCallSMSs
+tools,tools/SearchClients.aspx,tools/SearchClients.aspx.cs,candidate / deployment unconfirmed,GenPhoneType; getEmployeesForCorrespondence; getClientInformation; GenClientType; GenPropertyMaster; GenClientMaster; GenUsers
+tools,tools/SystemExceptions.aspx,tools/SystemExceptions.aspx.cs,candidate / deployment unconfirmed,GenUsers
+tools,tools/SystemSetting.asp,,candidate / deployment unconfirmed,
+tools,tools/TransferCalls.aspx,tools/TransferCalls.aspx.cs,candidate / deployment unconfirmed,genUsers; CallMaster; getEmployeesForCorrespondence; GenClientMaster; GenCallTransfered
+tools,tools/TransferClients.aspx,tools/TransferClients.aspx.cs,candidate / deployment unconfirmed,getEmployeesForCorrespondence; GenClientMaster; GenClientType; getClientInformation; GenClientTransfered
+tools,tools/TransferProperty.aspx,tools/TransferProperty.aspx.cs,candidate / deployment unconfirmed,GenPropertyMaster; GenPropertyClass; getEmployeesForCorrespondence; GenPropertyTransfered
+tools,tools/ViewClient.aspx,tools/ViewClient.aspx.cs,candidate / deployment unconfirmed,GenPropertyPrice; GenLocation; GenState; GenPropertyStatus; GenPhoneType; GenClientMaster; GenClientType; GenTitle; GenUsers; GenAddressType; GenCountry; GenCity; GenPropertyMaster
+tools,tools/daily-activity-add.asp,,candidate / deployment unconfirmed,getClientInformation
+tools,tools/daily-activity-delete.asp,,candidate / deployment unconfirmed,GenActivityReport
+tools,tools/daily-activity-edit.asp,,candidate / deployment unconfirmed,GenActivityReport; getClientInformation
+tools,tools/daily-activity-main.asp,,candidate / deployment unconfirmed,vw_Daily_Activity
+tools,tools/daily-activity-save.asp,,candidate / deployment unconfirmed,GenActivityReport
+tools,tools/internal-memo-add.asp,,candidate / deployment unconfirmed,GenConversationType; getCorrespondenceSender; HR_Department; getEmployees; GenGrades; getEmployeesForCorrespondence
+tools,tools/internal-memo-approval.asp,,candidate / deployment unconfirmed,GenConversations; getCorrespondenceMaster; getConversationRecepients
+tools,tools/internal-memo-approval.aspx,tools/internal-memo-approval.aspx.cs,candidate / deployment unconfirmed,GenConversations; getCorrespondenceMaster; getConversationRecepients
+tools,tools/internal-memo-edit.asp,,candidate / deployment unconfirmed,GenConversations; GenConversationType; getEmployeesForCorrespondence; getCorrespondenceSender; GenConversationsDtl; HR_Department; getEmployees; GenGrades
+tools,tools/internal-memo-main.asp,,candidate / deployment unconfirmed,getConversationDetails
+tools,tools/internal-memo-save.asp,,candidate / deployment unconfirmed,GenConversations; GenConversationsDtl; getEmployeesForCorrespondence; getEmployees
+tools,tools/internal-messages-add.asp,,candidate / deployment unconfirmed,GenConversationType; getCorrespondenceSender; HR_Department; getEmployees; GenGrades; getEmployeesForCorrespondence
+tools,tools/internal-messages-approval.asp,,candidate / deployment unconfirmed,GenConversations
+tools,tools/internal-messages-edit.asp,,candidate / deployment unconfirmed,GenConversations; GenConversationType; getEmployeesForCorrespondence; getCorrespondenceSender; GenConversationsDtl; HR_Department; getEmployees; GenGrades
+tools,tools/internal-messages-main.asp,,candidate / deployment unconfirmed,vw_Conv_Header; getConversationDetails
+tools,tools/internal-messages-save.asp,,candidate / deployment unconfirmed,GenConversations; GenConversationsDtl; getEmployeesForCorrespondence; getEmployees
+tools,tools/kp3 memo old/Memo.aspx,tools/kp3 memo old/Memo.aspx.cs,variant / deployment unconfirmed,getCorrespondenceSender; getUserLoginDetails; GenModulesCategory; GenModulesDetail; getConversationDetails; getDeals; GenConversations; GenConversationType; GenUsers
+tools,tools/memo y/Memo.aspx,tools/memo y/Memo.aspx.cs,candidate / deployment unconfirmed,getCorrespondenceSender; getUserLoginDetails; GenModulesCategory; GenModulesDetail; getConversationDetails; getDeals; GenConversations; GenConversationType; GenUsers
+tools,tools/minutes-add.asp,,candidate / deployment unconfirmed,GenConversationType; getEmployeesForCorrespondence; getCorrespondenceSender; HR_Department; getEmployees; GenGrades
+tools,tools/minutes-approval.asp,,candidate / deployment unconfirmed,GenConversations
+tools,tools/minutes-edit.asp,,candidate / deployment unconfirmed,GenConversations; GenConversationType; getEmployeesForCorrespondence; getCorrespondenceSender; GenConversationsDtl; HR_Department; getEmployees; GenGrades
+tools,tools/minutes-main.asp,,candidate / deployment unconfirmed,getConversationDetails
+tools,tools/minutes-save.asp,,candidate / deployment unconfirmed,GenConversations; GenConversationsDtl; getEmployeesForCorrespondence; getEmployees
+tools,tools/my-documents.asp,,candidate / deployment unconfirmed,
+tools,tools/report-CompanyCalendar.aspx,tools/report-CompanyCalendar.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; vwCalendar; getCompanyDetails; getCompanyContactDetails
+tools,tools/report-DepartmentActivityReport.aspx,tools/report-DepartmentActivityReport.aspx.cs,candidate / deployment unconfirmed,getHRActiveEmployee; HR_Department; getCompanyDetails; getCompanyContactDetails
+tools,tools/report-correspondence.aspx,tools/report-correspondence.aspx.cs,candidate / deployment unconfirmed,getUserLoginDetails; getCompanyDetails; getCompanyContactDetails; getEmployeesForCorrespondence; GenPlanerDtl; GenPlanerAttendee; vw_Daily_Activity; GenConversationType; getCorrespondenceMaster; getConversationRecepients; GenConversationsDtl
+tools,tools/report-issued-memo.aspx,tools/report-issued-memo.aspx.cs,candidate / deployment unconfirmed,getEmployees; getConversationDetails; getEmployeesForCorrespondence; GenConversationsDtl; getCompanyDetails; getCompanyContactDetails
+tools,tools/report-reminders.aspx,tools/report-reminders.aspx.cs,candidate / deployment unconfirmed,getUserLoginDetails; getReminderDetails; GenReminders
+tools,tools/reports-main.aspx,,candidate / deployment unconfirmed,
+tools,tools/sms-add.asp,,candidate / deployment unconfirmed,getMobileNumbers
+tools,tools/sms-main.asp,,candidate / deployment unconfirmed,vw_Conv_Header; getConversationDetails; GenConversations

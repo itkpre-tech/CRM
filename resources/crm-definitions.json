@@ -1,0 +1,2789 @@
+{
+  "sections": [
+    {
+      "key": "admin",
+      "name": "Admin Tools",
+      "ar": "أدوات الإدارة",
+      "icon": "⚙",
+      "resources": [
+        "users",
+        "tasks",
+        "documents"
+      ]
+    },
+    {
+      "key": "accounting",
+      "name": "Accounting",
+      "ar": "المحاسبة",
+      "icon": "▥",
+      "resources": [
+        "accounts",
+        "invoices",
+        "payments",
+        "expenses",
+        "journal_entries"
+      ]
+    },
+    {
+      "key": "hr",
+      "name": "HR",
+      "ar": "الموارد البشرية",
+      "icon": "♙",
+      "resources": [
+        "employees",
+        "attendance",
+        "leave_requests",
+        "payroll"
+      ]
+    },
+    {
+      "key": "assets",
+      "name": "Assets",
+      "ar": "الأصول",
+      "icon": "◈",
+      "resources": [
+        "assets",
+        "asset_maintenance"
+      ]
+    },
+    {
+      "key": "call_center",
+      "name": "Call Center",
+      "ar": "مركز الاتصال",
+      "icon": "◉",
+      "resources": [
+        "contacts",
+        "leads",
+        "calls"
+      ]
+    },
+    {
+      "key": "pm",
+      "name": "Property Management",
+      "ar": "إدارة العقارات",
+      "icon": "⌂",
+      "resources": [
+        "buildings",
+        "properties",
+        "units",
+        "vendors",
+        "work_orders"
+      ]
+    },
+    {
+      "key": "instalments",
+      "name": "Installments",
+      "ar": "الأقساط",
+      "icon": "◷",
+      "resources": [
+        "installments"
+      ]
+    },
+    {
+      "key": "complaints",
+      "name": "Complaints",
+      "ar": "الشكاوى",
+      "icon": "◇",
+      "resources": [
+        "complaints"
+      ]
+    },
+    {
+      "key": "leasing",
+      "name": "Leasing",
+      "ar": "التأجير",
+      "icon": "▧",
+      "resources": [
+        "leases"
+      ]
+    },
+    {
+      "key": "selling",
+      "name": "Selling",
+      "ar": "البيع",
+      "icon": "◆",
+      "resources": [
+        "sales",
+        "offers"
+      ]
+    },
+    {
+      "key": "marketing",
+      "name": "Marketing",
+      "ar": "التسويق",
+      "icon": "✦",
+      "resources": [
+        "campaigns",
+        "marketing_activities"
+      ]
+    },
+    {
+      "key": "tools",
+      "name": "Tools",
+      "ar": "الأدوات",
+      "icon": "⚙",
+      "resources": []
+    },
+    {
+      "key": "medco",
+      "name": "Medco",
+      "ar": "ميدكو",
+      "icon": "▦",
+      "resources": [
+        "medco_projects",
+        "medco_tasks"
+      ]
+    }
+  ],
+  "resources": {
+    "contacts": {
+      "title": "Contacts & Clients",
+      "ar": "العملاء وجهات الاتصال",
+      "module": "call_center",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "الاسم الكامل",
+          "required": true
+        },
+        {
+          "name": "kind",
+          "type": "select",
+          "label": "Kind",
+          "ar": "التصنيف",
+          "options": [
+            "owner",
+            "tenant",
+            "buyer",
+            "seller",
+            "investor",
+            "supplier",
+            "other"
+          ]
+        },
+        {
+          "name": "phone",
+          "type": "phone",
+          "label": "Phone",
+          "ar": "الهاتف"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        {
+          "name": "nationality",
+          "type": "text",
+          "label": "Nationality",
+          "ar": "الجنسية"
+        },
+        {
+          "name": "emirates_id",
+          "type": "text",
+          "label": "Emirates Id",
+          "ar": "الهوية الإماراتية"
+        },
+        {
+          "name": "company",
+          "type": "text",
+          "label": "Company",
+          "ar": "الشركة"
+        },
+        {
+          "name": "address",
+          "type": "textarea",
+          "label": "Address",
+          "ar": "العنوان"
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "name",
+      "search": [
+        "name",
+        "phone",
+        "email"
+      ],
+      "locked": false
+    },
+    "employees": {
+      "title": "Employees",
+      "ar": "الموظفون",
+      "module": "hr",
+      "fields": [
+        {
+          "name": "employee_code",
+          "type": "text",
+          "label": "Employee Code",
+          "ar": "الرقم الوظيفي",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "اسم الموظف",
+          "required": true
+        },
+        {
+          "name": "first_name",
+          "type": "text",
+          "label": "First Name",
+          "ar": "الاسم الأول"
+        },
+        {
+          "name": "middle_name",
+          "type": "text",
+          "label": "Middle Name",
+          "ar": "الاسم الأوسط"
+        },
+        {
+          "name": "last_name",
+          "type": "text",
+          "label": "Last Name",
+          "ar": "اسم العائلة"
+        },
+        {
+          "name": "company_branch",
+          "type": "text",
+          "label": "Company Branch",
+          "ar": "فرع الشركة"
+        },
+        {
+          "name": "gender",
+          "type": "text",
+          "label": "Gender",
+          "ar": "الجنس"
+        },
+        {
+          "name": "blood_group",
+          "type": "text",
+          "label": "Blood Group",
+          "ar": "فصيلة الدم"
+        },
+        {
+          "name": "civil_status",
+          "type": "text",
+          "label": "Civil Status",
+          "ar": "الحالة الاجتماعية"
+        },
+        {
+          "name": "country_of_origin",
+          "type": "text",
+          "label": "Country of Origin",
+          "ar": "بلد المنشأ"
+        },
+        {
+          "name": "height_cm",
+          "type": "integer",
+          "label": "Height (cm)",
+          "ar": "الطول (سم)"
+        },
+        {
+          "name": "originating_address",
+          "type": "textarea",
+          "label": "Originating Address",
+          "ar": "عنوان المنشأ"
+        },
+        {
+          "name": "personnel_remarks",
+          "type": "textarea",
+          "label": "Personnel Remarks",
+          "ar": "ملاحظات الموظف"
+        },
+        {
+          "name": "department",
+          "type": "select",
+          "label": "Department",
+          "ar": "القسم",
+          "options": [
+            "Administration",
+            "Executive Management",
+            "Accounting",
+            "HR",
+            "Assets",
+            "Call Center",
+            "Property Management",
+            "Instalments",
+            "Complaints",
+            "Leasing",
+            "Local Sales",
+            "Sales",
+            "Marketing",
+            "Medco",
+            "IT",
+            "Legal",
+            "Facilities",
+            "Maintenance"
+          ],
+          "required": true
+        },
+        {
+          "name": "job_title",
+          "type": "text",
+          "label": "Job Title / Position",
+          "ar": "المسمى الوظيفي",
+          "required": true
+        },
+        {
+          "name": "attendance_shift",
+          "type": "select",
+          "label": "Attendance Shift (Morning 08:35–18:00 / Extended 08:35–20:00)",
+          "ar": "نوع الدوام (صباحي 08:35–18:00 / ممتد 08:35–20:00)",
+          "options": [
+            "morning",
+            "extended"
+          ]
+        },
+        {
+          "name": "job_description",
+          "type": "textarea",
+          "label": "Job Description / Main Responsibilities",
+          "ar": "الوصف الوظيفي والمسؤوليات",
+          "required": false
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        {
+          "name": "phone",
+          "type": "phone",
+          "label": "Phone",
+          "ar": "الهاتف"
+        },
+        {
+          "name": "joining_date",
+          "type": "date",
+          "label": "Joining Date",
+          "ar": "تاريخ الانضمام"
+        },
+        {
+          "name": "basic_salary",
+          "type": "money",
+          "label": "Basic Salary",
+          "ar": "الراتب الأساسي"
+        },
+        {
+          "name": "nationality",
+          "type": "text",
+          "label": "Nationality",
+          "ar": "الجنسية"
+        },
+        {
+          "name": "date_of_birth",
+          "type": "date",
+          "label": "Date of Birth",
+          "ar": "تاريخ الميلاد"
+        },
+        {
+          "name": "emergency_contact",
+          "type": "phone",
+          "label": "Emergency Contact",
+          "ar": "جهة اتصال للطوارئ"
+        },
+        {
+          "name": "residential_address",
+          "type": "textarea",
+          "label": "Residential Address",
+          "ar": "العنوان السكني"
+        },
+        {
+          "name": "emirates_id",
+          "type": "text",
+          "label": "Emirates ID Number",
+          "ar": "رقم الهوية الإماراتية"
+        },
+        {
+          "name": "emirates_id_expiry",
+          "type": "date",
+          "label": "Emirates ID Expiry",
+          "ar": "انتهاء الهوية الإماراتية"
+        },
+        {
+          "name": "passport_number",
+          "type": "text",
+          "label": "Passport Number",
+          "ar": "رقم جواز السفر"
+        },
+        {
+          "name": "passport_expiry",
+          "type": "date",
+          "label": "Passport Expiry",
+          "ar": "انتهاء جواز السفر"
+        },
+        {
+          "name": "visa_number",
+          "type": "text",
+          "label": "Visa Number",
+          "ar": "رقم الإقامة"
+        },
+        {
+          "name": "visa_expiry",
+          "type": "date",
+          "label": "Visa Expiry",
+          "ar": "انتهاء الإقامة"
+        },
+        {
+          "name": "labor_card_number",
+          "type": "text",
+          "label": "Work Permit / Labour Card",
+          "ar": "تصريح العمل / بطاقة العمل"
+        },
+        {
+          "name": "labor_card_expiry",
+          "type": "date",
+          "label": "Work Permit Expiry",
+          "ar": "انتهاء تصريح العمل"
+        },
+        {
+          "name": "contract_type",
+          "type": "select",
+          "label": "Contract Type",
+          "ar": "نوع العقد",
+          "options": [
+            "limited",
+            "unlimited",
+            "part_time",
+            "temporary",
+            "other"
+          ]
+        },
+        {
+          "name": "contract_start",
+          "type": "date",
+          "label": "Contract Start",
+          "ar": "بداية عقد العمل"
+        },
+        {
+          "name": "contract_end",
+          "type": "date",
+          "label": "Contract End",
+          "ar": "نهاية عقد العمل"
+        },
+        {
+          "name": "probation_end",
+          "type": "date",
+          "label": "Probation End",
+          "ar": "نهاية فترة التجربة"
+        },
+        {
+          "name": "weekly_work_hours",
+          "type": "number",
+          "label": "Weekly Work Hours",
+          "ar": "ساعات العمل الأسبوعية"
+        },
+        {
+          "name": "work_hours",
+          "type": "number",
+          "label": "Work Hours",
+          "ar": "ساعات العمل"
+        },
+        {
+          "name": "annual_leave_days",
+          "type": "integer",
+          "label": "Annual Leave Days",
+          "ar": "الإجازة السنوية بالأيام"
+        },
+        {
+          "name": "bank_name",
+          "type": "text",
+          "label": "Bank Name",
+          "ar": "اسم البنك"
+        },
+        {
+          "name": "iban",
+          "type": "text",
+          "label": "IBAN",
+          "ar": "رقم الآيبان"
+        },
+        {
+          "name": "housing_allowance",
+          "type": "money",
+          "label": "Housing Allowance",
+          "ar": "بدل السكن"
+        },
+        {
+          "name": "transport_allowance",
+          "type": "money",
+          "label": "Transport Allowance",
+          "ar": "بدل المواصلات"
+        },
+        {
+          "name": "other_allowances",
+          "type": "money",
+          "label": "Other Allowances",
+          "ar": "البدلات الأخرى"
+        },
+        {
+          "name": "fixed_bonus",
+          "type": "money",
+          "label": "Fixed Monthly Bonus",
+          "ar": "مكافأة شهرية ثابتة"
+        },
+        {
+          "name": "monthly_deductions",
+          "type": "money",
+          "label": "Monthly Deductions",
+          "ar": "الخصومات الشهرية"
+        },
+        {
+          "name": "gross_salary",
+          "type": "money",
+          "label": "Gross Monthly Salary",
+          "ar": "إجمالي الراتب الشهري",
+          "readonly": true
+        },
+        {
+          "name": "net_salary",
+          "type": "money",
+          "label": "Estimated Net Monthly Salary",
+          "ar": "صافي الراتب الشهري المتوقع",
+          "readonly": true
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "active",
+            "on_leave",
+            "inactive"
+          ]
+        }
+      ],
+      "display": "name",
+      "search": [
+        "employee_code",
+        "name",
+        "job_title",
+        "nationality",
+        "emirates_id",
+        "passport_number"
+      ],
+      "locked": false
+    },
+    "buildings": {
+      "title": "Buildings & Communities",
+      "ar": "المباني والمجمعات",
+      "module": "pm",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "اسم المبنى",
+          "required": true
+        },
+        {
+          "name": "emirate",
+          "type": "select",
+          "label": "Emirate",
+          "ar": "الإمارة",
+          "options": [
+            "Dubai",
+            "Abu Dhabi",
+            "Sharjah",
+            "Ajman",
+            "RAK",
+            "Fujairah",
+            "Umm Al Quwain"
+          ]
+        },
+        {
+          "name": "community",
+          "type": "text",
+          "label": "Community",
+          "ar": "المنطقة"
+        },
+        {
+          "name": "address",
+          "type": "textarea",
+          "label": "Address",
+          "ar": "العنوان"
+        },
+        {
+          "name": "manager_id",
+          "type": "relation",
+          "label": "Manager Id",
+          "ar": "مدير المبنى",
+          "ref": "employees"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "active",
+            "inactive",
+            "under_construction"
+          ]
+        }
+      ],
+      "display": "name",
+      "search": [
+        "name",
+        "community",
+        "address"
+      ],
+      "locked": false
+    },
+    "properties": {
+      "title": "Properties",
+      "ar": "العقارات",
+      "module": "pm",
+      "fields": [
+        {
+          "name": "reference",
+          "type": "text",
+          "label": "Reference",
+          "ar": "رقم العقار",
+          "required": true
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "label": "Title",
+          "ar": "اسم العقار",
+          "required": true
+        },
+        {
+          "name": "property_type",
+          "type": "select",
+          "label": "Property Type",
+          "ar": "النوع",
+          "options": [
+            "residential",
+            "commercial",
+            "industrial",
+            "land",
+            "mixed_use"
+          ]
+        },
+        {
+          "name": "building_id",
+          "type": "relation",
+          "label": "Building Id",
+          "ar": "المبنى",
+          "ref": "buildings"
+        },
+        {
+          "name": "owner_contact_id",
+          "type": "relation",
+          "label": "Owner Contact Id",
+          "ar": "المالك",
+          "ref": "contacts"
+        },
+        {
+          "name": "location",
+          "type": "text",
+          "label": "Location",
+          "ar": "الموقع"
+        },
+        {
+          "name": "asking_price",
+          "type": "money",
+          "label": "Asking Price",
+          "ar": "السعر المطلوب"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "available",
+            "occupied",
+            "off_market",
+            "under_maintenance"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "title",
+      "search": [
+        "reference",
+        "title",
+        "location"
+      ],
+      "locked": false
+    },
+    "units": {
+      "title": "Units & Inventory",
+      "ar": "الوحدات العقارية",
+      "module": "pm",
+      "fields": [
+        {
+          "name": "unit_number",
+          "type": "text",
+          "label": "Unit Number",
+          "ar": "رقم الوحدة",
+          "required": true
+        },
+        {
+          "name": "property_id",
+          "type": "relation",
+          "label": "Property Id",
+          "ar": "العقار",
+          "required": true,
+          "ref": "properties"
+        },
+        {
+          "name": "floor",
+          "type": "text",
+          "label": "Floor",
+          "ar": "الطابق"
+        },
+        {
+          "name": "unit_type",
+          "type": "select",
+          "label": "Unit Type",
+          "ar": "نوع الوحدة",
+          "options": [
+            "studio",
+            "apartment",
+            "villa",
+            "office",
+            "retail",
+            "warehouse",
+            "land"
+          ]
+        },
+        {
+          "name": "bedrooms",
+          "type": "integer",
+          "label": "Bedrooms",
+          "ar": "غرف النوم"
+        },
+        {
+          "name": "area_sqft",
+          "type": "number",
+          "label": "Area Sqft",
+          "ar": "المساحة قدم²"
+        },
+        {
+          "name": "annual_rent",
+          "type": "money",
+          "label": "Annual Rent",
+          "ar": "الإيجار السنوي"
+        },
+        {
+          "name": "sale_price",
+          "type": "money",
+          "label": "Sale Price",
+          "ar": "سعر البيع"
+        },
+        {
+          "name": "availability",
+          "type": "select",
+          "label": "Availability",
+          "ar": "التوفر",
+          "options": [
+            "available",
+            "reserved",
+            "leased",
+            "sold",
+            "maintenance"
+          ]
+        }
+      ],
+      "display": "unit_number",
+      "search": [
+        "unit_number",
+        "floor"
+      ],
+      "locked": false
+    },
+    "vendors": {
+      "title": "Vendors & Contractors",
+      "ar": "الموردون والمقاولون",
+      "module": "pm",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "اسم المورد",
+          "required": true
+        },
+        {
+          "name": "category",
+          "type": "select",
+          "label": "Category",
+          "ar": "التخصص",
+          "options": [
+            "maintenance",
+            "construction",
+            "cleaning",
+            "security",
+            "legal",
+            "other"
+          ]
+        },
+        {
+          "name": "contact_name",
+          "type": "text",
+          "label": "Contact Name",
+          "ar": "جهة الاتصال"
+        },
+        {
+          "name": "phone",
+          "type": "phone",
+          "label": "Phone",
+          "ar": "الهاتف"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        {
+          "name": "trade_license",
+          "type": "text",
+          "label": "Trade License",
+          "ar": "الرخصة التجارية"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "active",
+            "inactive"
+          ]
+        }
+      ],
+      "display": "name",
+      "search": [
+        "name",
+        "contact_name",
+        "phone"
+      ],
+      "locked": false
+    },
+    "leads": {
+      "title": "Leads & Opportunities",
+      "ar": "العملاء المحتملون",
+      "module": "call_center",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "الاسم",
+          "required": true
+        },
+        {
+          "name": "contact_id",
+          "type": "relation",
+          "label": "Contact Id",
+          "ar": "العميل",
+          "ref": "contacts"
+        },
+        {
+          "name": "phone",
+          "type": "phone",
+          "label": "Phone",
+          "ar": "الهاتف"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        {
+          "name": "interested_unit_id",
+          "type": "relation",
+          "label": "Interested Unit Id",
+          "ar": "الوحدة المهتم بها",
+          "ref": "units"
+        },
+        {
+          "name": "assigned_employee_id",
+          "type": "relation",
+          "label": "Assigned Employee Id",
+          "ar": "الموظف المسؤول",
+          "ref": "employees"
+        },
+        {
+          "name": "source",
+          "type": "select",
+          "label": "Source",
+          "ar": "المصدر",
+          "options": [
+            "website",
+            "phone",
+            "whatsapp",
+            "walk_in",
+            "referral",
+            "social",
+            "campaign",
+            "other"
+          ]
+        },
+        {
+          "name": "intent",
+          "type": "select",
+          "label": "Intent",
+          "ar": "الطلب",
+          "options": [
+            "rent",
+            "buy",
+            "sell",
+            "lease_out"
+          ]
+        },
+        {
+          "name": "budget",
+          "type": "money",
+          "label": "Budget",
+          "ar": "الميزانية"
+        },
+        {
+          "name": "stage",
+          "type": "select",
+          "label": "Stage",
+          "ar": "المرحلة",
+          "options": [
+            "new",
+            "qualified",
+            "viewing",
+            "negotiation",
+            "won",
+            "lost"
+          ]
+        },
+        {
+          "name": "next_follow_up",
+          "type": "datetime",
+          "label": "Next Follow Up",
+          "ar": "المتابعة القادمة"
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "name",
+      "search": [
+        "name",
+        "phone",
+        "email"
+      ],
+      "locked": false
+    },
+    "leases": {
+      "title": "Lease Contracts",
+      "ar": "عقود الإيجار",
+      "module": "leasing",
+      "fields": [
+        {
+          "name": "contract_no",
+          "type": "text",
+          "label": "Contract No",
+          "ar": "رقم العقد",
+          "required": true
+        },
+        {
+          "name": "unit_id",
+          "type": "relation",
+          "label": "Unit Id",
+          "ar": "الوحدة",
+          "required": true,
+          "ref": "units"
+        },
+        {
+          "name": "tenant_contact_id",
+          "type": "relation",
+          "label": "Tenant Contact Id",
+          "ar": "المستأجر",
+          "required": true,
+          "ref": "contacts"
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "label": "Start Date",
+          "ar": "تاريخ البداية",
+          "required": true
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "label": "End Date",
+          "ar": "تاريخ النهاية",
+          "required": true
+        },
+        {
+          "name": "annual_rent",
+          "type": "money",
+          "label": "Annual Rent",
+          "ar": "الإيجار السنوي",
+          "required": true
+        },
+        {
+          "name": "security_deposit",
+          "type": "money",
+          "label": "Security Deposit",
+          "ar": "التأمين"
+        },
+        {
+          "name": "cheques",
+          "type": "integer",
+          "label": "Cheques",
+          "ar": "عدد الدفعات"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "draft",
+            "active",
+            "renewal_due",
+            "expired",
+            "terminated"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "contract_no",
+      "search": [
+        "contract_no",
+        "notes"
+      ],
+      "locked": false
+    },
+    "sales": {
+      "title": "Sale Contracts",
+      "ar": "عقود البيع",
+      "module": "selling",
+      "fields": [
+        {
+          "name": "contract_no",
+          "type": "text",
+          "label": "Contract No",
+          "ar": "رقم العقد",
+          "required": true
+        },
+        {
+          "name": "unit_id",
+          "type": "relation",
+          "label": "Unit Id",
+          "ar": "الوحدة",
+          "required": true,
+          "ref": "units"
+        },
+        {
+          "name": "buyer_contact_id",
+          "type": "relation",
+          "label": "Buyer Contact Id",
+          "ar": "المشتري",
+          "required": true,
+          "ref": "contacts"
+        },
+        {
+          "name": "sale_date",
+          "type": "date",
+          "label": "Sale Date",
+          "ar": "تاريخ البيع"
+        },
+        {
+          "name": "agreed_price",
+          "type": "money",
+          "label": "Agreed Price",
+          "ar": "سعر الاتفاق",
+          "required": true
+        },
+        {
+          "name": "commission",
+          "type": "money",
+          "label": "Commission",
+          "ar": "العمولة"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "offer",
+            "reserved",
+            "contracted",
+            "completed",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "contract_no",
+      "search": [
+        "contract_no",
+        "notes"
+      ],
+      "locked": false
+    },
+    "offers": {
+      "title": "Offers & Reservations",
+      "ar": "العروض والحجوزات",
+      "module": "selling",
+      "fields": [
+        {
+          "name": "reference",
+          "type": "text",
+          "label": "Reference",
+          "ar": "رقم العرض",
+          "required": true
+        },
+        {
+          "name": "unit_id",
+          "type": "relation",
+          "label": "Unit Id",
+          "ar": "الوحدة",
+          "required": true,
+          "ref": "units"
+        },
+        {
+          "name": "contact_id",
+          "type": "relation",
+          "label": "Contact Id",
+          "ar": "العميل",
+          "required": true,
+          "ref": "contacts"
+        },
+        {
+          "name": "lead_id",
+          "type": "relation",
+          "label": "Lead Id",
+          "ar": "الفرصة",
+          "ref": "leads"
+        },
+        {
+          "name": "offer_amount",
+          "type": "money",
+          "label": "Offer Amount",
+          "ar": "قيمة العرض",
+          "required": true
+        },
+        {
+          "name": "offered_on",
+          "type": "date",
+          "label": "Offered On",
+          "ar": "تاريخ العرض"
+        },
+        {
+          "name": "valid_until",
+          "type": "date",
+          "label": "Valid Until",
+          "ar": "صالح حتى"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "pending",
+            "accepted",
+            "rejected",
+            "expired"
+          ]
+        }
+      ],
+      "display": "reference",
+      "search": [
+        "reference"
+      ],
+      "locked": false
+    },
+    "accounts": {
+      "title": "Chart of Accounts",
+      "ar": "شجرة الحسابات",
+      "module": "accounting",
+      "fields": [
+        {
+          "name": "code",
+          "type": "text",
+          "label": "Code",
+          "ar": "رمز الحساب",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "اسم الحساب",
+          "required": true
+        },
+        {
+          "name": "type",
+          "type": "select",
+          "label": "Type",
+          "ar": "نوع الحساب",
+          "required": true,
+          "options": [
+            "asset",
+            "liability",
+            "equity",
+            "income",
+            "expense"
+          ]
+        },
+        {
+          "name": "opening_balance",
+          "type": "money",
+          "label": "Opening Balance",
+          "ar": "الرصيد الافتتاحي"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "active",
+            "inactive"
+          ]
+        }
+      ],
+      "display": "name",
+      "search": [
+        "code",
+        "name"
+      ],
+      "locked": false
+    },
+    "invoices": {
+      "title": "Invoices",
+      "ar": "الفواتير",
+      "module": "accounting",
+      "fields": [
+        {
+          "name": "invoice_no",
+          "type": "text",
+          "label": "Invoice No",
+          "ar": "رقم الفاتورة",
+          "required": true
+        },
+        {
+          "name": "contact_id",
+          "type": "relation",
+          "label": "Contact Id",
+          "ar": "العميل",
+          "required": true,
+          "ref": "contacts"
+        },
+        {
+          "name": "lease_id",
+          "type": "relation",
+          "label": "Lease Id",
+          "ar": "عقد الإيجار",
+          "ref": "leases"
+        },
+        {
+          "name": "sale_id",
+          "type": "relation",
+          "label": "Sale Id",
+          "ar": "عقد البيع",
+          "ref": "sales"
+        },
+        {
+          "name": "issued_on",
+          "type": "date",
+          "label": "Issued On",
+          "ar": "تاريخ الفاتورة",
+          "required": true
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "label": "Due Date",
+          "ar": "تاريخ الاستحقاق",
+          "required": true
+        },
+        {
+          "name": "total_amount",
+          "type": "money",
+          "label": "Total Amount",
+          "ar": "إجمالي المبلغ",
+          "required": true
+        },
+        {
+          "name": "paid_amount",
+          "type": "money",
+          "label": "Paid Amount",
+          "ar": "المدفوع",
+          "readonly": true
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "unpaid",
+            "partial",
+            "paid",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "description",
+          "type": "textarea",
+          "label": "Description",
+          "ar": "التفاصيل"
+        }
+      ],
+      "display": "invoice_no",
+      "search": [
+        "invoice_no",
+        "description"
+      ],
+      "locked": true
+    },
+    "installments": {
+      "title": "Installment Schedule",
+      "ar": "جدول الأقساط",
+      "module": "instalments",
+      "fields": [
+        {
+          "name": "reference",
+          "type": "text",
+          "label": "Reference",
+          "ar": "رقم القسط",
+          "required": true
+        },
+        {
+          "name": "lease_id",
+          "type": "relation",
+          "label": "Lease Id",
+          "ar": "عقد الإيجار",
+          "ref": "leases"
+        },
+        {
+          "name": "sale_id",
+          "type": "relation",
+          "label": "Sale Id",
+          "ar": "عقد البيع",
+          "ref": "sales"
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "label": "Due Date",
+          "ar": "تاريخ الاستحقاق",
+          "required": true
+        },
+        {
+          "name": "amount",
+          "type": "money",
+          "label": "Amount",
+          "ar": "قيمة القسط",
+          "required": true
+        },
+        {
+          "name": "paid_amount",
+          "type": "money",
+          "label": "Paid Amount",
+          "ar": "المبلغ المسدد",
+          "readonly": true
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "unpaid",
+            "partial",
+            "paid",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "reference",
+      "search": [
+        "reference",
+        "notes"
+      ],
+      "locked": false
+    },
+    "payments": {
+      "title": "Receipts & Payments",
+      "ar": "المقبوضات والمدفوعات",
+      "module": "accounting",
+      "fields": [
+        {
+          "name": "receipt_no",
+          "type": "text",
+          "label": "Receipt No",
+          "ar": "رقم الإيصال",
+          "required": true
+        },
+        {
+          "name": "contact_id",
+          "type": "relation",
+          "label": "Contact Id",
+          "ar": "العميل",
+          "required": true,
+          "ref": "contacts"
+        },
+        {
+          "name": "invoice_id",
+          "type": "relation",
+          "label": "Invoice Id",
+          "ar": "الفاتورة",
+          "ref": "invoices"
+        },
+        {
+          "name": "installment_id",
+          "type": "relation",
+          "label": "Installment Id",
+          "ar": "القسط",
+          "ref": "installments"
+        },
+        {
+          "name": "paid_on",
+          "type": "date",
+          "label": "Paid On",
+          "ar": "تاريخ السداد",
+          "required": true
+        },
+        {
+          "name": "amount",
+          "type": "money",
+          "label": "Amount",
+          "ar": "المبلغ",
+          "required": true
+        },
+        {
+          "name": "method",
+          "type": "select",
+          "label": "Method",
+          "ar": "طريقة الدفع",
+          "options": [
+            "bank_transfer",
+            "cash",
+            "cheque",
+            "card"
+          ]
+        },
+        {
+          "name": "account_id",
+          "type": "relation",
+          "label": "Account Id",
+          "ar": "حساب الاستلام",
+          "ref": "accounts"
+        },
+        {
+          "name": "bank_reference",
+          "type": "text",
+          "label": "Bank Reference",
+          "ar": "المرجع البنكي"
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "receipt_no",
+      "search": [
+        "receipt_no",
+        "bank_reference",
+        "notes"
+      ],
+      "locked": true
+    },
+    "expenses": {
+      "title": "Expenses",
+      "ar": "المصروفات",
+      "module": "accounting",
+      "fields": [
+        {
+          "name": "reference",
+          "type": "text",
+          "label": "Reference",
+          "ar": "رقم المصروف",
+          "required": true
+        },
+        {
+          "name": "category",
+          "type": "select",
+          "label": "Category",
+          "ar": "البند",
+          "options": [
+            "maintenance",
+            "utilities",
+            "payroll",
+            "marketing",
+            "rent",
+            "administration",
+            "medco",
+            "other"
+          ]
+        },
+        {
+          "name": "property_id",
+          "type": "relation",
+          "label": "Property Id",
+          "ar": "العقار",
+          "ref": "properties"
+        },
+        {
+          "name": "vendor_id",
+          "type": "relation",
+          "label": "Vendor Id",
+          "ar": "المورد",
+          "ref": "vendors"
+        },
+        {
+          "name": "account_id",
+          "type": "relation",
+          "label": "Account Id",
+          "ar": "الحساب",
+          "ref": "accounts"
+        },
+        {
+          "name": "expense_date",
+          "type": "date",
+          "label": "Expense Date",
+          "ar": "تاريخ المصروف",
+          "required": true
+        },
+        {
+          "name": "amount",
+          "type": "money",
+          "label": "Amount",
+          "ar": "المبلغ",
+          "required": true
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "pending",
+            "approved",
+            "paid",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "description",
+          "type": "textarea",
+          "label": "Description",
+          "ar": "الوصف"
+        }
+      ],
+      "display": "reference",
+      "search": [
+        "reference",
+        "description"
+      ],
+      "locked": false
+    },
+    "journal_entries": {
+      "title": "General Ledger",
+      "ar": "القيود المحاسبية",
+      "module": "accounting",
+      "fields": [
+        {
+          "name": "entry_no",
+          "type": "text",
+          "label": "Entry No",
+          "ar": "رقم القيد",
+          "required": true
+        },
+        {
+          "name": "entry_date",
+          "type": "date",
+          "label": "Entry Date",
+          "ar": "التاريخ",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "label": "Description",
+          "ar": "البيان"
+        },
+        {
+          "name": "debit_account_id",
+          "type": "relation",
+          "label": "Debit Account Id",
+          "ar": "حساب المدين",
+          "required": true,
+          "ref": "accounts"
+        },
+        {
+          "name": "credit_account_id",
+          "type": "relation",
+          "label": "Credit Account Id",
+          "ar": "حساب الدائن",
+          "required": true,
+          "ref": "accounts"
+        },
+        {
+          "name": "amount",
+          "type": "money",
+          "label": "Amount",
+          "ar": "القيمة",
+          "required": true
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "posted"
+          ]
+        }
+      ],
+      "display": "entry_no",
+      "search": [
+        "entry_no",
+        "description"
+      ],
+      "locked": true
+    },
+    "attendance": {
+      "title": "Attendance",
+      "ar": "الحضور والانصراف",
+      "module": "hr",
+      "fields": [
+        {
+          "name": "employee_id",
+          "type": "relation",
+          "label": "Employee Id",
+          "ar": "الموظف",
+          "required": true,
+          "ref": "employees"
+        },
+        {
+          "name": "work_date",
+          "type": "date",
+          "label": "Work Date",
+          "ar": "التاريخ",
+          "required": true
+        },
+        {
+          "name": "check_in",
+          "type": "time",
+          "label": "Check In",
+          "ar": "الحضور"
+        },
+        {
+          "name": "check_out",
+          "type": "time",
+          "label": "Check Out",
+          "ar": "الانصراف"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "present",
+            "absent",
+            "late",
+            "remote",
+            "holiday",
+            "field_work",
+            "half_day",
+            "leave",
+            "ignore_late",
+            "sick",
+            "time_in_not_required",
+            "overtime"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "work_date",
+      "search": [
+        "notes"
+      ],
+      "locked": false
+    },
+    "leave_requests": {
+      "title": "Leave Requests",
+      "ar": "طلبات الإجازة",
+      "module": "hr",
+      "fields": [
+        {
+          "name": "employee_id",
+          "type": "relation",
+          "label": "Employee Id",
+          "ar": "الموظف",
+          "required": true,
+          "ref": "employees"
+        },
+        {
+          "name": "leave_type",
+          "type": "select",
+          "label": "Leave Type",
+          "ar": "نوع الإجازة",
+          "options": [
+            "annual",
+            "sick",
+            "unpaid",
+            "emergency",
+            "other"
+          ]
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "label": "Start Date",
+          "ar": "من",
+          "required": true
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "label": "End Date",
+          "ar": "إلى",
+          "required": true
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "requested",
+            "approved",
+            "rejected",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "reason",
+          "type": "textarea",
+          "label": "Reason",
+          "ar": "السبب"
+        }
+      ],
+      "display": "start_date",
+      "search": [
+        "reason"
+      ],
+      "locked": false
+    },
+    "payroll": {
+      "title": "Payroll",
+      "ar": "مسيرات الرواتب",
+      "module": "hr",
+      "fields": [
+        {
+          "name": "employee_id",
+          "type": "relation",
+          "label": "Employee Id",
+          "ar": "الموظف",
+          "required": true,
+          "ref": "employees"
+        },
+        {
+          "name": "pay_period",
+          "type": "text",
+          "label": "Pay Period",
+          "ar": "الفترة YYYY-MM",
+          "required": true
+        },
+        {
+          "name": "basic_salary",
+          "type": "money",
+          "label": "Basic Salary",
+          "ar": "الراتب الأساسي",
+          "required": true
+        },
+        {
+          "name": "allowances",
+          "type": "money",
+          "label": "Allowances",
+          "ar": "البدلات"
+        },
+        {
+          "name": "deductions",
+          "type": "money",
+          "label": "Deductions",
+          "ar": "الخصومات"
+        },
+        {
+          "name": "net_pay",
+          "type": "money",
+          "label": "Net Pay",
+          "ar": "الصافي",
+          "readonly": true
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "draft",
+            "approved",
+            "paid"
+          ]
+        }
+      ],
+      "display": "pay_period",
+      "search": [
+        "pay_period"
+      ],
+      "locked": false
+    },
+    "assets": {
+      "title": "Company Assets",
+      "ar": "أصول الشركة",
+      "module": "assets",
+      "fields": [
+        {
+          "name": "asset_code",
+          "type": "text",
+          "label": "Asset Code",
+          "ar": "رقم الأصل",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "اسم الأصل",
+          "required": true
+        },
+        {
+          "name": "category",
+          "type": "select",
+          "label": "Category",
+          "ar": "الفئة",
+          "options": [
+            "vehicle",
+            "it",
+            "furniture",
+            "equipment",
+            "property",
+            "other"
+          ]
+        },
+        {
+          "name": "serial_no",
+          "type": "text",
+          "label": "Serial No",
+          "ar": "الرقم التسلسلي"
+        },
+        {
+          "name": "assigned_employee_id",
+          "type": "relation",
+          "label": "Assigned Employee Id",
+          "ar": "الموظف المستلم",
+          "ref": "employees"
+        },
+        {
+          "name": "property_id",
+          "type": "relation",
+          "label": "Property Id",
+          "ar": "العقار",
+          "ref": "properties"
+        },
+        {
+          "name": "purchase_date",
+          "type": "date",
+          "label": "Purchase Date",
+          "ar": "تاريخ الشراء"
+        },
+        {
+          "name": "purchase_cost",
+          "type": "money",
+          "label": "Purchase Cost",
+          "ar": "التكلفة"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "active",
+            "repair",
+            "retired",
+            "lost"
+          ]
+        }
+      ],
+      "display": "name",
+      "search": [
+        "asset_code",
+        "name",
+        "serial_no"
+      ],
+      "locked": false
+    },
+    "asset_maintenance": {
+      "title": "Asset Maintenance",
+      "ar": "صيانة الأصول",
+      "module": "assets",
+      "fields": [
+        {
+          "name": "asset_id",
+          "type": "relation",
+          "label": "Asset Id",
+          "ar": "الأصل",
+          "required": true,
+          "ref": "assets"
+        },
+        {
+          "name": "vendor_id",
+          "type": "relation",
+          "label": "Vendor Id",
+          "ar": "المورد",
+          "ref": "vendors"
+        },
+        {
+          "name": "service_date",
+          "type": "date",
+          "label": "Service Date",
+          "ar": "تاريخ الخدمة",
+          "required": true
+        },
+        {
+          "name": "next_service",
+          "type": "date",
+          "label": "Next Service",
+          "ar": "الصيانة التالية"
+        },
+        {
+          "name": "cost",
+          "type": "money",
+          "label": "Cost",
+          "ar": "التكلفة"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "scheduled",
+            "in_progress",
+            "done",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "service_date",
+      "search": [
+        "notes"
+      ],
+      "locked": false
+    },
+    "calls": {
+      "title": "Call Logs",
+      "ar": "سجل المكالمات",
+      "module": "call_center",
+      "fields": [
+        {
+          "name": "contact_id",
+          "type": "relation",
+          "label": "Contact Id",
+          "ar": "العميل",
+          "ref": "contacts"
+        },
+        {
+          "name": "lead_id",
+          "type": "relation",
+          "label": "Lead Id",
+          "ar": "الفرصة",
+          "ref": "leads"
+        },
+        {
+          "name": "employee_id",
+          "type": "relation",
+          "label": "Employee Id",
+          "ar": "الموظف",
+          "ref": "employees"
+        },
+        {
+          "name": "phone",
+          "type": "phone",
+          "label": "Phone",
+          "ar": "رقم الهاتف"
+        },
+        {
+          "name": "direction",
+          "type": "select",
+          "label": "Direction",
+          "ar": "الاتجاه",
+          "options": [
+            "inbound",
+            "outbound",
+            "missed"
+          ]
+        },
+        {
+          "name": "called_at",
+          "type": "datetime",
+          "label": "Called At",
+          "ar": "وقت المكالمة",
+          "required": true
+        },
+        {
+          "name": "duration_seconds",
+          "type": "integer",
+          "label": "Duration Seconds",
+          "ar": "المدة بالثواني"
+        },
+        {
+          "name": "outcome",
+          "type": "select",
+          "label": "Outcome",
+          "ar": "النتيجة",
+          "options": [
+            "answered",
+            "no_answer",
+            "busy",
+            "interested",
+            "not_interested",
+            "follow_up"
+          ]
+        },
+        {
+          "name": "follow_up_at",
+          "type": "datetime",
+          "label": "Follow Up At",
+          "ar": "موعد المتابعة"
+        },
+        {
+          "name": "summary",
+          "type": "textarea",
+          "label": "Summary",
+          "ar": "ملخص المكالمة"
+        }
+      ],
+      "display": "phone",
+      "search": [
+        "phone",
+        "summary"
+      ],
+      "locked": false
+    },
+    "complaints": {
+      "title": "Complaints & Tickets",
+      "ar": "الشكاوى والبلاغات",
+      "module": "complaints",
+      "fields": [
+        {
+          "name": "ticket_no",
+          "type": "text",
+          "label": "Ticket No",
+          "ar": "رقم البلاغ",
+          "required": true
+        },
+        {
+          "name": "contact_id",
+          "type": "relation",
+          "label": "Contact Id",
+          "ar": "العميل",
+          "ref": "contacts"
+        },
+        {
+          "name": "unit_id",
+          "type": "relation",
+          "label": "Unit Id",
+          "ar": "الوحدة",
+          "ref": "units"
+        },
+        {
+          "name": "lease_id",
+          "type": "relation",
+          "label": "Lease Id",
+          "ar": "العقد",
+          "ref": "leases"
+        },
+        {
+          "name": "assigned_employee_id",
+          "type": "relation",
+          "label": "Assigned Employee Id",
+          "ar": "الموظف المسؤول",
+          "ref": "employees"
+        },
+        {
+          "name": "subject",
+          "type": "text",
+          "label": "Subject",
+          "ar": "الموضوع",
+          "required": true
+        },
+        {
+          "name": "details",
+          "type": "textarea",
+          "label": "Details",
+          "ar": "التفاصيل"
+        },
+        {
+          "name": "priority",
+          "type": "select",
+          "label": "Priority",
+          "ar": "الأولوية",
+          "options": [
+            "low",
+            "normal",
+            "high",
+            "urgent"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "open",
+            "assigned",
+            "in_progress",
+            "resolved",
+            "closed"
+          ]
+        },
+        {
+          "name": "opened_at",
+          "type": "datetime",
+          "label": "Opened At",
+          "ar": "وقت الفتح"
+        },
+        {
+          "name": "resolved_at",
+          "type": "datetime",
+          "label": "Resolved At",
+          "ar": "وقت الإغلاق"
+        }
+      ],
+      "display": "subject",
+      "search": [
+        "ticket_no",
+        "subject",
+        "details"
+      ],
+      "locked": false
+    },
+    "work_orders": {
+      "title": "Work Orders & Maintenance",
+      "ar": "أوامر العمل والصيانة",
+      "module": "pm",
+      "fields": [
+        {
+          "name": "work_no",
+          "type": "text",
+          "label": "Work No",
+          "ar": "رقم الأمر",
+          "required": true
+        },
+        {
+          "name": "unit_id",
+          "type": "relation",
+          "label": "Unit Id",
+          "ar": "الوحدة",
+          "ref": "units"
+        },
+        {
+          "name": "complaint_id",
+          "type": "relation",
+          "label": "Complaint Id",
+          "ar": "الشكوى",
+          "ref": "complaints"
+        },
+        {
+          "name": "vendor_id",
+          "type": "relation",
+          "label": "Vendor Id",
+          "ar": "المقاول",
+          "ref": "vendors"
+        },
+        {
+          "name": "assigned_employee_id",
+          "type": "relation",
+          "label": "Assigned Employee Id",
+          "ar": "الموظف المسؤول",
+          "ref": "employees"
+        },
+        {
+          "name": "category",
+          "type": "select",
+          "label": "Category",
+          "ar": "النوع",
+          "options": [
+            "plumbing",
+            "electrical",
+            "hvac",
+            "civil",
+            "cleaning",
+            "other"
+          ]
+        },
+        {
+          "name": "description",
+          "type": "textarea",
+          "label": "Description",
+          "ar": "التفاصيل"
+        },
+        {
+          "name": "estimated_cost",
+          "type": "money",
+          "label": "Estimated Cost",
+          "ar": "التكلفة المقدرة"
+        },
+        {
+          "name": "actual_cost",
+          "type": "money",
+          "label": "Actual Cost",
+          "ar": "التكلفة الفعلية"
+        },
+        {
+          "name": "scheduled_at",
+          "type": "datetime",
+          "label": "Scheduled At",
+          "ar": "موعد التنفيذ"
+        },
+        {
+          "name": "completed_at",
+          "type": "datetime",
+          "label": "Completed At",
+          "ar": "الإنجاز"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "new",
+            "approved",
+            "in_progress",
+            "completed",
+            "cancelled"
+          ]
+        }
+      ],
+      "display": "work_no",
+      "search": [
+        "work_no",
+        "description"
+      ],
+      "locked": false
+    },
+    "campaigns": {
+      "title": "Marketing Campaigns",
+      "ar": "الحملات التسويقية",
+      "module": "marketing",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "اسم الحملة",
+          "required": true
+        },
+        {
+          "name": "channel",
+          "type": "select",
+          "label": "Channel",
+          "ar": "المنصة",
+          "options": [
+            "google",
+            "meta",
+            "linkedin",
+            "email",
+            "sms",
+            "outdoor",
+            "other"
+          ]
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "label": "Start Date",
+          "ar": "تاريخ البداية"
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "label": "End Date",
+          "ar": "تاريخ النهاية"
+        },
+        {
+          "name": "budget",
+          "type": "money",
+          "label": "Budget",
+          "ar": "الميزانية"
+        },
+        {
+          "name": "actual_spend",
+          "type": "money",
+          "label": "Actual Spend",
+          "ar": "المصروف الفعلي"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "planned",
+            "running",
+            "paused",
+            "completed"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "name",
+      "search": [
+        "name",
+        "notes"
+      ],
+      "locked": false
+    },
+    "marketing_activities": {
+      "title": "Marketing Activities",
+      "ar": "أنشطة التسويق",
+      "module": "marketing",
+      "fields": [
+        {
+          "name": "campaign_id",
+          "type": "relation",
+          "label": "Campaign Id",
+          "ar": "الحملة",
+          "required": true,
+          "ref": "campaigns"
+        },
+        {
+          "name": "lead_id",
+          "type": "relation",
+          "label": "Lead Id",
+          "ar": "الفرصة الناتجة",
+          "ref": "leads"
+        },
+        {
+          "name": "activity_date",
+          "type": "date",
+          "label": "Activity Date",
+          "ar": "التاريخ",
+          "required": true
+        },
+        {
+          "name": "activity_type",
+          "type": "select",
+          "label": "Activity Type",
+          "ar": "النشاط",
+          "options": [
+            "advertising",
+            "email",
+            "call",
+            "event",
+            "social_post",
+            "other"
+          ]
+        },
+        {
+          "name": "cost",
+          "type": "money",
+          "label": "Cost",
+          "ar": "التكلفة"
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "activity_date",
+      "search": [
+        "notes"
+      ],
+      "locked": false
+    },
+    "medco_projects": {
+      "title": "Medco Projects",
+      "ar": "مشاريع ميدكو",
+      "module": "medco",
+      "fields": [
+        {
+          "name": "project_code",
+          "type": "text",
+          "label": "Project Code",
+          "ar": "كود المشروع",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name",
+          "ar": "اسم المشروع",
+          "required": true
+        },
+        {
+          "name": "property_id",
+          "type": "relation",
+          "label": "Property Id",
+          "ar": "العقار",
+          "ref": "properties"
+        },
+        {
+          "name": "vendor_id",
+          "type": "relation",
+          "label": "Vendor Id",
+          "ar": "المقاول",
+          "ref": "vendors"
+        },
+        {
+          "name": "manager_id",
+          "type": "relation",
+          "label": "Manager Id",
+          "ar": "مدير المشروع",
+          "ref": "employees"
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "label": "Start Date",
+          "ar": "البداية"
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "label": "Due Date",
+          "ar": "الانتهاء"
+        },
+        {
+          "name": "budget",
+          "type": "money",
+          "label": "Budget",
+          "ar": "الميزانية"
+        },
+        {
+          "name": "spent",
+          "type": "money",
+          "label": "Spent",
+          "ar": "المصروف"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "planning",
+            "active",
+            "on_hold",
+            "completed",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "description",
+          "type": "textarea",
+          "label": "Description",
+          "ar": "الوصف"
+        },
+        {
+          "name": "quotation_no",
+          "type": "text",
+          "label": "Quotation No.",
+          "ar": "رقم عرض السعر"
+        },
+        {
+          "name": "project_site",
+          "type": "text",
+          "label": "Project Site",
+          "ar": "موقع المشروع"
+        },
+        {
+          "name": "clients_name",
+          "type": "text",
+          "label": "Client Name",
+          "ar": "اسم العميل"
+        },
+        {
+          "name": "est_starting_date",
+          "type": "date",
+          "label": "Estimated Starting Date",
+          "ar": "تاريخ البدء المتوقع"
+        },
+        {
+          "name": "project_details",
+          "type": "textarea",
+          "label": "Project Details",
+          "ar": "تفاصيل المشروع"
+        }
+      ],
+      "display": "name",
+      "search": [
+        "project_code",
+        "name",
+        "description"
+      ],
+      "locked": false
+    },
+    "medco_tasks": {
+      "title": "Medco Project Tasks",
+      "ar": "مهام مشاريع ميدكو",
+      "module": "medco",
+      "fields": [
+        {
+          "name": "project_id",
+          "type": "relation",
+          "label": "Project Id",
+          "ar": "المشروع",
+          "required": true,
+          "ref": "medco_projects"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "label": "Title",
+          "ar": "عنوان المهمة",
+          "required": true
+        },
+        {
+          "name": "assignee_id",
+          "type": "relation",
+          "label": "Assignee Id",
+          "ar": "المسؤول",
+          "ref": "employees"
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "label": "Due Date",
+          "ar": "تاريخ الاستحقاق"
+        },
+        {
+          "name": "estimated_cost",
+          "type": "money",
+          "label": "Estimated Cost",
+          "ar": "التكلفة المقدرة"
+        },
+        {
+          "name": "actual_cost",
+          "type": "money",
+          "label": "Actual Cost",
+          "ar": "التكلفة الفعلية"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "todo",
+            "in_progress",
+            "blocked",
+            "completed"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "title",
+      "search": [
+        "title",
+        "notes"
+      ],
+      "locked": false
+    },
+    "tasks": {
+      "title": "Internal Tasks",
+      "ar": "المهام الداخلية",
+      "module": "admin",
+      "fields": [
+        {
+          "name": "title",
+          "type": "text",
+          "label": "Title",
+          "ar": "عنوان المهمة",
+          "required": true
+        },
+        {
+          "name": "assigned_user_id",
+          "type": "relation",
+          "label": "Assigned User Id",
+          "ar": "المستخدم المكلف",
+          "ref": "users"
+        },
+        {
+          "name": "related_module",
+          "type": "select",
+          "label": "Related Module",
+          "ar": "القسم المرتبط",
+          "options": [
+            "admin",
+            "accounting",
+            "hr",
+            "assets",
+            "call_center",
+            "pm",
+            "instalments",
+            "complaints",
+            "leasing",
+            "selling",
+            "marketing",
+            "medco"
+          ]
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "label": "Due Date",
+          "ar": "تاريخ الاستحقاق"
+        },
+        {
+          "name": "priority",
+          "type": "select",
+          "label": "Priority",
+          "ar": "الأولوية",
+          "options": [
+            "low",
+            "normal",
+            "high",
+            "urgent"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "ar": "الحالة",
+          "options": [
+            "todo",
+            "in_progress",
+            "done",
+            "cancelled"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "label": "Notes",
+          "ar": "ملاحظات"
+        }
+      ],
+      "display": "title",
+      "search": [
+        "title",
+        "notes"
+      ],
+      "locked": false
+    },
+    "documents": {
+      "title": "Documents & Files",
+      "ar": "المستندات والملفات",
+      "module": "admin",
+      "special": true,
+      "fields": []
+    },
+    "users": {
+      "title": "Users & Permissions",
+      "ar": "المستخدمون والصلاحيات",
+      "module": "admin",
+      "special": true,
+      "fields": []
+    }
+  },
+  "migration_order": [
+    "contacts",
+    "employees",
+    "buildings",
+    "properties",
+    "units",
+    "vendors",
+    "leads",
+    "leases",
+    "sales",
+    "offers",
+    "accounts",
+    "invoices",
+    "installments",
+    "payments",
+    "expenses",
+    "journal_entries",
+    "attendance",
+    "leave_requests",
+    "payroll",
+    "assets",
+    "asset_maintenance",
+    "calls",
+    "complaints",
+    "work_orders",
+    "campaigns",
+    "marketing_activities",
+    "medco_projects",
+    "medco_tasks",
+    "tasks"
+  ]
+}

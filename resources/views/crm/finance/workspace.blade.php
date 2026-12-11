@@ -1,0 +1,34 @@
+@extends('crm.layout')
+@section('title',\App\Support\Crm::t('Accounting Control Center','مركز إدارة المحاسبة'))
+@section('content')
+@php $t=fn($a,$b)=>\App\Support\Crm::t($a,$b); @endphp
+<div class="page-header"><div><p class="eyebrow">KINGS PALACE / FINANCE</p><h1>{{ $t('Accounting Control Center','مركز إدارة المحاسبة') }}</h1><p class="subtext">{{ $t('Receivables, brokerage commissions, petty cash and journal controls in one place.','الفواتير والعمولات والعهدة النقدية والقيود المالية ضمن مساحة منظمة.') }}</p></div></div>
+<div class="fin-kpis">
+ @if(isset($metrics['outstanding_invoices']))<div class="fin-kpi"><small>{{ $t('Outstanding invoices (AED)','فواتير غير محصلة (درهم)') }}</small><strong>{{ number_format($metrics['outstanding_invoices'],2) }}</strong></div><div class="fin-kpi"><small>{{ $t('Open invoices','الفواتير المفتوحة') }}</small><strong>{{ $metrics['open_invoices'] }}</strong></div>@endif
+ @if(isset($metrics['petty_pending']))<div class="fin-kpi"><small>{{ $t('Pending petty cash approvals','طلبات عهدة بانتظار الموافقة') }}</small><strong>{{ $metrics['petty_pending'] }}</strong></div><div class="fin-kpi"><small>{{ $t('Posted petty cash expenses (AED)','مصروفات العهدة المرحّلة') }}</small><strong>{{ number_format($metrics['petty_expenses'],2) }}</strong></div>@endif
+ @if(isset($metrics['pdc_due']))<div class="fin-kpi"><small>{{ $t('PDC due within 7 days','شيكات مستحقة خلال 7 أيام') }}</small><strong>{{ $metrics['pdc_due'] }}</strong></div><div class="fin-kpi"><small>{{ $t('Uncleared cheque face value (AED)','إجمالي الشيكات غير المحصلة') }}</small><strong>{{ number_format($metrics['pdc_pending'],2) }}</strong></div>@endif
+ @if(isset($metrics['pending_deals']))<div class="fin-kpi"><small>{{ $t('Leasing deals awaiting approval','صفقات تأجير بانتظار الاعتماد') }}</small><strong>{{ $metrics['pending_deals'] }}</strong></div><div class="fin-kpi"><small>{{ $t('Approved company commission (AED)','عمولة الشركة المعتمدة') }}</small><strong>{{ number_format($metrics['approved_commission'],2) }}</strong></div>@endif
+</div>
+<div class="fin-links">
+ @if(auth()->user()->canPermission('accounting.periods_view')||auth()->user()->canPermission('accounting.commission_view')||auth()->user()->canPermission('accounting.cheques_view')||auth()->user()->canPermission('accounting.payroll_view')||auth()->user()->canPermission('accounting.services_view'))<a class="fin-link" href="{{ route('crm.accounts.legacy.workspace') }}"><span>▦</span><strong>REMS Accounts Workflows</strong><small>Commission structures, issued cheques, payroll settings, employee loans, services and business periods</small><b>↗</b></a>@endif
+ @if($pdc)<a class="fin-link" href="{{ route('crm.pdc.index') }}"><span>▣</span><strong>{{ $t('Post-Dated Cheques (PDC)','سجل الشيكات المؤجلة') }}</strong><small>{{ $t('Register, track, deposit and reconcile cheques','استلام وإيداع وتتبع الشيكات') }}</small><b>↗</b></a>@endif
+ @if($finance||$deals||$payroll)<a class="fin-link" href="{{ route('crm.accounting.reports') }}"><span>▥</span><strong>{{ $t('Accounting Reports','التقارير المحاسبية') }}</strong><small>{{ $t('Monthly collections, commissions and payroll by permission','المقبوضات والعمولات والرواتب حسب الصلاحيات') }}</small><b>↗</b></a>@endif
+ @if($petty)<a class="fin-link" href="{{ route('crm.petty.index') }}"><span>▦</span><strong>{{ $t('Petty Cash','العهدة النقدية') }}</strong><small>{{ $t('Custodians, funding requests, expenses and approvals','الصناديق والتغذية والمصروفات والاعتمادات') }}</small><b>↗</b></a>@endif
+ @if($deals)<a class="fin-link" href="{{ route('crm.deals.index') }}"><span>◇</span><strong>{{ $t('Leasing Commissions','عمولات صفقات التأجير') }}</strong><small>{{ $t('Approve deals, invoice and track employee commission','اعتماد الصفقات والفواتير وعمولات الموظفين') }}</small><b>↗</b></a>@endif
+ @if($payroll)<a class="fin-link" href="{{ route('crm.resource.index','payroll') }}"><span>♙</span><strong>{{ $t('Payroll Register','سجلات الرواتب') }}</strong><small>{{ $t('Employee payroll periods and net pay','فترات الرواتب وصافي المستحقات') }}</small><b>↗</b></a>@endif
+ @if(auth()->user()->canResource('accounts','view'))<a class="fin-link" href="{{ route('crm.resource.index','accounts') }}"><span>◫</span><strong>{{ $t('Chart of Accounts','شجرة الحسابات') }}</strong><small>{{ $t('General ledger accounts','حسابات الأستاذ العام') }}</small><b>↗</b></a>@endif
+ @if(auth()->user()->canResource('invoices','view'))<a class="fin-link" href="{{ route('crm.resource.index','invoices') }}"><span>▤</span><strong>{{ $t('Invoices','الفواتير') }}</strong><small>{{ $t('Customer invoicing and collections','فواتير العملاء والتحصيل') }}</small><b>↗</b></a>
+ @endif
+ @if(auth()->user()->canResource('payments','view'))<a class="fin-link" href="{{ route('crm.resource.index','payments') }}"><span>▥</span><strong>{{ $t('Receipts','الإيصالات والتحصيل') }}</strong><small>{{ $t('Record payments against invoices','تسجيل التحصيل وربطه بالفواتير') }}</small><b>↗</b></a>
+ @endif
+ @if(auth()->user()->canResource('expenses','view'))<a class="fin-link" href="{{ route('crm.resource.index','expenses') }}"><span>◈</span><strong>{{ $t('General Expenses','المصروفات العامة') }}</strong><small>{{ $t('Expenses recorded outside petty cash','المصروفات خارج العهدة النقدية') }}</small><b>↗</b></a>
+ @endif
+ @if(auth()->user()->canResource('journal_entries','view'))<a class="fin-link" href="{{ route('crm.resource.index','journal_entries') }}"><span>▧</span><strong>{{ $t('General Ledger Entries','قيود الأستاذ العام') }}</strong><small>{{ $t('Review journal entries and posting references','مراجعة القيود ومراجع الترحيل') }}</small><b>↗</b></a>@endif
+ @if(auth()->user()->canResource('installments','view'))<a class="fin-link" href="{{ route('crm.resource.index','installments') }}"><span>◷</span><strong>{{ $t('Instalment Schedule','جدول الأقساط') }}</strong><small>{{ $t('Track contractual instalments and collections','متابعة الأقساط والتحصيل') }}</small><b>↗</b></a>@endif
+ @if($finance)
+ <a class="fin-link" href="{{ route('crm.finance.trial') }}"><span>▣</span><strong>{{ $t('Trial Balance','ميزان المراجعة') }}</strong><small>{{ $t('Review posted journal entries','مراجعة القيود المالية المرحّلة') }}</small><b>↗</b></a>
+ <a class="fin-link" href="{{ route('crm.finance.ageing') }}"><span>◷</span><strong>{{ $t('Receivables Ageing','أعمار الذمم المدينة') }}</strong><small>{{ $t('Find overdue customer invoices','متابعة الفواتير المتأخرة') }}</small><b>↗</b></a>
+ @endif
+</div>
+<p class="notice wide-spaced">{{ $t('All figures shown are derived from your CRM data and limited by your access permissions. Review the VAT rate and supporting documents before approving a brokerage deal.','جميع الأرقام مستمدة من النظام وحسب صلاحياتك. راجع نسبة الضريبة والمستندات قبل اعتماد أي صفقة عمولة.') }}</p>
+@endsection

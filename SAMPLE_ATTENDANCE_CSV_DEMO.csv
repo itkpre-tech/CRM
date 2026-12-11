@@ -1,0 +1,3 @@
+employee_code,date,check_in,check_out,status
+DEMO001,2026-10-25,08:59,17:14,present
+DEMO002,2026-10-25,09:13,17:31,late

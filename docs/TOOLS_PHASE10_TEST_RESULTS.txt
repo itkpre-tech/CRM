@@ -1,0 +1,187 @@
+Phase 10 offline checks (simulated SQL; no live database or sends)
+PASS: 88 application Blade views compiled and linted
+PHP syntax checks: 125 passed
+PASS: medco-lpo empty / populated rendering and applicable edit/detail forms
+PASS: kpre-lpo empty / populated rendering and applicable edit/detail forms
+PASS: medco-quotation empty / populated rendering and applicable edit/detail forms
+PASS: kpre-quotation empty / populated rendering and applicable edit/detail forms
+PASS: my-documents empty / populated rendering and applicable edit/detail forms
+PASS: daily-report empty / populated rendering and applicable edit/detail forms
+PASS: memos empty / populated rendering and applicable edit/detail forms
+PASS: minutes empty / populated rendering and applicable edit/detail forms
+PASS: messages empty / populated rendering and applicable edit/detail forms
+PASS: reminders empty / populated rendering and applicable edit/detail forms
+PASS: planner empty / populated rendering and applicable edit/detail forms
+PASS: client-search empty / populated rendering and applicable edit/detail forms
+PASS: client-transfer empty / populated rendering and applicable edit/detail forms
+PASS: property-search empty / populated rendering and applicable edit/detail forms
+PASS: property-transfer empty / populated rendering and applicable edit/detail forms
+PASS: sms empty / populated rendering and applicable edit/detail forms
+PASS: web-mail empty / populated rendering and applicable edit/detail forms
+PASS: shared report summary
+PASS: shared report details
+PASS: shared report source
+PASS: shared report followups
+PASS: shared report full
+PASS: shared report custom
+PASS: shared report sms
+PASS: shared report extensions
+PASS: shared report pbx
+PASS: shared report transfers
+PASS: permission isolation, personal scopes, document validation, phone normalization, secure URL, reference numbering, 21 route checks and MySQL DDL compilation
+Tools offline regression checks passed; live database writes, file uploads and external messaging remain unverified.
+=== admin exit 0 ===
+PASS: Admin aliases (controller, layout and relevant fixtures)
+PASS: Admin master (controller, layout and relevant fixtures)
+PASS: Admin developers (controller, layout and relevant fixtures)
+PASS: Admin projects (controller, layout and relevant fixtures)
+PASS: Admin policies (controller, layout and relevant fixtures)
+PASS: Admin manual (controller, layout and relevant fixtures)
+PASS: Admin errors (controller, layout and relevant fixtures)
+PASS: Admin rss-settings (controller, layout and relevant fixtures)
+PASS: Admin rss-properties (controller, layout and relevant fixtures)
+PASS: Admin reports (controller, layout and relevant fixtures)
+PASS: report user-activities (empty and populated)
+PASS: report admin-activities (empty and populated)
+PASS: report inquiries (empty and populated)
+PASS: report leads (empty and populated)
+PASS: report attendance (empty and populated)
+PASS: report payroll (empty and populated)
+PASS: report employees (empty and populated)
+PASS: report clients (empty and populated)
+PASS: report campaigns (empty and populated)
+PASS: report properties (empty and populated)
+PASS: report leasing (empty and populated)
+PASS: report selling (empty and populated)
+PASS: report maintenance (empty and populated)
+PASS: report expenses (empty and populated)
+PASS: report payments (empty and populated)
+Offline checks passed. No live MySQL operations were performed.
+=== hr exit 0 ===
+PASS: HR short-visits/short (controller, empty, populated and edit/review fixtures)
+PASS: HR overtime/short (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/short (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/leave (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/loan (controller, empty, populated and edit/review fixtures)
+PASS: HR approvals/payment-plan (controller, empty, populated and edit/review fixtures)
+PASS: monthly attendance and daily detail color/approval fixture
+PASS: attendance import page
+PASS: HR report center
+PASS: attendance source normalization, duplicate punches, partial punch and invalid date
+PASS: 7 HR mutation route matches
+HR offline checks passed. Live MySQL CRUD, ODBC and device testing still required.
+PASS: new HR migration compiles to MySQL DDL (not executed)
+=== call-center exit 0 ===
+PASS: Call Centre consultants (controller, empty/populated view)
+PASS: Call Centre departments (controller, empty/populated view)
+PASS: Call Centre followups (controller, empty/populated view)
+PASS: Call Centre transfers (controller, empty/populated view)
+PASS: Call Centre extensions (controller, empty/populated view)
+PASS: Call Centre reports (controller, empty/populated view)
+PASS: Call Centre report summary
+PASS: Call Centre report details
+PASS: Call Centre report source
+PASS: Call Centre report followups
+PASS: Call Centre report full
+PASS: Call Centre report custom
+PASS: Call Centre report sms
+PASS: Call Centre report extensions
+PASS: Call Centre report pbx
+PASS: Call Centre report transfers
+PASS: intake index/create and populated inquiry detail/edit/review/message views
+PASS: PBX parser, invalid data, repeat fingerprints, CSV injection guard and review dates
+PASS: legacy viewer permissions, private consultant scope, stage authorization, 7 route matches and MySQL DDL compilation
+Call Centre offline regression checks passed. Actual CRUD, SMTP/SMS and PBX data still need local integration testing.
+=== marketing exit 0 ===
+PASS: Marketing contacts (controller list, empty/populated view, create/edit/detail templates)
+PASS: Marketing properties (controller list, empty/populated view, create/edit/detail templates)
+PASS: Marketing developer-contracts (controller list, empty/populated view, create/edit/detail templates)
+PASS: Marketing partnership-contracts (controller list, empty/populated view, create/edit/detail templates)
+PASS: Marketing advertisement (controller list, empty/populated view, create/edit/detail templates)
+PASS: Marketing campaigns (controller list, empty/populated view, create/edit/detail templates)
+PASS: Marketing direct (controller list, empty/populated view, create/edit/detail templates)
+PASS: Marketing reports (controller list, empty/populated view)
+PASS: Marketing report contacts
+PASS: Marketing report properties
+PASS: Marketing report developer-contracts
+PASS: Marketing report partnership-contracts
+PASS: Marketing report advertisement
+PASS: Marketing report campaigns
+PASS: Marketing report direct
+PASS: shared Call Centre report summary
+PASS: shared Call Centre report details
+PASS: shared Call Centre report source
+PASS: shared Call Centre report followups
+PASS: shared Call Centre report full
+PASS: shared Call Centre report custom
+PASS: shared Call Centre report sms
+PASS: shared Call Centre report extensions
+PASS: shared Call Centre report pbx
+PASS: shared Call Centre report transfers
+PASS: input validation, money normalization, permission isolation, route matches and MySQL DDL compilation
+Marketing offline regression checks passed. Live database transactions, uploads and delivery still need local integration testing.
+=== assets exit 0 ===
+PASS: management / assets (empty/populated, edit)
+PASS: management / groups (empty/populated, edit)
+PASS: management / brands (empty/populated, edit)
+PASS: management / details (empty/populated, edit)
+PASS: management / invoices (empty/populated, edit)
+PASS: management / lines (empty/populated, edit)
+PASS: issuance / issuances (empty/populated, edit)
+PASS: disposal / disposals (empty/populated, edit)
+PASS: registration / registrations (empty/populated, edit)
+PASS: registration / insurance (empty/populated, edit)
+PASS: registration / insurers (empty/populated, edit)
+PASS: reports / register (empty/populated)
+PASS: reports / asset-details (empty/populated)
+PASS: reports / issuances (empty/populated)
+PASS: reports / disposals (empty/populated)
+PASS: reports / registrations (empty/populated)
+PASS: reports / insurance (empty/populated)
+PASS: reports / invoices (empty/populated)
+PASS: reports / lines (empty/populated)
+PASS: reports / maintenance (empty/populated)
+PASS: shared report summary
+PASS: shared report details
+PASS: shared report source
+PASS: shared report followups
+PASS: shared report full
+PASS: shared report custom
+PASS: shared report sms
+PASS: shared report extensions
+PASS: shared report pbx
+PASS: shared report transfers
+PASS: validation, exact decimal arithmetic, permission isolation, legacy write protection, route matching, MySQL DDL and custody migration SQL compilation
+Assets offline checks passed. Live database operations and uploads still require integration testing.
+=== installments exit 0 ===
+PASS: Update Installments (empty and populated)
+PASS: Replace Installments (empty and populated)
+PASS: Installment Settlements (empty and populated)
+PASS: Edit Received (empty and populated)
+PASS: monetary validation, split conservation, permission isolation, generic edit protection, route matching and MySQL DDL compilation
+Installments offline checks passed. Live MySQL transactions and financial reconciliation require local testing.
+=== complaints exit 0 ===
+PASS: Add Project (empty and populated)
+PASS: New Project (empty and populated)
+PASS: Create Project (empty and populated)
+PASS: Projects (empty and populated)
+PASS: Complaints (empty and populated)
+PASS: Complaint Invoice (empty and populated)
+PASS: Expenses (empty and populated)
+PASS: exact invoice amounts, invalid input rejection, viewer permission isolation, routes and MySQL DDL compilation
+Complaints offline checks passed. Live MySQL writes, uploads and Medco integration require local testing.
+=== selling exit 0 ===
+PASS: clients index, create, edit and detail rendering
+PASS: properties index, create, edit and detail rendering
+PASS: shared report summary
+PASS: shared report details
+PASS: shared report source
+PASS: shared report followups
+PASS: shared report full
+PASS: shared report custom
+PASS: shared report sms
+PASS: shared report extensions
+PASS: shared report pbx
+PASS: shared report transfers
+PASS: permissions, consultant scoping, validation, monetary precision, routes and MySQL DDL compilation
+Selling offline regression checks passed; live database writes and uploads require local testing.
